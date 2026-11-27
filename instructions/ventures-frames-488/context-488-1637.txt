@@ -1,0 +1,37 @@
+const imgImageAurtxErpBusinessSetupIllustrationClientSupplied20261024 = "https://www.figma.com/api/mcp/asset/aa9b6bfd-b5cf-4983-8d23-5925a222a43b.png";
+const imgImageAurtxErpStockDashboardClientSupplied20261024 = "https://www.figma.com/api/mcp/asset/3ef8dc2b-6eeb-439f-a7d7-ec7ca2d49ab4.png";
+const imgImageAurtxErpOneActionEverythingStaysUpdatedClientSupplied20261024 = "https://www.figma.com/api/mcp/asset/2840fb56-666a-41a1-aba5-c12283bcbb10.png";
+
+export default function Frame4() {
+  return (
+    <div className="bg-white relative size-full" data-node-id="488:1637">
+      <div className="absolute h-[518px] left-[52px] top-[80px] w-[590px]" data-node-id="488:1641" data-name="Image/AURTX ERP — business setup illustration (client-supplied 2026-10-24)">
+        <div className="absolute inset-0 overflow-hidden pointer-events-none">
+          <img alt="" className="absolute h-[99.95%] left-[-9.49%] max-w-none top-[0.02%] w-[116.1%]" src={imgImageAurtxErpBusinessSetupIllustrationClientSupplied20261024} />
+        </div>
+      </div>
+      <div className="absolute h-[518px] left-[735px] top-[80px] w-[550px]" data-node-id="488:1642" data-name="Image/AURTX ERP — stock dashboard (client-supplied 2026-10-24)">
+        <div className="absolute inset-0 overflow-hidden pointer-events-none">
+          <img alt="" className="absolute h-[99.94%] left-0 max-w-none top-[0.03%] w-full" src={imgImageAurtxErpStockDashboardClientSupplied20261024} />
+        </div>
+      </div>
+      <div className="absolute h-[518px] left-[1314px] top-[59px] w-[550px]" data-node-id="488:1643" data-name="Image/AURTX ERP — one action, everything stays updated (client-supplied 2026-10-24)">
+        <div className="absolute inset-0 overflow-hidden pointer-events-none">
+          <img alt="" className="absolute h-[99.98%] left-0 max-w-none top-[0.01%] w-full" src={imgImageAurtxErpOneActionEverythingStaysUpdatedClientSupplied20261024} />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

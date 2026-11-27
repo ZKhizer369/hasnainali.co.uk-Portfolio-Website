@@ -1,0 +1,46 @@
+const imgImage1 = "https://www.figma.com/api/mcp/asset/1f438b3f-1450-4e0a-9060-5f04721a6eba.png";
+const imgImage2 = "https://www.figma.com/api/mcp/asset/cfe0f520-2670-404d-944e-039454ef6cfa.png";
+
+export default function Venture05TusimoAdsWebsiteToCome() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative size-full" data-node-id="432:2401" data-name="Venture 05 — Tusimo Ads (website to come)">
+      <div className="h-[479px] relative shrink-0 w-[718px]" data-node-id="I432:2401;434:2282" data-name="Window holder">
+        <div className="absolute h-[479px] left-0 overflow-clip top-0 w-[718px]" data-node-id="I432:2401;434:2283" data-name="Gallery window (clips; peek of next image)">
+          <div className="absolute content-stretch flex gap-[4px] items-start left-0 overflow-clip top-0" data-node-id="I432:2401;434:2284" data-name="Strip (scrolls; snap per image)">
+            <div className="h-[479px] relative shrink-0 w-[674px]" data-node-id="I432:2401;434:2285" data-name="Image 1">
+              <div className="absolute inset-0 overflow-hidden pointer-events-none">
+                <img alt="" className="absolute h-full left-[0.03%] max-w-none top-0 w-[99.94%]" src={imgImage1} />
+              </div>
+            </div>
+            <div className="h-[479px] relative shrink-0 w-[674px]" data-node-id="I432:2401;434:2286" data-name="Image 2">
+              <div aria-hidden className="absolute inset-0 pointer-events-none">
+                <div className="absolute bg-[#050c1e] inset-0" />
+                <img alt="" className="absolute max-w-none object-contain size-full" src={imgImage2} />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## Explore/Venture/Gallery
+**Node ID:** 424:1491
+
+Venture gallery cell (contact-sheet layout). Images are not links; only the ↗ button / "Visit site" navigates (new tab). Desktop states: Default, Hover (dim + info panel), Focus (panel + 2 px focus ring), Scrolled (image 2 main). Mobile: Default, Info open (About expanded), Scrolled. "Show link" off = no button/arrow; set Link label to "Website to come".
+
+## Explore/Venture/Image
+**Node ID:** 424:1295
+
+Gallery image slot. Photo = authentic image fill (override the fill per instance). Placeholder = field/mist with the venture logo tile (32 px, 50 %) and a caption that says plainly the image is to come. Radius 16, 3:2 desktop (552×368), 4:3 mobile (300×225). Brand plate = labelled placeholder for ventures without authentic images: full-bleed field (navy for white-artwork logos: HAUST, Tusimo Ads, Trenvo — override fill + caption to action/text; mist otherwise), official logo tile 64 px centred, caption "Project images to come" bottom-left. Not a fake image.
+The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

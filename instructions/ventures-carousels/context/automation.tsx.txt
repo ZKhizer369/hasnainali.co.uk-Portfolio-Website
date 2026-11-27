@@ -1,0 +1,59 @@
+const imgImage1 = "https://www.figma.com/api/mcp/asset/a2352f59-aa67-4ef9-ba39-bb0de296b383.png";
+const imgImage2 = "https://www.figma.com/api/mcp/asset/f0f47b15-567b-4357-92a6-bc0d18a7e515.png";
+const imgArrow = "https://www.figma.com/api/mcp/asset/6a969f95-615d-4336-a280-3faa48332bae.svg";
+
+export default function Venture01AurtxAutomationHttpsAurtxautomationCom() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative size-full" data-node-id="432:2265" data-name="Venture 01 — AURTX Automation (↗ https://aurtxautomation.com)">
+      <div className="h-[479px] relative shrink-0 w-[718px]" data-node-id="I432:2265;424:1319" data-name="Window holder">
+        <div className="absolute h-[479px] left-0 overflow-clip top-0 w-[718px]" data-node-id="I432:2265;424:1320" data-name="Gallery window (clips; peek of next image)">
+          <div className="absolute content-stretch flex gap-[4px] items-start left-0 overflow-clip top-0" data-node-id="I432:2265;424:1321" data-name="Strip (scrolls; snap per image)">
+            <div className="h-[479px] relative shrink-0 w-[674px]" data-node-id="I432:2265;424:1322" data-name="Image 1">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage1} />
+            </div>
+            <div className="h-[479px] relative shrink-0 w-[674px]" data-node-id="I432:2265;424:1323" data-name="Image 2">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage2} />
+            </div>
+            <div className="h-[479px] relative shrink-0 w-[674px]" data-node-id="I432:2265;424:1328" data-name="Image 3">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage2} />
+            </div>
+          </div>
+          <div className="absolute h-[479px] left-0 top-0 w-[674px]" data-node-id="I432:2265;475:1727" style={{ backgroundImage: "linear-gradient(176.54258338725288deg, rgba(20, 33, 61, 0.3) 0%, rgba(20, 33, 61, 0.3) 20.856%, rgba(20, 33, 61, 0.6) 46.347%)" }} data-name="Overlay" />
+          <div className="[word-break:break-word] absolute bottom-[32px] content-stretch flex flex-col font-['Geist:Regular'] font-normal gap-[8px] items-start left-[32px] overflow-clip text-[color:var(--explore-hero-action-text,#14213d)] w-[440px]" data-node-id="I432:2265;475:1728" data-name="Caption">
+            <p className="leading-[32px] relative shrink-0 text-[28px] tracking-[-0.14px] w-full" data-node-id="I432:2265;424:1335">
+              AURTX Automation
+            </p>
+            <p className="leading-[28px] opacity-88 relative shrink-0 text-[22px] w-full" data-node-id="I432:2265;424:1336">
+              Residential and commercial automation for smarter homes, offices and lifestyle spaces.
+            </p>
+          </div>
+          <div className="absolute bg-[var(--explore-hero-bg-base,#0b1428)] content-stretch flex items-center justify-center overflow-clip right-[68px] rounded-[var(--radius-full,999px)] size-[48px] top-[24px]" data-node-id="I432:2265;424:1339" data-name="↗ link (48 × 48, opens site in new tab)">
+            <div className="relative shrink-0 size-[20px]" data-node-id="I432:2265;424:1340" data-name="Arrow ↗">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgArrow} />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## Explore/Venture/Gallery
+**Node ID:** 424:1491
+
+Venture gallery cell (contact-sheet layout). Images are not links; only the ↗ button / "Visit site" navigates (new tab). Desktop states: Default, Hover (dim + info panel), Focus (panel + 2 px focus ring), Scrolled (image 2 main). Mobile: Default, Info open (About expanded), Scrolled. "Show link" off = no button/arrow; set Link label to "Website to come".
+
+## Explore/Venture/Image
+**Node ID:** 424:1295
+
+Gallery image slot. Photo = authentic image fill (override the fill per instance). Placeholder = field/mist with the venture logo tile (32 px, 50 %) and a caption that says plainly the image is to come. Radius 16, 3:2 desktop (552×368), 4:3 mobile (300×225). Brand plate = labelled placeholder for ventures without authentic images: full-bleed field (navy for white-artwork logos: HAUST, Tusimo Ads, Trenvo — override fill + caption to action/text; mist otherwise), official logo tile 64 px centred, caption "Project images to come" bottom-left. Not a fake image.
+The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

@@ -1,0 +1,106 @@
+[
+  {
+    "path": "public/assets/hasnain-ali-portrait-transparent.png",
+    "sha256": "21879070310ad7ad5353312d449a4cd462b092477eff44fb1929665fe0aee783"
+  },
+  {
+    "path": "public/assets/about-portrait.png",
+    "sha256": "c035ee25803759d75ec4cb9a294fca115fd1aad644102f353082c7ffb18e85d9"
+  },
+  {
+    "path": "public/assets/ventures/slides/assistant/01.png",
+    "sha256": "910bc62b2ee44f2d1b1a303e2b106fc54058227879155b303afca7de4f73c20f"
+  },
+  {
+    "path": "public/assets/ventures/slides/assistant/02.png",
+    "sha256": "d4e8858932a182012c4dda387e7b380c33c6dc65fe90447da56e15ab20a8edf8"
+  },
+  {
+    "path": "public/assets/ventures/slides/assistant/03.png",
+    "sha256": "1039744b6470916aec746668aaaa4716f64c24bbaacb0d922e12e2e82036f6fa"
+  },
+  {
+    "path": "public/assets/ventures/slides/automation/01.png",
+    "sha256": "9850b4733e7a87a6740b8a202aefee82923fe3e5e7fb677683a76186c3900292"
+  },
+  {
+    "path": "public/assets/ventures/slides/automation/02.png",
+    "sha256": "819431abaf9b17e66140114985584aed9e7f72b4ed35ed90d329b720003de9f3"
+  },
+  {
+    "path": "public/assets/ventures/slides/automation/03.png",
+    "sha256": "0bd25bb092ddde023d1bdf355f82baa03f6ecd06ace783b3f0f11dfbe6d2b7ca"
+  },
+  {
+    "path": "public/assets/ventures/slides/erp/01.png",
+    "sha256": "6627adc65242e168fb5dba2b2046f490f7e4251e8019f9c01fa48ef050125e32"
+  },
+  {
+    "path": "public/assets/ventures/slides/erp/02.png",
+    "sha256": "56e5b870fe035981f560b421405570b3270d2fbccbac4127f8cbb6302697032e"
+  },
+  {
+    "path": "public/assets/ventures/slides/erp/03.png",
+    "sha256": "76ca11c7bb4e815cf801d8906a230b786eddce0bc24121fde252d240daa4a2f1"
+  },
+  {
+    "path": "public/assets/ventures/slides/haust/01.png",
+    "sha256": "bf296b37be89e57b8949a73f7da14f4338cbd69a9f18c2d313ac686a407ab392"
+  },
+  {
+    "path": "public/assets/ventures/slides/haust/02.png",
+    "sha256": "f0b5526c58d45f75a5f84f02456d2caf762047aeead0ef31ef800e6d719a9a05"
+  },
+  {
+    "path": "public/assets/ventures/slides/haust/03.png",
+    "sha256": "6744c864fe5365395b1a519aa04ed35f931e2196535e0a2dfd62b7e0f245c48d"
+  },
+  {
+    "path": "public/assets/ventures/slides/hazelift/01.png",
+    "sha256": "211d448fdcff94aebcd9b9e7611eaa6cf424a4b47fa678cb03c416fafe5a847e"
+  },
+  {
+    "path": "public/assets/ventures/slides/hazelift/02.png",
+    "sha256": "4cd42a944c440df0fec2ed6eb542051b3b84071dbc17d33f5c37ea449f815845"
+  },
+  {
+    "path": "public/assets/ventures/slides/hazelift/03.png",
+    "sha256": "f10edc1f2a38fc65813c00d46f8bc07f0835ccaad00314550adc5a455a428a37"
+  },
+  {
+    "path": "public/assets/ventures/slides/katron/01.png",
+    "sha256": "20c09f2b91a8aad84e4dd2d51e6dbde16fa5365ce4cd073e7b06d73ad716901c"
+  },
+  {
+    "path": "public/assets/ventures/slides/katron/02.png",
+    "sha256": "38ad4e35c1526fde691579f7417dc99e0c1f01e5322e2b3230ab1878a3d6c108"
+  },
+  {
+    "path": "public/assets/ventures/slides/katron/03.png",
+    "sha256": "6cbc5e2f2e6e1fd2705aeda65dbb5705205d8d75a0909da1f48eb6672f60b9fc"
+  },
+  {
+    "path": "public/assets/ventures/slides/trenvo/01.png",
+    "sha256": "5967dcbcb6039834687c53fe96ad43d5ef9b631af086d838ad4ade9c00603a51"
+  },
+  {
+    "path": "public/assets/ventures/slides/trenvo/02.png",
+    "sha256": "2d4c78268e37415fad66ffdb0e3b18e94a3bcd41a808da55eb4207e495368c44"
+  },
+  {
+    "path": "public/assets/ventures/slides/trenvo/03.png",
+    "sha256": "bc8d913227429c322ac2e60d80e2510c07ef0817aae5f92739dd79c934fd91d8"
+  },
+  {
+    "path": "public/assets/ventures/slides/tusimo/01.png",
+    "sha256": "cf1a1c54bf3be422ee2a2c40eb94ffe7bc457031ba0be7ffb08fde9c12461edb"
+  },
+  {
+    "path": "public/assets/ventures/slides/tusimo/02.png",
+    "sha256": "520afcf2b00c01c8067e1d6d3fb75eaebc02cf5b07806419c0043dac70956504"
+  },
+  {
+    "path": "public/assets/ventures/slides/tusimo/03.png",
+    "sha256": "376702396ac8e61b2213ec5614d20b5f3c04d875c370ac54743d5fb43f288284"
+  }
+]

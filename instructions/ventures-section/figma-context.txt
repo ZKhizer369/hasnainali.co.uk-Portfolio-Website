@@ -1,0 +1,195 @@
+const imgImageAurtxautomationComAbsoluteRotated15OverlapsPanelEdgeBy40 = "https://www.figma.com/api/mcp/asset/f16f756d-16d6-4270-ae62-730b273ea513.png";
+const imgIconClosePlusAt45 = "https://www.figma.com/api/mcp/asset/04b25783-b31e-4959-b331-d851691aa0c4.svg";
+const imgAndrsrxnArrowEnd = "https://www.figma.com/api/mcp/asset/7e4e4fbd-989f-431c-a83e-e9e71c6f448e.svg";
+const imgIconPlus = "https://www.figma.com/api/mcp/asset/7bd80ccd-e7a3-4ef1-a0a8-255c82c33af5.svg";
+
+export default function Section03WhatImBuilding() {
+  return (
+    <div className="bg-[var(--explore-hero-bg-base,#f7f7f4)] content-stretch flex flex-col gap-[var(--space-64,64px)] items-start pb-[var(--space-128,128px)] pt-[var(--space-120,120px)] px-[var(--space-80,80px)] relative size-full" data-node-id="227:403" data-name="Section 03 — What I'm building">
+      <div className="[word-break:break-word] content-stretch flex gap-[var(--space-40,40px)] items-end overflow-clip relative shrink-0 w-full" data-node-id="227:404" data-name="Header (cols 1–6 / 7–12)">
+        <div className="content-stretch flex flex-col gap-[var(--space-16,16px)] items-start overflow-clip relative shrink-0 w-[620px] whitespace-nowrap" data-node-id="227:405" data-name="Label and heading">
+          <p className="font-['Geist:Medium'] font-medium leading-[28px] relative shrink-0 text-[18px] text-[color:var(--explore-hero-text-secondary,#4a5160)]" data-node-id="227:406">
+            Ventures
+          </p>
+          <p className="font-['Geist:Regular'] font-normal leading-[0] relative shrink-0 text-[0px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-1.12px]" data-node-id="227:407">
+            <span className="leading-[64px] text-[56px]">{`What I'm `}</span>
+            <span className="font-['Libre_Baskerville:Italic'] italic leading-[64px] text-[#14213d] text-[52px] tracking-[-0.52px]">building.</span>
+          </p>
+        </div>
+        <p className="font-['Geist:Regular'] font-normal leading-[28px] relative shrink-0 text-[18px] text-[color:var(--explore-hero-text-secondary,#4a5160)] w-[620px]" data-node-id="227:408">{`Six businesses, started one at a time between 2022 and 2026. Each applies the same habit: understand the problem, build the system, and say plainly what's ready and what isn't.`}</p>
+      </div>
+      <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="227:409" data-name="Accordion (one open at a time)">
+        <div className="content-stretch flex flex-col items-start pb-[var(--space-40,40px)] relative shrink-0 w-full" data-node-id="227:410" data-name="Venture 01 — AURTX Automation">
+          <div className="bg-[var(--field\/mist,#e9edf0)] content-stretch flex flex-col gap-[var(--space-32,32px)] items-start min-h-[480px] overflow-clip pb-[var(--space-40,40px)] pt-[var(--space-32,32px)] px-[var(--space-40,40px)] relative rounded-[24px] shrink-0 w-full" data-node-id="I227:410;207:163" data-name="Panel">
+            <div className="content-stretch flex h-[44px] items-center overflow-clip relative shrink-0 w-full" data-node-id="I227:410;207:164" data-name="Header">
+              <p className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[40px] relative shrink-0 text-[32px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-0.32px] w-[564px]" data-node-id="I227:410;207:166">
+                AURTX Automation
+              </p>
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[24px] min-w-px relative text-[15px] text-[color:var(--explore-hero-text-secondary,#4a5160)]" data-node-id="I227:410;207:167">
+                Home and commercial automation
+              </p>
+              <div className="border border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid content-stretch flex items-center justify-center relative rounded-[var(--radius-full,999px)] shrink-0 size-[44px]" data-node-id="I227:410;207:168" data-name="Indicator">
+                <div className="relative shrink-0 size-[16px]" data-node-id="I227:410;207:168;207:135" data-name="Icon/close (plus at 45°)">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIconClosePlusAt45} />
+                </div>
+              </div>
+            </div>
+            <div className="content-stretch flex h-[357px] items-start overflow-clip pl-[56px] relative shrink-0 w-full" data-node-id="I227:410;207:171" data-name="Body">
+              <div className="absolute content-stretch flex flex-col gap-[var(--space-24,24px)] items-start left-px overflow-clip top-0 w-[520px]" data-node-id="I227:410;207:172" data-name="Details (cols 1–6)">
+                <p className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[28px] min-w-full relative shrink-0 text-[18px] text-[color:var(--explore-hero-text-secondary,#4a5160)] w-[min-content]" data-node-id="I227:410;207:173">
+                  Designs, installs and supports smart automation for homes, offices, villas and commercial spaces across Pakistan.
+                </p>
+                <p className="[word-break:break-word] font-['Geist:Medium'] font-medium leading-[20px] relative shrink-0 text-[13px] text-[color:var(--explore-hero-text-secondary,#4a5160)] whitespace-nowrap" data-node-id="I227:410;207:174">
+                  Active · Founded 2025
+                </p>
+                <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-b border-solid content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="I227:410;207:175" data-name="Capabilities">
+                  <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid border-t content-stretch flex items-start overflow-clip py-[var(--space-8,8px)] relative shrink-0 w-full" data-node-id="I227:410;207:176" data-name="Capability row 1">
+                    <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[24px] min-w-px relative text-[15px] text-[color:var(--explore-hero-text-primary,#14213d)]" data-node-id="I227:410;207:177">
+                      Smart home
+                    </p>
+                  </div>
+                  <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid border-t content-stretch flex items-start overflow-clip py-[var(--space-8,8px)] relative shrink-0 w-full" data-node-id="I227:410;207:178" data-name="Capability row 2">
+                    <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[24px] min-w-px relative text-[15px] text-[color:var(--explore-hero-text-primary,#14213d)]" data-node-id="I227:410;207:179">
+                      Smart office
+                    </p>
+                  </div>
+                  <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid border-t content-stretch flex items-start overflow-clip py-[var(--space-8,8px)] relative shrink-0 w-full" data-node-id="I227:410;207:180" data-name="Capability row 3">
+                    <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[24px] min-w-px relative text-[15px] text-[color:var(--explore-hero-text-primary,#14213d)]" data-node-id="I227:410;207:181">
+                      IoT
+                    </p>
+                  </div>
+                  <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid border-t content-stretch flex items-start overflow-clip py-[var(--space-8,8px)] relative shrink-0 w-full" data-node-id="I227:410;207:182" data-name="Capability row 4">
+                    <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[24px] min-w-px relative text-[15px] text-[color:var(--explore-hero-text-primary,#14213d)]" data-node-id="I227:410;207:183">
+                      Security automation
+                    </p>
+                  </div>
+                </div>
+                <div className="content-stretch flex gap-[5px] h-[44px] items-center pr-[var(--space-4,4px)] relative rounded-[var(--radius-xs,2px)] shrink-0" data-node-id="I227:410;207:184" data-name="CTA">
+                  <p className="[word-break:break-word] font-['Geist:Medium'] font-medium leading-[24px] relative shrink-0 text-[16px] text-[color:var(--explore-hero-text-primary,#14213d)] whitespace-nowrap" data-node-id="I227:410;207:184;140:113">
+                    Visit aurtxautomation.com
+                  </p>
+                  <div className="h-[16px] relative shrink-0 w-[24px]" data-node-id="I227:410;207:184;164:2649" data-name="andrsrxn:arrow-end">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgAndrsrxnArrowEnd} />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="absolute bottom-0 flex h-[387.531px] items-center justify-center left-[670.43px] w-[569.572px]" data-node-id="I227:410;207:188">
+            <div className="flex-none rotate-[-1.5deg]">
+              <div className="content-stretch flex h-[373px] items-center justify-center overflow-clip relative rounded-[16px] w-[560px]" data-name="Image — aurtxautomation.com (absolute, rotated 1.5°, overlaps panel edge by 40)">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[16px] size-full" src={imgImageAurtxautomationComAbsoluteRotated15OverlapsPanelEdgeBy40} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-b border-solid content-stretch flex flex-col h-[104px] items-start relative shrink-0 w-full" data-node-id="227:411" data-name="Venture 02 — AURTX Digital Assistant">
+          <div className="content-stretch flex h-[104px] items-center overflow-clip px-[var(--space-40,40px)] relative shrink-0 w-full" data-node-id="I227:411;207:139" data-name="Header">
+            <p className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[40px] relative shrink-0 text-[32px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-0.32px] w-[564px]" data-node-id="I227:411;207:141">
+              AURTX Digital Assistant
+            </p>
+            <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[24px] min-w-px relative text-[15px] text-[color:var(--explore-hero-text-secondary,#4a5160)]" data-node-id="I227:411;207:142">
+              AI-powered WhatsApp business communication
+            </p>
+            <div className="border border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid content-stretch flex items-center justify-center relative rounded-[var(--radius-full,999px)] shrink-0 size-[44px]" data-node-id="I227:411;207:143" data-name="Indicator">
+              <div className="relative shrink-0 size-[16px]" data-node-id="I227:411;207:143;207:132" data-name="Icon/plus">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIconPlus} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-b border-solid content-stretch flex flex-col h-[104px] items-start relative shrink-0 w-full" data-node-id="227:412" data-name="Venture 03 — HAUST Technologies">
+          <div className="content-stretch flex h-[104px] items-center overflow-clip px-[var(--space-40,40px)] relative shrink-0 w-full" data-node-id="I227:412;207:139" data-name="Header">
+            <p className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[40px] relative shrink-0 text-[32px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-0.32px] w-[564px]" data-node-id="I227:412;207:141">
+              HAUST Technologies
+            </p>
+            <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[24px] min-w-px relative text-[15px] text-[color:var(--explore-hero-text-secondary,#4a5160)]" data-node-id="I227:412;207:142">
+              Software development, AI and SaaS
+            </p>
+            <div className="border border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid content-stretch flex items-center justify-center relative rounded-[var(--radius-full,999px)] shrink-0 size-[44px]" data-node-id="I227:412;207:143" data-name="Indicator">
+              <div className="relative shrink-0 size-[16px]" data-node-id="I227:412;207:143;207:132" data-name="Icon/plus">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIconPlus} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-b border-solid content-stretch flex flex-col h-[104px] items-start relative shrink-0 w-full" data-node-id="227:413" data-name="Venture 04 — Hazelift">
+          <div className="content-stretch flex h-[104px] items-center overflow-clip px-[var(--space-40,40px)] relative shrink-0 w-full" data-node-id="I227:413;207:139" data-name="Header">
+            <p className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[40px] relative shrink-0 text-[32px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-0.32px] w-[564px]" data-node-id="I227:413;207:141">
+              Hazelift
+            </p>
+            <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[24px] min-w-px relative text-[15px] text-[color:var(--explore-hero-text-secondary,#4a5160)]" data-node-id="I227:413;207:142">
+              Industrial engineering and process optimisation
+            </p>
+            <div className="border border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid content-stretch flex items-center justify-center relative rounded-[var(--radius-full,999px)] shrink-0 size-[44px]" data-node-id="I227:413;207:143" data-name="Indicator">
+              <div className="relative shrink-0 size-[16px]" data-node-id="I227:413;207:143;207:132" data-name="Icon/plus">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIconPlus} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-b border-solid content-stretch flex flex-col h-[104px] items-start relative shrink-0 w-full" data-node-id="227:414" data-name="Venture 05 — Tusimo Ads">
+          <div className="content-stretch flex h-[104px] items-center overflow-clip px-[var(--space-40,40px)] relative shrink-0 w-full" data-node-id="I227:414;207:139" data-name="Header">
+            <p className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[40px] relative shrink-0 text-[32px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-0.32px] w-[564px]" data-node-id="I227:414;207:141">
+              Tusimo Ads
+            </p>
+            <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[24px] min-w-px relative text-[15px] text-[color:var(--explore-hero-text-secondary,#4a5160)]" data-node-id="I227:414;207:142">
+              Digital marketing and brand growth
+            </p>
+            <div className="border border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid content-stretch flex items-center justify-center relative rounded-[var(--radius-full,999px)] shrink-0 size-[44px]" data-node-id="I227:414;207:143" data-name="Indicator">
+              <div className="relative shrink-0 size-[16px]" data-node-id="I227:414;207:143;207:132" data-name="Icon/plus">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIconPlus} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-b border-solid content-stretch flex flex-col h-[104px] items-start relative shrink-0 w-full" data-node-id="227:415" data-name="Venture 06 — Trenvo">
+          <div className="content-stretch flex h-[104px] items-center overflow-clip px-[var(--space-40,40px)] relative shrink-0 w-full" data-node-id="I227:415;207:139" data-name="Header">
+            <p className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[40px] relative shrink-0 text-[32px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-0.32px] w-[564px]" data-node-id="I227:415;207:141">
+              Trenvo
+            </p>
+            <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[24px] min-w-px relative text-[15px] text-[color:var(--explore-hero-text-secondary,#4a5160)]" data-node-id="I227:415;207:142">
+              Branding and creative production
+            </p>
+            <div className="border border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid content-stretch flex items-center justify-center relative rounded-[var(--radius-full,999px)] shrink-0 size-[44px]" data-node-id="I227:415;207:143" data-name="Indicator">
+              <div className="relative shrink-0 size-[16px]" data-node-id="I227:415;207:143;207:132" data-name="Icon/plus">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIconPlus} />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+These styles are contained in the design: Explore/Hero/Name: Font(family: "Geist", style: Medium, size: 18, weight: 500, lineHeight: 28, letterSpacing: 0), Explore/Hero/Section Heading Desktop: Font(family: "Geist", style: Regular, size: 56, weight: 400, lineHeight: 64, letterSpacing: -2), Explore/Hero/Body: Font(family: "Geist", style: Regular, size: 18, weight: 400, lineHeight: 28, letterSpacing: 0), Explore/Hero/Venture Name: Font(family: "Geist", style: Regular, size: 32, weight: 400, lineHeight: 40, letterSpacing: -1), Explore/Hero/Credential: Font(family: "Geist", style: Regular, size: 15, weight: 400, lineHeight: 24, letterSpacing: 0), Explore/Hero/Label: Font(family: "Geist", style: Medium, size: 13, weight: 500, lineHeight: 20, letterSpacing: 0), Explore/Hero/Button: Font(family: "Geist", style: Medium, size: 16, weight: 500, lineHeight: 24, letterSpacing: 0).
+
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## Explore/Accordion/Item
+**Node ID:** 207:246
+
+Ventures accordion row (desktop, 1280). One row open at a time. Rows are buttons with aria-expanded / aria-controls; Enter/Space toggle.
+
+## Explore/Accordion/Indicator
+**Node ID:** 207:137
+
+Accordion toggle indicator, 44×44 target. Expanded=True shows the plus rotated 45° (animate 0→45°, 300 ms).
+
+## Explore/Link/Text
+**Node ID:** 140:120
+
+Secondary text action ("Read my story"). Underlined in every state; 44 px tall target. Hover = colour + 2 px underline.
+
+The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

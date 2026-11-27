@@ -1,0 +1,143 @@
+const imgBgMintGlowBehindSheetsBlur16050 = "https://www.figma.com/api/mcp/asset/9de8ce45-d4ef-447a-98ae-8ae5f2380610.svg";
+const imgPencilUnderlineBuildAnother = "https://www.figma.com/api/mcp/asset/fa92cc84-9c93-4a01-8ed6-3673e4ffe724.svg";
+
+export default function Section05WritingPerspective() {
+  return (
+    <div className="bg-[var(--field\/mist,#e9edf0)] content-stretch flex gap-[var(--space-80,80px)] items-start px-[var(--space-80,80px)] py-[var(--layout-section-desktop,128px)] relative size-full" data-node-id="328:781" data-name="Section 05 — Writing & Perspective">
+      <div className="absolute h-[668px] left-[640px] top-[128px] w-[720px]" data-node-id="328:795" data-name="Manuscript (absolute — layered paper sheets)">
+        <div className="absolute left-[100px] size-[560px] top-[40px]" data-node-id="328:796" data-name="BG/Mint glow behind sheets (blur 160, 50 %)">
+          <div className="absolute inset-[-28.57%]">
+            <img alt="" className="block max-w-none size-full" src={imgBgMintGlowBehindSheetsBlur16050} />
+          </div>
+        </div>
+        <div className="absolute bg-[var(--explore-hero-bg-base,#f7f7f4)] content-stretch flex flex-col h-[520px] items-start justify-between left-[280px] overflow-clip pl-[192px] pr-[var(--space-32,32px)] py-[var(--space-40,40px)] rounded-[var(--radius-sm,4px)] shadow-[0px_8px_32px_0px_rgba(20,33,61,0.06)] top-0 w-[440px]" data-node-id="328:797" data-name="Back sheet — Contents">
+          <div className="content-stretch flex flex-col gap-[var(--space-24,24px)] items-start overflow-clip relative shrink-0 w-full" data-node-id="328:798" data-name="Contents">
+            <p className="[word-break:break-word] font-['Libre_Baskerville:Italic'] font-normal italic leading-[24px] relative shrink-0 text-[15px] text-[color:var(--explore-hero-text-secondary,#4a5160)] whitespace-nowrap" data-node-id="328:799">
+              Contents
+            </p>
+            <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="328:800" data-name="Parts">
+              <div className="[word-break:break-word] content-stretch flex flex-col font-normal gap-[4px] items-start overflow-clip py-[var(--space-16,16px)] relative shrink-0 w-full" data-node-id="328:801" data-name="Part One — How People See">
+                <p className="font-['Geist:Regular'] leading-[20px] relative shrink-0 text-[13px] text-[color:var(--explore-hero-text-secondary,#4a5160)] whitespace-nowrap" data-node-id="328:802">
+                  Part One
+                </p>
+                <p className="font-['Libre_Baskerville:Regular'] leading-[28px] min-w-full relative shrink-0 text-[18px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-0.09px] w-[min-content]" data-node-id="328:803">
+                  How People See
+                </p>
+              </div>
+              <div className="bg-[var(--explore-hero-rule,rgba(20,33,61,0.16))] h-px relative shrink-0 w-full" data-node-id="328:804" data-name="Rule" />
+              <div className="[word-break:break-word] content-stretch flex flex-col font-normal gap-[4px] items-start overflow-clip py-[var(--space-16,16px)] relative shrink-0 w-full" data-node-id="328:805" data-name="Part Two — What Shapes Us">
+                <p className="font-['Geist:Regular'] leading-[20px] relative shrink-0 text-[13px] text-[color:var(--explore-hero-text-secondary,#4a5160)] whitespace-nowrap" data-node-id="328:806">
+                  Part Two
+                </p>
+                <p className="font-['Libre_Baskerville:Regular'] leading-[28px] min-w-full relative shrink-0 text-[18px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-0.09px] w-[min-content]" data-node-id="328:807">
+                  What Shapes Us
+                </p>
+              </div>
+              <div className="bg-[var(--explore-hero-rule,rgba(20,33,61,0.16))] h-px relative shrink-0 w-full" data-node-id="328:808" data-name="Rule" />
+              <div className="[word-break:break-word] content-stretch flex flex-col font-normal gap-[4px] items-start overflow-clip py-[var(--space-16,16px)] relative shrink-0 w-full" data-node-id="328:809" data-name="Part Three — Problems and Frameworks">
+                <p className="font-['Geist:Regular'] leading-[20px] relative shrink-0 text-[13px] text-[color:var(--explore-hero-text-secondary,#4a5160)] whitespace-nowrap" data-node-id="328:810">
+                  Part Three
+                </p>
+                <p className="font-['Libre_Baskerville:Regular'] leading-[28px] min-w-full relative shrink-0 text-[18px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-0.09px] w-[min-content]" data-node-id="328:811">
+                  Problems and Frameworks
+                </p>
+              </div>
+              <div className="bg-[var(--explore-hero-rule,rgba(20,33,61,0.16))] h-px relative shrink-0 w-full" data-node-id="328:812" data-name="Rule" />
+              <div className="[word-break:break-word] content-stretch flex flex-col font-normal gap-[4px] items-start overflow-clip py-[var(--space-16,16px)] relative shrink-0 w-full" data-node-id="328:813" data-name="Part Four — Society and the Individual">
+                <p className="font-['Geist:Regular'] leading-[20px] relative shrink-0 text-[13px] text-[color:var(--explore-hero-text-secondary,#4a5160)] whitespace-nowrap" data-node-id="328:814">
+                  Part Four
+                </p>
+                <p className="font-['Libre_Baskerville:Regular'] leading-[28px] min-w-full relative shrink-0 text-[18px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-0.09px] w-[min-content]" data-node-id="328:815">
+                  Society and the Individual
+                </p>
+              </div>
+            </div>
+          </div>
+          <p className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[20px] relative shrink-0 text-[13px] text-[color:var(--explore-hero-text-secondary,#4a5160)] whitespace-nowrap" data-node-id="328:816">
+            In draft
+          </p>
+        </div>
+        <div className="absolute bg-[var(--explore-hero-bg-base,#f7f7f4)] content-stretch flex flex-col h-[560px] items-start justify-between left-0 overflow-clip pb-[var(--space-40,40px)] pt-[var(--space-48,48px)] px-[var(--space-48,48px)] rounded-[var(--radius-sm,4px)] shadow-[0px_16px_48px_0px_rgba(20,33,61,0.08)] top-[64px] w-[440px]" data-node-id="328:817" data-name="Front sheet — Opening page">
+          <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="328:818" data-name="Page content">
+            <div className="content-stretch flex flex-col gap-[var(--space-16,16px)] items-start overflow-clip relative shrink-0 w-full" data-node-id="328:819" data-name="Running head">
+              <div className="[word-break:break-word] content-stretch flex font-normal gap-[var(--space-16,16px)] items-start justify-between leading-[20px] overflow-clip relative shrink-0 text-[13px] text-[color:var(--explore-hero-text-secondary,#4a5160)] w-full whitespace-nowrap" data-node-id="328:820" data-name="Running head row">
+                <p className="font-['Libre_Baskerville:Italic'] italic relative shrink-0" data-node-id="328:821">
+                  Perspective Measures How
+                </p>
+                <p className="font-['Geist:Regular'] relative shrink-0" data-node-id="328:822">
+                  Draft
+                </p>
+              </div>
+              <div className="bg-[var(--explore-hero-rule,rgba(20,33,61,0.16))] h-px relative shrink-0 w-full" data-node-id="328:823" data-name="Rule" />
+            </div>
+            <div className="content-stretch flex flex-col gap-[var(--space-32,32px)] items-start overflow-clip pt-[var(--space-64,64px)] relative shrink-0 w-full" data-node-id="328:824" data-name="Text">
+              <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0" data-node-id="328:825" data-name="Opening line (hand-set) + pencil underline">
+                <div className="[word-break:break-word] font-['Libre_Baskerville:Regular'] font-normal leading-[0] relative shrink-0 text-[30px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-0.15px] whitespace-nowrap" data-node-id="328:826">
+                  <p className="leading-[42px] mb-0">The same situation</p>
+                  <p className="leading-[42px] mb-0">can break one person</p>
+                  <p className="leading-[42px]">and build another.</p>
+                </div>
+                <div className="absolute h-[1.4px] left-[65px] top-[120px] w-[208px]" data-node-id="328:827" data-name="Pencil underline — 'build another'">
+                  <div className="absolute inset-[-71.43%_-0.48%]">
+                    <img alt="" className="block max-w-none size-full" src={imgPencilUnderlineBuildAnother} />
+                  </div>
+                </div>
+              </div>
+              <div className="[word-break:break-word] content-stretch flex flex-col font-['Libre_Baskerville:Regular'] font-normal gap-[var(--space-12,12px)] items-start leading-[26px] overflow-clip relative shrink-0 text-[15px] text-[color:var(--explore-hero-text-secondary,#4a5160)] w-full" data-node-id="328:828" data-name="Excerpt">
+                <p className="relative shrink-0 w-full" data-node-id="328:829">
+                  Perspective is not simply a viewpoint. It is the lens through which everything else gets filtered — decisions, relationships, ambition, and identity.
+                </p>
+                <p className="relative shrink-0 w-full" data-node-id="328:830">
+                  It is not about getting pumped up. It is about getting clear.
+                </p>
+              </div>
+            </div>
+          </div>
+          <p className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[20px] relative shrink-0 text-[13px] text-[color:var(--explore-hero-text-secondary,#4a5160)] text-center w-full" data-node-id="328:831">
+            i
+          </p>
+        </div>
+      </div>
+      <div className="-translate-y-1/2 absolute content-stretch flex flex-col gap-[var(--space-24,24px)] h-[467px] items-start left-[80px] overflow-clip top-1/2 w-[480px]" data-node-id="328:782" data-name="Left column (cols 1–5)">
+        <div className="absolute content-stretch flex flex-col gap-[var(--space-48,48px)] h-[467px] items-start left-0 overflow-clip top-0 w-[480px]" data-node-id="328:783" data-name="Intro and text">
+          <div className="absolute content-stretch flex flex-col gap-[var(--space-24,24px)] h-[278px] items-start left-0 overflow-clip top-[176px] w-[480px]" data-node-id="328:789" data-name="Statement and paragraphs">
+            <div className="[word-break:break-word] content-stretch flex flex-col font-['Geist:Regular'] font-normal gap-[var(--space-16,16px)] items-start leading-[28px] overflow-clip relative shrink-0 text-[18px] text-[color:var(--explore-hero-text-secondary,#4a5160)] w-[480px]" data-node-id="328:791" data-name="Paragraphs">
+              <p className="relative shrink-0 w-full" data-node-id="328:792">
+                A book about how people understand life, form beliefs, make decisions, and create or destroy their own direction. It draws on psychology, genetics, philosophy and education, and on the social structures that shape expectations, particularly in Pakistan.
+              </p>
+              <p className="relative shrink-0 w-full" data-node-id="328:793">
+                It grows from the same habit behind his work: understand how someone sees a problem before trying to solve it. In his words, it is “the thing I wished existed”.
+              </p>
+            </div>
+          </div>
+          <div className="absolute content-stretch flex flex-col gap-[var(--space-16,16px)] items-start left-0 overflow-clip top-[26px] w-[480px]" data-node-id="328:784" data-name="Label, heading and status">
+            <div className="content-stretch flex flex-col gap-[var(--space-24,24px)] items-start overflow-clip relative shrink-0 w-full" data-node-id="328:785" data-name="Label and heading">
+              <div className="[word-break:break-word] content-stretch flex flex-col font-normal items-start leading-[64px] overflow-clip relative shrink-0 w-full whitespace-nowrap" data-node-id="328:786" data-name="Heading (h2)">
+                <p className="font-['Geist:Regular'] relative shrink-0 text-[56px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-1.12px]" data-node-id="328:787">
+                  Perspective
+                </p>
+                <p className="font-['Libre_Baskerville:Italic'] italic relative shrink-0 text-[52px] text-[color:var(--explore-hero-accent-serif,#14213d)] tracking-[-0.52px]" data-node-id="328:788">
+                  Measures How.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+These styles are contained in the design: Explore/Manuscript/Contents Head: Font(family: "Libre Baskerville", style: Italic, size: 15, weight: 400, lineHeight: 24, letterSpacing: 0), Explore/Hero/Caption: Font(family: "Geist", style: Regular, size: 13, weight: 400, lineHeight: 20, letterSpacing: 0), Explore/Manuscript/Part Title: Font(family: "Libre Baskerville", style: Regular, size: 18, weight: 400, lineHeight: 28, letterSpacing: -0.5), Explore/Manuscript/Running Head: Font(family: "Libre Baskerville", style: Italic, size: 13, weight: 400, lineHeight: 20, letterSpacing: 0), Explore/Manuscript/Opening Desktop: Font(family: "Libre Baskerville", style: Regular, size: 30, weight: 400, lineHeight: 42, letterSpacing: -0.5), Explore/Manuscript/Excerpt Desktop: Font(family: "Libre Baskerville", style: Regular, size: 15, weight: 400, lineHeight: 26, letterSpacing: 0), Explore/Hero/Body: Font(family: "Geist", style: Regular, size: 18, weight: 400, lineHeight: 28, letterSpacing: 0), Explore/Hero/Section Heading Desktop: Font(family: "Geist", style: Regular, size: 56, weight: 400, lineHeight: 64, letterSpacing: -2), Explore/Hero/Section Serif Desktop: Font(family: "Libre Baskerville", style: Italic, size: 52, weight: 400, lineHeight: 64, letterSpacing: -1).
+
+The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

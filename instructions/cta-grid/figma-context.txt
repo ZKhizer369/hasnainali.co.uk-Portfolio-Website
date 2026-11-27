@@ -1,0 +1,526 @@
+import { ShaderFill } from "./lib/custom-effect-runtime/index";
+import { setup as setupCodeComponentId_f036dda8be6a5ce484fa516ea6257d58642f310a_cbbd5be1bf69d428b66ed7675bea3897986bdcc6, render as renderCodeComponentId_f036dda8be6a5ce484fa516ea6257d58642f310a_cbbd5be1bf69d428b66ed7675bea3897986bdcc6, manifest as manifestCodeComponentId_f036dda8be6a5ce484fa516ea6257d58642f310a_cbbd5be1bf69d428b66ed7675bea3897986bdcc6 } from "./lib/custom-effects/CodeComponentId_f036dda8be6a5ce484fa516ea6257d58642f310a_cbbd5be1bf69d428b66ed7675bea3897986bdcc6";
+const imgAndrsrxnArrowUpRight = "https://www.figma.com/api/mcp/asset/53b915da-43dc-4a95-b866-7c9622383351.svg";
+
+export default function Section07LetsConnect() {
+  return (
+    <div className="bg-[var(--explore-hero-bg-base,#f7f7f4)] content-stretch flex flex-col gap-[var(--space-64,64px)] items-center justify-center pb-[var(--space-120,120px)] pt-[var(--section-padding-y,160px)] px-[var(--page-margin,120px)] relative size-full" data-node-id="365:966" data-name="Section 07 — Let's connect">
+      <div aria-hidden className="absolute inset-0 pointer-events-none">
+        <div className="absolute bg-[var(--explore-hero-bg-base,#f7f7f4)] inset-0" />
+        <ShaderFill className="absolute" shader={{ setup: setupCodeComponentId_f036dda8be6a5ce484fa516ea6257d58642f310a_cbbd5be1bf69d428b66ed7675bea3897986bdcc6, render: renderCodeComponentId_f036dda8be6a5ce484fa516ea6257d58642f310a_cbbd5be1bf69d428b66ed7675bea3897986bdcc6, params: { clearWidth: 0.3400000035762787, scanDirection: 0, points: true, shading: 0.5, lineThickness: 1, autoScan: true, scanColor: { r: 0.12200000137090683, g: 0.3100000023841858, b: 0.6389999985694885, a: 1 }, shadeColor: { r: 0.07800000160932541, g: 0.1289999932050705, b: 0.23899999260902405, a: 1 }, scanWidth: 1, depth: 3, clearCentre: 0.699999988079071, scanDuration: 2.4000000953674316, clearHeight: 0.41999998688697815, phase: 3.200000047683716, trail: 0.5, parallax: 0.6000000238418579, scanDelay: 1.600000023841858, linesColor: { r: 0.7879999876022339, g: 0.8040000200271606, b: 0.8309999704360962, a: 1 }, lineOpacity: 1, lineStyle: 0, depthFade: 0.6000000238418579, opacity: 0.6499999761581421, cells: 8 }, manifest: manifestCodeComponentId_f036dda8be6a5ce484fa516ea6257d58642f310a_cbbd5be1bf69d428b66ed7675bea3897986bdcc6 }} />
+      </div>
+      <div className="absolute bg-[rgba(255,255,255,0.01)] inset-[1px_0_-1px_0]" data-node-id="365:969" data-name="BG/Grain" />
+      <div className="content-stretch flex flex-col gap-[var(--space-40,40px)] items-center justify-center overflow-clip relative shrink-0" data-node-id="365:970" data-name="Content">
+        <div className="[word-break:break-word] content-stretch flex flex-col gap-[var(--space-24,24px)] items-center justify-center overflow-clip relative shrink-0 text-center" data-node-id="365:971" data-name="Text block">
+          <p className="font-['Geist:Medium'] font-medium leading-[20px] relative shrink-0 text-[13px] text-[color:var(--explore-hero-text-secondary,#4a5160)] tracking-[1.04px] uppercase whitespace-nowrap" data-node-id="365:972">{`Let's connect`}</p>
+          <div className="content-stretch flex flex-col font-normal items-center justify-center leading-[64px] overflow-clip relative shrink-0 whitespace-nowrap" data-node-id="365:973" data-name="Heading">
+            <p className="font-['Geist:Regular'] relative shrink-0 text-[56px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-1.12px]" data-node-id="365:974">
+              Have something
+            </p>
+            <p className="font-['Libre_Baskerville:Italic'] italic relative shrink-0 text-[52px] text-[color:var(--explore-hero-accent-serif,#14213d)] tracking-[-0.52px]" data-node-id="365:975">
+              worth building?
+            </p>
+          </div>
+          <p className="font-['Geist:Regular'] font-normal leading-[28px] relative shrink-0 text-[18px] text-[color:var(--explore-hero-text-secondary,#4a5160)] w-[560px]" data-node-id="365:976">{`Whether you have a business idea, a collaboration opportunity, or a challenge worth solving, let's start a conversation.`}</p>
+        </div>
+        <div className="content-stretch flex gap-[8px] h-[64px] items-center justify-center px-[34px] py-[var(--space-16,16px)] relative rounded-[16px] shrink-0 w-[205px]" data-node-id="373:969" style={{ backgroundImage: "linear-gradient(90deg, rgb(17, 26, 53) 0%, rgb(26, 39, 80) 24.038%, rgb(10, 15, 31) 55.288%, rgb(31, 47, 96) 75%, rgb(43, 64, 133) 100%)" }} data-name="Button — Get In Touch (→ /contact)">
+          <div className="-translate-y-1/2 absolute h-[47.33px] left-[148px] top-[calc(50%-0.33px)] w-[44.33px]" data-node-id="I373:969;164:2609" data-name="andrsrxn:arrow-up-right">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgAndrsrxnArrowUpRight} />
+          </div>
+          <p className="[word-break:break-word] absolute capitalize font-['Geist:Medium'] font-medium leading-[24px] left-[15px] text-[20px] text-[color:var(--explore-hero-action-text,white)] top-[calc(50%-12px)] whitespace-nowrap" data-node-id="I373:969;140:102">
+            Get in Touch
+          </p>
+        </div>
+      </div>
+      <div className="content-stretch flex gap-[var(--space-32,32px)] items-center justify-center overflow-clip relative shrink-0" data-node-id="373:995" data-name="Social links (verified, external)">
+        <div className="content-stretch flex h-[44px] items-center px-[var(--space-8,8px)] relative rounded-[var(--radius-xs,2px)] shrink-0" data-node-id="373:996" data-name="LinkedIn — https://www.linkedin.com/in/hasnain-ali-eng/">
+          <p className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[24px] relative shrink-0 text-[15px] text-[color:var(--explore-hero-text-secondary,#4a5160)] whitespace-nowrap" data-node-id="I373:996;140:122">
+            LinkedIn
+          </p>
+        </div>
+        <div className="content-stretch flex h-[44px] items-center px-[var(--space-8,8px)] relative rounded-[var(--radius-xs,2px)] shrink-0" data-node-id="373:998" data-name="Instagram — https://www.instagram.com/r0zail/">
+          <p className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[24px] relative shrink-0 text-[15px] text-[color:var(--explore-hero-text-secondary,#4a5160)] whitespace-nowrap" data-node-id="I373:998;140:122">
+            Instagram
+          </p>
+        </div>
+        <div className="content-stretch flex h-[44px] items-center px-[var(--space-8,8px)] relative rounded-[var(--radius-xs,2px)] shrink-0" data-node-id="373:1000" data-name="Facebook — https://www.facebook.com/husnain.ali.79656921">
+          <p className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[24px] relative shrink-0 text-[15px] text-[color:var(--explore-hero-text-secondary,#4a5160)] whitespace-nowrap" data-node-id="I373:1000;140:122">
+            Facebook
+          </p>
+        </div>
+      </div>
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+These styles are contained in the design: Explore/Hero/Section Heading Desktop: Font(family: "Geist", style: Regular, size: 56, weight: 400, lineHeight: 64, letterSpacing: -2), Explore/Hero/Section Serif Desktop: Font(family: "Libre Baskerville", style: Italic, size: 52, weight: 400, lineHeight: 64, letterSpacing: -1), Explore/Hero/Body: Font(family: "Geist", style: Regular, size: 18, weight: 400, lineHeight: 28, letterSpacing: 0), gradiant mesh: , Explore/Hero/Nav: Font(family: "Geist", style: Regular, size: 15, weight: 400, lineHeight: 24, letterSpacing: 0).
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## Explore/Button/Primary
+**Node ID:** 140:111
+
+The only filled action in the Explore heroes. Label: "Start the conversation". 56 px tall. Focus = 2 px ring offset 2 px (focus/ring over bg/base gap). Bound to Explore/Hero (Dark/Light).
+
+## Explore/Nav/Link
+**Node ID:** 140:129
+
+Quiet nav link, 15 px sentence case, 44 px tall target. Hover = primary + underline; Pressed = accent.
+The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.
+IMPORTANT: This design contains authored shader fills and/or effects. Implementing these shaders is part of the requested task, including static, subtle, and decorative shaders. Do NOT omit them, approximate them with CSS or other techniques, or ask whether the user wants them implemented later.
+
+The <ShaderEffect> and <ShaderFill> components require the Figma shader runtime library. Before implementing the shader-backed elements:
+1. Read the shader-runtime-index MCP resource at file://shader-runtime-index.json/.
+2. For EVERY filename returned, read file:///shader-runtime/{filename} using the shader-runtime-file MCP resource template. Preserve the THREE slashes after file:. Example: file:///shader-runtime/components/ShaderFill.tsx. shader-runtime-file is a template name, NOT a URI path.
+3. Copy the runtime and each of the following design-specific shader source files VERBATIM, preserving their paths and resolving all imports.
+4. Keep <ShaderFill> and <ShaderEffect> connected to the rendered component, preserving shader parameters, opacity, and effect order.
+
+If a resource read fails, rediscover its exact URI with resources/list or resources/templates/list and retry. Do NOT infer that resource reads are unsupported from a failed request to a guessed URI. If a required file remains unavailable, report the exact blocked resource without substituting an approximation.
+
+HTML-in-Canvas is a browser API that lets a canvas capture rendered DOM elements as input to graphics rendering. The supplied <ShaderEffect> runtime uses it to apply WebGPU shaders to HTML content. <ShaderFill> renders a shader-generated fill using WebGPU and does NOT require HTML-in-Canvas. The supplied runtime already implements the integration: copy it verbatim and use the provided components; you do not need to recreate it. API specification: https://github.com/WICG/html-in-canvas. If the target browser lacks a required API, preserve the shader implementation and explain the compatibility limitation. Do NOT replace it with CSS or omit it.
+
+Before declaring completion, verify that the provided runtime and shader modules exist, are imported, and are used by the rendered component.
+
+// lib/custom-effects/CodeComponentId_f036dda8be6a5ce484fa516ea6257d58642f310a_cbbd5be1bf69d428b66ed7675bea3897986bdcc6.ts
+// @ts-nocheck
+
+// Property metadata is only used in Figma Design, so this is a no-op.
+function defineProperties(
+  _component: unknown,
+  _properties: unknown,
+): void {}
+
+export default function Effect() { }
+export function setup(device, frame) {
+    var wgsl = `diagnostic(off,derivative_uniformity);
+struct U {
+  a0: vec4f, // aspect, pixel, roomDepth, time
+  a1: vec4f, // eye xyz, thickness (px)
+  a2: vec4f, // cell xyz, line style
+  a3: vec4f, // line rgb, depth fade
+  a4: vec4f, // scan rgb, scanZ
+  a5: vec4f, // shade rgb, scan alpha
+  a6: vec4f, // scan width, trail, shading, points
+  a7: vec4f, // dot radius (px), opacity, clear centre, scan dir
+  a8: vec4f, // clear width, clear height, line opacity, unused
+};
+@group(0) @binding(0) var<uniform> u: U;
+
+struct VsIn {
+  @location(0) pos: vec2f,
+  @location(1) uv: vec2f,
+};
+struct VsOut {
+  @builtin(position) position: vec4f,
+  @location(0) uv: vec2f,
+};
+
+@vertex fn vs_main(inp: VsIn) -> VsOut {
+  var o: VsOut;
+  o.position = vec4f(inp.pos, 0.0, 1.0);
+  o.uv = inp.uv;
+  return o;
+}
+
+struct Hit {
+  face: i32,
+  plane: f32,
+  h: vec3f,
+};
+
+fn sstep(e0: f32, e1: f32, x: f32) -> f32 {
+  let t = clamp((x - e0) / (e1 - e0), 0.0, 1.0);
+  return t * t * (3.0 - 2.0 * t);
+}
+
+fn hash1(p: vec2f) -> f32 {
+  var q = fract(vec3f(p.x, p.y, p.x) * 0.1031);
+  q = q + dot(q, q.yzx + vec3f(33.33));
+  return fract((q.x + q.y) * q.z);
+}
+
+fn hash2(p: vec2f) -> vec2f {
+  var q = fract(vec3f(p.x, p.y, p.x) * vec3f(0.1031, 0.103, 0.0973));
+  q = q + dot(q, q.yzx + vec3f(33.33));
+  return fract((q.xx + q.yz) * q.zy);
+}
+
+fn gridLines(across: f32, along: f32, period: f32, dash: f32, fa: f32, fb: f32) -> f32 {
+  let thick = u.a1.w;
+  let style = u.a2.w;
+  let uu = across / period;
+  let du = fa / period;
+  let d = abs(fract(uu + 0.5) - 0.5) / max(du, 1e-5);
+  let dense = sstep(0.1, 0.4, du);
+  if (style > 1.5) {
+    let c = along / dash * 5.0;
+    let dc = fb / dash * 5.0;
+    let e = abs(fract(c + 0.5) - 0.5) / max(dc, 1e-5);
+    let cov = clamp(thick + 1.0 - length(vec2f(d, e)), 0.0, 1.0);
+    let mean = min(1.0, 3.1416 * (thick + 0.5) * (thick + 0.5) * du * dc);
+    return mix(cov, mean, max(dense, sstep(0.1, 0.4, dc)));
+  }
+  var cov = clamp(thick + 0.5 - d, 0.0, 1.0);
+  var mean = min(1.0, 2.0 * thick * du);
+  if (style > 0.5) {
+    let c = along / dash * 4.0;
+    let dc = fb / dash * 4.0;
+    let e = abs(fract(c + 0.5) - 0.5);
+    let m = clamp((0.25 - e) / max(dc, 1e-5) + 0.5, 0.0, 1.0);
+    cov = cov * mix(m, 0.5, sstep(0.1, 0.4, dc));
+    mean = mean * 0.5;
+  }
+  return mix(cov, mean, dense);
+}
+
+fn depthFade(z: f32) -> f32 {
+  let n = clamp(z / u.a0.z, 0.0, 1.0);
+  return mix(1.0, (exp(-3.0 * n) - 0.0497871) / 0.9502129, u.a3.w);
+}
+
+fn project(eye: vec3f, o: vec3f, face: i32, plane: f32) -> vec3f {
+  let d = o - eye;
+  var t = (plane - o.z) / d.z;
+  if (face == 0) {
+    t = (plane - o.x) / d.x;
+  } else if (face == 1) {
+    t = (plane - o.y) / d.y;
+  }
+  return o + d * t;
+}
+
+fn trace(o: vec3f, d: vec3f) -> Hit {
+  let aspect = u.a0.x;
+  let roomDepth = u.a0.z;
+  let sx = select(-0.5 * aspect, 0.5 * aspect, d.x > 0.0);
+  let sy = select(-0.5, 0.5, d.y > 0.0);
+  let tx = select(1e9, (sx - o.x) / d.x, abs(d.x) > 1e-6);
+  let ty = select(1e9, (sy - o.y) / d.y, abs(d.y) > 1e-6);
+  var t = (roomDepth - o.z) / d.z;
+  var hit: Hit;
+  hit.face = 2;
+  hit.plane = roomDepth;
+  if (tx < t) {
+    hit.face = 0;
+    hit.plane = sx;
+    t = tx;
+  }
+  if (ty < t) {
+    hit.face = 1;
+    hit.plane = sy;
+    t = ty;
+  }
+  hit.h = o + d * t;
+  return hit;
+}
+
+fn faceUv(h: vec3f, face: i32) -> vec2f {
+  let aspect = u.a0.x;
+  if (face == 0) {
+    return vec2f(h.z, h.y + 0.5);
+  }
+  if (face == 1) {
+    return vec2f(h.x + 0.5 * aspect, h.z);
+  }
+  return vec2f(h.x + 0.5 * aspect, h.y + 0.5);
+}
+
+fn over(acc: vec4f, c: vec3f, a: f32) -> vec4f {
+  let al = clamp(a, 0.0, 1.0);
+  return vec4f(c * al, al) + acc * (1.0 - al);
+}
+
+@fragment fn fs_main(@location(0) uv: vec2f) -> @location(0) vec4f {
+  let aspect = u.a0.x;
+  let pix = u.a0.y;
+  let roomDepth = u.a0.z;
+  let time = u.a0.w;
+  let eye = u.a1.xyz;
+  let cells = u.a2.xyz;
+  let lineCol = u.a3.xyz;
+  let scanCol = u.a4.xyz;
+  let scanZ = u.a4.w;
+  let shadeCol = u.a5.xyz;
+  let scanAlpha = u.a5.w;
+  let scanWidth = u.a6.x;
+  let trailLen = u.a6.y;
+  let shading = u.a6.z;
+  let showPoints = u.a6.w;
+  let dotR = u.a7.x;
+  let opacity = u.a7.y;
+  let clearAmt = u.a7.z;
+  let scanDir = u.a7.w;
+  let lineOpacity = u.a8.z;
+
+  let vy = 1.0 - uv.y;
+  let p = vec3f((uv.x - 0.5) * aspect, vy - 0.5, 0.0);
+  let d = p - eye;
+  let hit = trace(p, d);
+  let face = hit.face;
+  let plane = hit.plane;
+  let h = hit.h;
+  let hx = project(eye, p + vec3f(pix, 0.0, 0.0), face, plane);
+  let hy = project(eye, p + vec3f(0.0, pix, 0.0), face, plane);
+  let fuv = faceUv(h, face);
+  let ux = faceUv(hx, face) - fuv;
+  let uy = faceUv(hy, face) - fuv;
+  let foot = vec2f(length(vec2f(ux.x, uy.x)), length(vec2f(ux.y, uy.y)));
+
+  var cell = cells.xy;
+  if (face == 0) {
+    cell = cells.zy;
+  } else if (face == 1) {
+    cell = cells.xz;
+  }
+
+  let minor = max(
+    gridLines(fuv.x, fuv.y, cell.x, cell.y, foot.x, foot.y),
+    gridLines(fuv.y, fuv.x, cell.y, cell.x, foot.y, foot.x)
+  );
+  let major = max(
+    gridLines(fuv.x, fuv.y, cell.x * 4.0, cell.y, foot.x, foot.y),
+    gridLines(fuv.y, fuv.x, cell.y * 4.0, cell.x, foot.y, foot.x)
+  );
+  let grid = max(minor * 0.75, major);
+  let z = h.z;
+  let fade = depthFade(z);
+
+  var zFoot = 0.0;
+  if (face == 0) {
+    zFoot = foot.x;
+  } else if (face == 1) {
+    zFoot = foot.y;
+  }
+  let width = max(scanWidth, zFoot * 1.1);
+  let dz = z - scanZ;
+  let core = exp(-dz * dz / (width * width)) * select(1.0, 0.45, face == 2) * scanAlpha;
+  let behind = -dz * scanDir;
+  let trail = exp(-max(behind, 0.0) / trailLen) * sstep(-width, width * 0.5, behind) * scanAlpha;
+  let spill = exp(-dz * dz / 0.05) * scanAlpha;
+
+  var color = vec4f(0.0);
+
+  if (shading > 0.0) {
+    var gaps = vec2f(0.5 * aspect - abs(h.x), 0.5 - abs(h.y));
+    if (face == 0) {
+      gaps = vec2f(0.5 - abs(h.y), roomDepth - h.z);
+    } else if (face == 1) {
+      gaps = vec2f(0.5 * aspect - abs(h.x), roomDepth - h.z);
+    }
+    let crease = vec2f(1.0) - exp(-max(gaps, vec2f(0.0)) / 0.16);
+    let occlusion = crease.x * crease.y;
+    let lamp = 1.0 / (1.0 + z * z * 0.9);
+    var tilt = 1.0;
+    if (face == 1) {
+      tilt = select(0.85, 1.1, plane < 0.0);
+    } else if (face == 2) {
+      tilt = 0.8;
+    }
+    let shadow = (1.0 - lamp * tilt) * 0.09 + (1.0 - occlusion) * 0.2;
+    color = over(color, shadeCol, shadow * shading * fade);
+    let glowSpill = (spill * 0.5 + trail * 0.12) * fade;
+    color = over(color, scanCol, glowSpill * shading * occlusion * 0.35);
+  }
+
+  let base = grid * fade * lineOpacity;
+  let lit = grid * (core * 1.2 + trail * 0.75) * fade;
+  let sheen = (core * 0.14 + spill * 0.05 + trail * 0.03) * fade;
+  let laser = core * fade;
+  color = over(color, lineCol, base);
+  color = over(color, scanCol, sheen);
+  color = over(color, scanCol, lit);
+  color = over(color, scanCol, laser * 0.9);
+
+  if (showPoints > 0.5) {
+    let spacing = cell / 2.5;
+    let q = fuv / spacing;
+    let id = floor(q);
+    let seed = id + vec2f(f32(face) * 13.7 + plane * 5.3, f32(face) * 3.1);
+    let delta = (q - id - (vec2f(0.2) + 0.6 * hash2(seed))) * spacing;
+    let det = ux.x * uy.y - ux.y * uy.x;
+    let s = vec2f(delta.x * uy.y - delta.y * uy.x, ux.x * delta.y - ux.y * delta.x) / det;
+    let radius = dotR * mix(1.0, 0.55, clamp(z / roomDepth, 0.0, 1.0));
+    let spot = clamp(radius + 0.5 - length(s), 0.0, 1.0);
+    let gap = min(spacing.x / foot.x, spacing.y / foot.y);
+    let r = hash1(seed + vec2f(7.7));
+    let flicker = 0.75 + 0.25 * sin(time * (3.0 + r * 5.0) + r * 40.0);
+    let dots = spot * sstep(5.0, 10.0, gap) * sstep(0.25, 0.6, r) * (0.3 + 0.7 * r * r) * flicker;
+    let hot = core * 2.5;
+    let warm = trail * trail * 1.3;
+    let spark = dots * (hot + warm) * fade;
+    color = over(color, scanCol, spark);
+  }
+
+  let a = color.a;
+  let rgb = color.rgb / max(a, 1e-4);
+  let cw = max(u.a8.x, 0.01);
+  let ch = max(u.a8.y, 0.01);
+  let dist = length(vec2f((uv.x - 0.5) / cw, (vy - 0.5) / ch));
+  let mask = mix(1.0, sstep(0.45, 1.0, dist), clearAmt);
+  return vec4f(rgb, clamp(a * opacity * mask, 0.0, 1.0));
+}
+`;
+    frame.state.module = device.createShaderModule({ code: wgsl });
+    frame.state.pipeline = null;
+    frame.state.pipelineFormat = null;
+    frame.state.quad = device.createBuffer({
+        size: 6 * 4 * 4,
+        usage: GPUBufferUsage.VERTEX,
+        mappedAtCreation: true,
+    });
+    new Float32Array(frame.state.quad.getMappedRange()).set([
+        -1, -1, 0, 1,
+        1, -1, 1, 1,
+        -1, 1, 0, 0,
+        -1, 1, 0, 0,
+        1, -1, 1, 1,
+        1, 1, 1, 0,
+    ]);
+    frame.state.quad.unmap();
+    frame.state.uniforms = device.createBuffer({
+        size: 9 * 16,
+        usage: GPUBufferUsage.UNIFORM | GPUBufferUsage.COPY_DST,
+    });
+}
+export function render(device, frame) {
+    var p = frame.params || {};
+    function num(v, fallback) {
+        var n = Number(v);
+        return Number.isFinite(n) ? n : fallback;
+    }
+    function col(c, fr, fg, fb) {
+        c = c || {};
+        return [num(c.r, fr), num(c.g, fg), num(c.b, fb)];
+    }
+    function clampN(v, lo, hi) {
+        return Math.min(hi, Math.max(lo, v));
+    }
+    var W = Math.max(1, frame.output.width);
+    var H = Math.max(1, frame.output.height);
+    var aspect = W / H;
+    var ratio = Math.max(1, Math.min(W, H) / 900);
+    var cellsN = clampN(Math.round(num(p.cells, 8)), 2, 40);
+    var cy = 1 / cellsN;
+    var cx = aspect / Math.max(1, Math.round(aspect / cy));
+    var depth = clampN(num(p.depth, 3), 0.5, 12);
+    var roomDepth = Math.max(cy, Math.round(depth / cy) * cy);
+    var t = Number(frame.time) * 0.001 + num(p.phase, 1.1);
+    var drift = clampN(num(p.parallax, 0.6), 0, 3);
+    var nx = Math.sin(t * 0.21) * 0.2 + Math.sin(t * 0.083 + 1.3) * 0.12;
+    var ny = Math.sin(t * 0.17 + 2.1) * 0.16;
+    var eyeX = nx * drift * 0.22 * aspect;
+    var eyeY = ny * drift * 0.22;
+    var duration = clampN(num(p.scanDuration, 2.4), 0.3, 20);
+    var delay = clampN(num(p.scanDelay, 1.6), 0, 30);
+    var direction = num(p.scanDirection, 0);
+    var scanZ = 0;
+    var scanAlpha = 0;
+    var scanDir = 1;
+    if (p.autoScan !== false) {
+        var cycle = duration + delay;
+        var sweep = Math.floor(t / cycle);
+        var k = (t - sweep * cycle) / duration;
+        scanDir = direction === 1 || (direction === 2 && sweep % 2 === 1) ? -1 : 1;
+        if (k < 1) {
+            var travel = k * (roomDepth + 0.3) - 0.15;
+            scanZ = scanDir > 0 ? travel : roomDepth - travel;
+            scanAlpha = Math.min(1, k / 0.12) * Math.min(1, (1 - k) / 0.12);
+        }
+    }
+    var lineC = col(p.linesColor, 0.788, 0.804, 0.831);
+    var scanC = col(p.scanColor, 0.122, 0.310, 0.639);
+    var shadeC = col(p.shadeColor, 0.078, 0.129, 0.239);
+    device.queue.writeBuffer(frame.state.uniforms, 0, new Float32Array([
+        aspect, 1 / H, roomDepth, t,
+        eyeX, eyeY, -1.25, clampN(num(p.lineThickness, 1), 0.5, 4) * ratio * 0.5,
+        cx, cy, cy, num(p.lineStyle, 0),
+        lineC[0], lineC[1], lineC[2], clampN(num(p.depthFade, 0.6), 0, 1),
+        scanC[0], scanC[1], scanC[2], scanZ,
+        shadeC[0], shadeC[1], shadeC[2], scanAlpha,
+        0.006 * clampN(num(p.scanWidth, 1), 0.2, 5), 0.04 + clampN(num(p.trail, 0.5), 0, 1) * 1.1, clampN(num(p.shading, 0.5), 0, 1), p.points === false ? 0 : 1,
+        1.8 * ratio, clampN(num(p.opacity, 0.8), 0, 1), clampN(num(p.clearCentre, 0.7), 0, 1), scanDir,
+        clampN(num(p.clearWidth, 0.34), 0.05, 1), clampN(num(p.clearHeight, 0.42), 0.05, 1), clampN(num(p.lineOpacity, 1), 0, 1), 0,
+    ]));
+    var outputFormat = frame.output.format;
+    if (frame.state.pipeline == null || frame.state.pipelineFormat !== outputFormat) {
+        frame.state.pipeline = device.createRenderPipeline({
+            layout: 'auto',
+            vertex: {
+                module: frame.state.module,
+                entryPoint: 'vs_main',
+                buffers: [{
+                        arrayStride: 16,
+                        attributes: [
+                            { shaderLocation: 0, format: 'float32x2', offset: 0 },
+                            { shaderLocation: 1, format: 'float32x2', offset: 8 },
+                        ],
+                    }],
+            },
+            fragment: {
+                module: frame.state.module,
+                entryPoint: 'fs_main',
+                targets: [{ format: outputFormat }],
+            },
+            primitive: { topology: 'triangle-list' },
+        });
+        frame.state.pipelineFormat = outputFormat;
+    }
+    var encoder = device.createCommandEncoder();
+    var pass = encoder.beginRenderPass({
+        colorAttachments: [{
+                view: frame.output.createView(),
+                loadOp: 'clear',
+                clearValue: { r: 0, g: 0, b: 0, a: 0 },
+                storeOp: 'store',
+            }],
+    });
+    pass.setPipeline(frame.state.pipeline);
+    var bindGroup = device.createBindGroup({
+        layout: frame.state.pipeline.getBindGroupLayout(0),
+        entries: [{ binding: 0, resource: { buffer: frame.state.uniforms } }],
+    });
+    pass.setBindGroup(0, bindGroup);
+    pass.setVertexBuffer(0, frame.state.quad);
+    pass.draw(6);
+    pass.end();
+    device.queue.submit([encoder.finish()]);
+}
+defineProperties(Effect, {
+    linesColor: { type: 'color', label: 'Lines colour', defaultValue: { r: 0.788, g: 0.804, b: 0.831, a: 1 } },
+    scanColor: { type: 'color', label: 'Scan colour', defaultValue: { r: 0.122, g: 0.310, b: 0.639, a: 1 } },
+    shadeColor: { type: 'color', label: 'Shade colour', defaultValue: { r: 0.078, g: 0.129, b: 0.239, a: 1 } },
+    opacity: { type: 'number', label: 'Opacity', defaultValue: 0.8, min: 0, max: 1, step: 0.01, control: 'slider' },
+    lineOpacity: { type: 'number', label: 'Line strength', defaultValue: 1, min: 0, max: 1, step: 0.01, control: 'slider' },
+    cells: { type: 'number', label: 'Cells', defaultValue: 8, min: 2, max: 40, step: 1, control: 'slider' },
+    lineThickness: { type: 'number', label: 'Line thickness', defaultValue: 1, min: 0.5, max: 4, step: 0.1, control: 'slider' },
+    lineStyle: { type: 'number', label: 'Line style', defaultValue: 0, control: 'select', options: [{ label: 'Solid', value: 0 }, { label: 'Dashed', value: 1 }, { label: 'Dotted', value: 2 }] },
+    depth: { type: 'number', label: 'Depth', defaultValue: 3, min: 0.5, max: 12, step: 0.1, control: 'slider' },
+    depthFade: { type: 'number', label: 'Depth fade', defaultValue: 0.6, min: 0, max: 1, step: 0.01, control: 'slider' },
+    parallax: { type: 'number', label: 'Drift', defaultValue: 0.6, min: 0, max: 3, step: 0.05, control: 'slider' },
+    shading: { type: 'number', label: 'Shading', defaultValue: 0.5, min: 0, max: 1, step: 0.01, control: 'slider' },
+    points: { type: 'boolean', label: 'Points', defaultValue: true },
+    autoScan: { type: 'boolean', label: 'Auto scan', defaultValue: true },
+    scanDirection: { type: 'number', label: 'Scan direction', defaultValue: 0, control: 'select', options: [{ label: 'Forward', value: 0 }, { label: 'Backward', value: 1 }, { label: 'Ping-pong', value: 2 }] },
+    scanDuration: { type: 'number', label: 'Scan duration (s)', defaultValue: 2.4, min: 0.3, max: 20, step: 0.1, control: 'slider' },
+    scanDelay: { type: 'number', label: 'Scan delay (s)', defaultValue: 1.6, min: 0, max: 30, step: 0.1, control: 'slider' },
+    scanWidth: { type: 'number', label: 'Scan width', defaultValue: 1, min: 0.2, max: 5, step: 0.1, control: 'slider' },
+    trail: { type: 'number', label: 'Trail', defaultValue: 0.5, min: 0, max: 1, step: 0.01, control: 'slider' },
+    phase: { type: 'number', label: 'Time offset (s)', defaultValue: 1.1, min: 0, max: 60, step: 0.1, control: 'slider' },
+    clearCentre: { type: 'number', label: 'Clear centre', defaultValue: 0.7, min: 0, max: 1, step: 0.01, control: 'slider' },
+    clearWidth: { type: 'number', label: 'Clear width', defaultValue: 0.34, min: 0.05, max: 1, step: 0.01, control: 'slider' },
+    clearHeight: { type: 'number', label: 'Clear height', defaultValue: 0.42, min: 0.05, max: 1, step: 0.01, control: 'slider' },
+});
+
+export const manifest = {
+  "isAnimated": true,
+  "name": "Grid Scan — light (Hasnain Ali)",
+  "usesMouse": false,
+  "version": 2
+}
+

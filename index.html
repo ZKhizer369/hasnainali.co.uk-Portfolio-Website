@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="only light" />
+    <meta name="theme-color" content="#f7f7f4" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="description" content="Hasnain Ali — founder, technologist and business builder. Engineer by training. Entrepreneur by choice." />
+    <title>Hasnain Ali — Founder, Technologist & Business Builder</title>
+    <link rel="canonical" href="https://www.hasnainali.co.uk/" />
+    <meta property="og:title" content="Hasnain Ali — Founder, Technologist &amp; Business Builder" />
+    <meta property="og:description" content="Hasnain Ali — founder, technologist and business builder. Engineer by training. Entrepreneur by choice." />
+    <meta property="og:url" content="https://www.hasnainali.co.uk/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Hasnain Ali" />
+    <meta property="og:image" content="https://www.hasnainali.co.uk/assets/hasnain-ali-portrait.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1122" />
+    <meta property="og:image:height" content="1402" />
+    <meta property="og:image:alt" content="Hasnain Ali" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Hasnain Ali — Founder, Technologist &amp; Business Builder" />
+    <meta name="twitter:description" content="Hasnain Ali — founder, technologist and business builder. Engineer by training. Entrepreneur by choice." />
+    <meta name="twitter:image" content="https://www.hasnainali.co.uk/assets/hasnain-ali-portrait.png" />
+    <meta name="twitter:image:alt" content="Hasnain Ali" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "@id": "https://www.hasnainali.co.uk/#person",
+        "name": "Hasnain Ali",
+        "url": "https://www.hasnainali.co.uk/",
+        "image": "https://www.hasnainali.co.uk/assets/hasnain-ali-portrait.png",
+        "email": "contact@hasnainali.co.uk",
+        "jobTitle": "Founder, Technologist & Business Builder",
+        "sameAs": [
+          "https://www.instagram.com/r0zail?mdxt=MXRhdW1za2JzNmNuNA==",
+          "https://www.facebook.com/share/1PqGYMrgWA/",
+          "https://www.linkedin.com/in/hasnain-ali-eng?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+        ]
+      }
+    </script>
+    <style id="loading-splash-style">
+      html[data-loading], html[data-loading] body { overflow: hidden; }
+      html[data-loading] body { margin: 0; }
+      #loading-splash {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: none;
+        place-items: center;
+        background: #f7f7f4;
+        color: #14213d;
+        font-family: 'Geist', sans-serif;
+        line-height: 1;
+      }
+      html[data-loading] #loading-splash { display: grid; }
+      #loading-counter {
+        font-size: clamp(112px, 22vw, 320px);
+        font-weight: 500;
+        font-variant-numeric: tabular-nums;
+        letter-spacing: -0.065em;
+        padding-right: 0.065em;
+      }
+      .loading-status {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+      }
+    </style>
+    <noscript><style>[data-deferred-picture] { display: none !important; }</style></noscript>
+    <script id="site-boot">
+      (() => {
+        const activateDeferredImages = (root = document) => {
+          root.querySelectorAll('[data-deferred-picture]').forEach((picture) => {
+            picture.querySelectorAll('source[data-srcset]').forEach((source) => {
+              source.srcset = source.dataset.srcset;
+            });
+            picture.querySelectorAll('img[data-src]').forEach((image) => {
+              image.loading = 'lazy';
+              image.src = image.dataset.src;
+            });
+            picture.removeAttribute('data-deferred-picture');
+          });
+        };
+        const boot = {
+          state: 'waiting',
+          startedAt: performance.now(),
+          revealDeadline: 10000,
+          layoutReady: false,
+          activateDeferredImages,
+          lockRoot: () => {
+            if (boot.state !== 'waiting') return;
+            const root = document.getElementById('root');
+            root?.setAttribute('inert', '');
+            root?.setAttribute('aria-busy', 'true');
+          },
+          fail: () => release(true),
+        };
+        const release = (failed) => {
+          if (boot.state === 'failed' || (!failed && boot.state === 'complete')) return;
+          boot.state = failed ? 'failed' : 'complete';
+          window.clearTimeout(fallback);
+          document.removeEventListener('site:splash-finished', complete);
+          document.documentElement.removeAttribute('data-loading');
+          document.getElementById('root')?.removeAttribute('inert');
+          document.getElementById('root')?.removeAttribute('aria-busy');
+          document.getElementById('loading-splash')?.remove();
+          document.getElementById('loading-splash-style')?.remove();
+          if (failed) {
+            activateDeferredImages();
+            document.dispatchEvent(new Event('site:boot-failed'));
+          }
+        };
+        const complete = () => release(false);
+        const fallback = window.setTimeout(() => release(true), 12000);
+        window.__SITE_BOOT__ = boot;
+        document.documentElement.dataset.loading = 'boot';
+        document.addEventListener('site:splash-finished', complete, { once: true });
+        window.addEventListener('error', (event) => {
+          if (event.target instanceof HTMLScriptElement && event.target.type === 'module') release(true);
+        }, true);
+        document.addEventListener('DOMContentLoaded', () => {
+          if (boot.state === 'failed') activateDeferredImages();
+        }, { once: true });
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="loading-splash" role="status" aria-live="polite" aria-atomic="true">
+      <span class="loading-status">Loading page</span>
+      <span id="loading-counter" aria-hidden="true">000</span>
+    </div>
+    <div id="root"><!--app-html--></div>
+    <script>
+      window.__SITE_BOOT__?.lockRoot();
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

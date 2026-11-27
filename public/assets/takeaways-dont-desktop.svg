@@ -1,0 +1,6 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Mark &#226;&#128;&#148; Don&#39;t">
+<path d="M16 0.75C24.4223 0.75 31.25 7.57766 31.25 16C31.25 24.4223 24.4223 31.25 16 31.25C7.57766 31.25 0.75 24.4223 0.75 16C0.75 7.57766 7.57766 0.75 16 0.75Z" stroke="#4A5160" stroke-width="1.5"/>
+<path id="Cross" d="M11.5 11.5L16 16M16 16L20.5 20.5M16 16L20.5 11.5M16 16L11.5 20.5" stroke-width="1.5" stroke-linecap="round" stroke="#4A5160"/>
+</g>
+</svg>

@@ -1,0 +1,122 @@
+[
+  {
+    "company": "automation",
+    "sourceNode": "432:2265",
+    "url": "https://www.figma.com/api/mcp/asset/a2352f59-aa67-4ef9-ba39-bb0de296b383.png",
+    "path": "public/assets/ventures/slides/automation/01.png"
+  },
+  {
+    "company": "automation",
+    "sourceNode": "432:2265",
+    "url": "https://www.figma.com/api/mcp/asset/f0f47b15-567b-4357-92a6-bc0d18a7e515.png",
+    "path": "public/assets/ventures/slides/automation/02.png"
+  },
+  {
+    "company": "assistant",
+    "sourceNode": "432:2293",
+    "url": "https://www.figma.com/api/mcp/asset/03d1572f-d53f-4ce9-a30f-09000d1ccc72.png",
+    "path": "public/assets/ventures/slides/assistant/01.png"
+  },
+  {
+    "company": "assistant",
+    "sourceNode": "432:2293",
+    "url": "https://www.figma.com/api/mcp/asset/e03b8bee-11f5-4ae7-8436-ed952593e1ed.png",
+    "path": "public/assets/ventures/slides/assistant/02.png"
+  },
+  {
+    "company": "assistant",
+    "sourceNode": "432:2293",
+    "url": "https://www.figma.com/api/mcp/asset/aa66e32f-f771-427a-831e-6028c12ec93f.png",
+    "path": "public/assets/ventures/slides/assistant/03.png"
+  },
+  {
+    "company": "erp",
+    "sourceNode": "432:2321",
+    "url": "https://www.figma.com/api/mcp/asset/ec3662da-460a-4f72-934e-c66955a3bafb.png",
+    "path": "public/assets/ventures/slides/erp/01.png"
+  },
+  {
+    "company": "erp",
+    "sourceNode": "432:2321",
+    "url": "https://www.figma.com/api/mcp/asset/831a418c-50e7-4441-8cf8-d566b6906687.png",
+    "path": "public/assets/ventures/slides/erp/02.png"
+  },
+  {
+    "company": "erp",
+    "sourceNode": "432:2321",
+    "url": "https://www.figma.com/api/mcp/asset/38179562-4f37-4b7c-b8e2-cec3738fe40b.png",
+    "path": "public/assets/ventures/slides/erp/03.png"
+  },
+  {
+    "company": "katron",
+    "sourceNode": "432:2371",
+    "url": "https://www.figma.com/api/mcp/asset/b8d71084-37e5-451d-bb52-453562557bac.png",
+    "path": "public/assets/ventures/slides/katron/01.png"
+  },
+  {
+    "company": "katron",
+    "sourceNode": "432:2371",
+    "url": "https://www.figma.com/api/mcp/asset/e528d4e8-f51b-4152-8aab-e8a88a5ddfe6.png",
+    "path": "public/assets/ventures/slides/katron/02.png"
+  },
+  {
+    "company": "tusimo",
+    "sourceNode": "432:2401",
+    "url": "https://www.figma.com/api/mcp/asset/1f438b3f-1450-4e0a-9060-5f04721a6eba.png",
+    "path": "public/assets/ventures/slides/tusimo/01.png"
+  },
+  {
+    "company": "tusimo",
+    "sourceNode": "432:2401",
+    "url": "https://www.figma.com/api/mcp/asset/cfe0f520-2670-404d-944e-039454ef6cfa.png",
+    "path": "public/assets/ventures/slides/tusimo/02.png"
+  },
+  {
+    "company": "trenvo",
+    "sourceNode": "432:2435",
+    "url": "https://www.figma.com/api/mcp/asset/7931dd8b-2b84-47c0-8f70-8d9d215ab15e.png",
+    "path": "public/assets/ventures/slides/trenvo/01.png"
+  },
+  {
+    "company": "trenvo",
+    "sourceNode": "432:2435",
+    "url": "https://www.figma.com/api/mcp/asset/53e99560-10e6-48be-98e2-3ead15e07fb3.png",
+    "path": "public/assets/ventures/slides/trenvo/02.png"
+  },
+  {
+    "company": "trenvo",
+    "sourceNode": "432:2435",
+    "url": "https://www.figma.com/api/mcp/asset/acbd9c9a-9a3f-46de-8ac3-8d58f2a53099.png",
+    "path": "public/assets/ventures/slides/trenvo/03.png"
+  },
+  {
+    "company": "haust",
+    "sourceNode": "432:2469",
+    "url": "https://www.figma.com/api/mcp/asset/1a94a123-32ea-40af-b09b-d8344e15184e.png",
+    "path": "public/assets/ventures/slides/haust/01.png"
+  },
+  {
+    "company": "haust",
+    "sourceNode": "432:2469",
+    "url": "https://www.figma.com/api/mcp/asset/9f08c4a1-6339-44bf-96cd-404a196a7966.png",
+    "path": "public/assets/ventures/slides/haust/02.png"
+  },
+  {
+    "company": "haust",
+    "sourceNode": "432:2469",
+    "url": "https://www.figma.com/api/mcp/asset/18a1ef1a-fa34-4591-9fd5-1f02dde7c28e.png",
+    "path": "public/assets/ventures/slides/haust/03.png"
+  },
+  {
+    "company": "hazelift",
+    "sourceNode": "432:2503",
+    "url": "https://www.figma.com/api/mcp/asset/f1568a0b-4bf9-4424-b525-508fb45fee93.png",
+    "path": "public/assets/ventures/slides/hazelift/01.png"
+  },
+  {
+    "company": "hazelift",
+    "sourceNode": "432:2503",
+    "url": "https://www.figma.com/api/mcp/asset/28ce28cb-d65b-424c-9775-1e3a5d483858.png",
+    "path": "public/assets/ventures/slides/hazelift/02.png"
+  }
+]

@@ -1,0 +1,290 @@
+const imgAurtxAutomationMarkCroppedFromOfficialLogo = "https://www.figma.com/api/mcp/asset/16ace863-308b-4d72-815b-d1ef524483ba.png";
+const imgImageAurtxautomationComAbsoluteRotated15OverlapsPanelEdgeBy40 = "https://www.figma.com/api/mcp/asset/97d17fa9-74e7-46ab-92d3-23c207702491.png";
+const imgAurtxDigitalAssistantMarkCroppedFromOfficialLogo = "https://www.figma.com/api/mcp/asset/6b2743de-487a-477c-978d-129e17aaaf6e.png";
+const imgTusimoAdsMarkCroppedFromOfficialLogo = "https://www.figma.com/api/mcp/asset/0f044ad6-49bd-44f9-9466-22b6440a6ee2.png";
+const imgTrenvoMarkCroppedFromOfficialLogo = "https://www.figma.com/api/mcp/asset/ec049ff4-8b7c-4620-89be-ded47bad24a5.png";
+const imgHaustTechnologiesMarkCroppedFromOfficialLogo = "https://www.figma.com/api/mcp/asset/6e367d06-a317-429e-832d-41e42d60ccf4.png";
+const imgHazeliftMarkCroppedFromOfficialLogo = "https://www.figma.com/api/mcp/asset/caae1bd8-5c6b-4994-86a0-fa4c052148f8.png";
+const imgIconClosePlusAt45 = "https://www.figma.com/api/mcp/asset/d33f4fa1-109e-46c4-ab6b-fdf10ad4495c.svg";
+const imgIconPlus = "https://www.figma.com/api/mcp/asset/2268b111-4ce2-424f-9830-91041c3650c0.svg";
+const imgAurtxErpMarkFromOfficialSvg = "https://www.figma.com/api/mcp/asset/b99a7df5-0c5c-4cc3-a993-124f755a47a3.svg";
+
+export default function Section03WhatImBuilding() {
+  return (
+    <div className="bg-[var(--explore-hero-bg-base,#f7f7f4)] content-stretch flex flex-col gap-[var(--space-64,64px)] items-start pb-[var(--space-128,128px)] pt-[var(--space-120,120px)] px-[var(--space-80,80px)] relative size-full" data-node-id="216:169" data-name="Section 03 — What I'm building">
+      <div className="content-stretch flex gap-[var(--space-40,40px)] items-end overflow-clip relative shrink-0 w-full" data-node-id="216:170" data-name="Header (cols 1–6 / 7–12)">
+        <div className="content-stretch flex flex-col gap-[var(--space-16,16px)] items-start overflow-clip relative shrink-0 w-[1060px]" data-node-id="216:171" data-name="Label and heading">
+          <div className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[0] relative shrink-0 text-[56px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-1.12px] whitespace-nowrap" data-node-id="216:173">
+            <p className="leading-[64px] mb-0 whitespace-pre">Businesses Built Around</p>
+            <p className="whitespace-pre">
+              <span className="leading-[64px]">{` `}</span>
+              <span className="[word-break:break-word] font-['Libre_Baskerville:Italic'] font-normal italic leading-[64px]">Practical Growth.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+      <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="216:175" data-name="Accordion (one open at a time)">
+        <div className="content-stretch flex flex-col items-start pb-[var(--space-40,40px)] relative shrink-0 w-full" data-node-id="216:176" data-name="Venture 01 — AURTX Automation">
+          <div className="bg-[var(--field\/mist,#e9edf0)] content-stretch flex flex-col gap-[var(--space-32,32px)] items-start min-h-[480px] overflow-clip pb-[var(--space-40,40px)] pt-[var(--space-32,32px)] px-[var(--space-40,40px)] relative rounded-[24px] shrink-0 w-full" data-node-id="I216:176;207:163" data-name="Panel">
+            <div className="content-stretch flex h-[44px] items-center overflow-clip relative shrink-0 w-full" data-node-id="I216:176;207:164" data-name="Header">
+              <div className="content-stretch flex gap-[16px] items-center overflow-clip relative shrink-0 w-[620px]" data-node-id="I216:176;359:797" data-name="Logo and name">
+                <div className="bg-[var(--explore-hero-bg-base,#f7f7f4)] border border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid overflow-clip relative rounded-[10px] shrink-0 size-[40px]" data-node-id="I216:176;359:798" data-name="Logo">
+                  <div className="absolute h-[26.842px] left-[4px] overflow-clip top-[5.58px] w-[30px]" data-node-id="I216:176;359:798;358:785" data-name="Mark crop (clip)">
+                    <div className="absolute left-[-1.58px] size-[168.316px] top-[-67.89px]" data-node-id="I216:176;359:798;358:786" data-name="AURTX Automation mark (cropped from official logo)">
+                      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgAurtxAutomationMarkCroppedFromOfficialLogo} />
+                    </div>
+                  </div>
+                </div>
+                <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[40px] min-w-px relative text-[32px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-0.32px]" data-node-id="I216:176;207:166">
+                  AURTX Automation
+                </p>
+              </div>
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[24px] min-w-px relative text-[15px] text-[color:var(--explore-hero-text-secondary,#4a5160)]" data-node-id="I216:176;207:167">
+                Residential and commercial automation
+              </p>
+              <div className="border border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid content-stretch flex items-center justify-center relative rounded-[var(--radius-full,999px)] shrink-0 size-[44px]" data-node-id="I216:176;207:168" data-name="Indicator">
+                <div className="relative shrink-0 size-[16px]" data-node-id="I216:176;207:168;207:135" data-name="Icon/close (plus at 45°)">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIconClosePlusAt45} />
+                </div>
+              </div>
+            </div>
+            <div className="content-stretch flex h-[385px] items-start overflow-clip pl-[56px] relative shrink-0 w-full" data-node-id="I216:176;207:171" data-name="Body">
+              <div className="absolute content-stretch flex flex-col gap-[var(--space-24,24px)] items-start left-px overflow-clip top-0 w-[520px]" data-node-id="I216:176;207:172" data-name="Details (cols 1–6)">
+                <p className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[28px] min-w-full relative shrink-0 text-[18px] text-[color:var(--explore-hero-text-secondary,#4a5160)] w-[min-content]" data-node-id="I216:176;207:173">
+                  Residential and commercial automation for smarter homes, offices and lifestyle spaces, from one smart device to complete building automation.
+                </p>
+                <p className="[word-break:break-word] font-['Geist:Medium'] font-medium leading-[20px] relative shrink-0 text-[13px] text-[color:var(--explore-hero-text-secondary,#4a5160)] whitespace-nowrap" data-node-id="I216:176;207:174">
+                  Active · Founded 2025
+                </p>
+                <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-b border-solid content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="I216:176;207:175" data-name="Capabilities">
+                  <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid border-t content-stretch flex items-start overflow-clip py-[var(--space-8,8px)] relative shrink-0 w-full" data-node-id="I216:176;207:176" data-name="Capability row 1">
+                    <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[24px] min-w-px relative text-[15px] text-[color:var(--explore-hero-text-primary,#14213d)]" data-node-id="I216:176;207:177">
+                      Smart home automation
+                    </p>
+                  </div>
+                  <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid border-t content-stretch flex items-start overflow-clip py-[var(--space-8,8px)] relative shrink-0 w-full" data-node-id="I216:176;207:178" data-name="Capability row 2">
+                    <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[24px] min-w-px relative text-[15px] text-[color:var(--explore-hero-text-primary,#14213d)]" data-node-id="I216:176;207:179">
+                      Smart office automation
+                    </p>
+                  </div>
+                  <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid border-t content-stretch flex items-start overflow-clip py-[var(--space-8,8px)] relative shrink-0 w-full" data-node-id="I216:176;207:180" data-name="Capability row 3">
+                    <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[24px] min-w-px relative text-[15px] text-[color:var(--explore-hero-text-primary,#14213d)]" data-node-id="I216:176;207:181">
+                      IoT systems
+                    </p>
+                  </div>
+                  <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid border-t content-stretch flex items-start overflow-clip py-[var(--space-8,8px)] relative shrink-0 w-full" data-node-id="I216:176;207:182" data-name="Capability row 4">
+                    <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[24px] min-w-px relative text-[15px] text-[color:var(--explore-hero-text-primary,#14213d)]" data-node-id="I216:176;207:183">
+                      Security automation
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="absolute bottom-0 flex h-[387.531px] items-center justify-center left-[670.43px] w-[569.572px]" data-node-id="I216:176;207:188">
+            <div className="flex-none rotate-[-1.5deg]">
+              <div className="content-stretch flex h-[373px] items-center justify-center overflow-clip relative rounded-[16px] w-[560px]" data-name="Image — aurtxautomation.com (absolute, rotated 1.5°, overlaps panel edge by 40)">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[16px] size-full" src={imgImageAurtxautomationComAbsoluteRotated15OverlapsPanelEdgeBy40} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-b border-solid content-stretch flex flex-col h-[104px] items-start relative shrink-0 w-full" data-node-id="216:204" data-name="Venture 02 — AURTX Digital Assistant">
+          <div className="content-stretch flex h-[104px] items-center overflow-clip px-[var(--space-40,40px)] relative shrink-0 w-full" data-node-id="I216:204;207:139" data-name="Header">
+            <div className="content-stretch flex gap-[16px] items-center overflow-clip relative shrink-0 w-[620px]" data-node-id="I216:204;359:785" data-name="Logo and name">
+              <div className="bg-[var(--explore-hero-bg-base,#f7f7f4)] border border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid overflow-clip relative rounded-[10px] shrink-0 size-[40px]" data-node-id="I216:204;359:786" data-name="Logo">
+                <div className="absolute h-[21.094px] left-[4px] overflow-clip top-[8.45px] w-[30px]" data-node-id="I216:204;359:786;358:789" data-name="Mark crop (clip)">
+                  <div className="absolute left-[-3.75px] size-[37.5px] top-[-7.97px]" data-node-id="I216:204;359:786;358:790" data-name="AURTX Digital Assistant mark (cropped from official logo)">
+                    <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgAurtxDigitalAssistantMarkCroppedFromOfficialLogo} />
+                  </div>
+                </div>
+              </div>
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[40px] min-w-px relative text-[32px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-0.32px]" data-node-id="I216:204;207:141">
+                AURTX Digital Assistant
+              </p>
+            </div>
+            <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[24px] min-w-px relative text-[15px] text-[color:var(--explore-hero-text-secondary,#4a5160)]" data-node-id="I216:204;207:142">
+              SaaS and WhatsApp intelligence
+            </p>
+            <div className="border border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid content-stretch flex items-center justify-center relative rounded-[var(--radius-full,999px)] shrink-0 size-[44px]" data-node-id="I216:204;207:143" data-name="Indicator">
+              <div className="relative shrink-0 size-[16px]" data-node-id="I216:204;207:143;207:132" data-name="Icon/plus">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIconPlus} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-b border-solid content-stretch flex flex-col h-[104px] items-start relative shrink-0 w-full" data-node-id="300:453" data-name="Venture 08 — AURTX ERP">
+          <div className="content-stretch flex h-[104px] items-center overflow-clip px-[var(--space-40,40px)] relative shrink-0 w-full" data-node-id="I300:453;207:139" data-name="Header">
+            <div className="content-stretch flex gap-[16px] items-center overflow-clip relative shrink-0 w-[620px]" data-node-id="I300:453;359:785" data-name="Logo and name">
+              <div className="bg-[var(--explore-hero-bg-base,#f7f7f4)] border border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid overflow-clip relative rounded-[10px] shrink-0 size-[40px]" data-node-id="I300:453;359:786" data-name="Logo">
+                <div className="absolute inset-[calc(12.5%-0.75px)_calc(12.68%-0.75px)]" data-node-id="I300:453;359:786;357:821" data-name="AURTX ERP mark (from official SVG)">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgAurtxErpMarkFromOfficialSvg} />
+                </div>
+              </div>
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[40px] min-w-px relative text-[32px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-0.32px]" data-node-id="I300:453;207:141">
+                AURTX ERP
+              </p>
+            </div>
+            <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[24px] min-w-px relative text-[15px] text-[color:var(--explore-hero-text-secondary,#4a5160)]" data-node-id="I300:453;207:142">
+              Cloud ERP for business operations
+            </p>
+            <div className="border border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid content-stretch flex items-center justify-center relative rounded-[var(--radius-full,999px)] shrink-0 size-[44px]" data-node-id="I300:453;207:143" data-name="Indicator">
+              <div className="relative shrink-0 size-[16px]" data-node-id="I300:453;207:143;207:132" data-name="Icon/plus">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIconPlus} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-b border-solid content-stretch flex flex-col h-[104px] items-start relative shrink-0 w-full" data-node-id="300:446" data-name="Venture 07 — Katron">
+          <div className="content-stretch flex h-[104px] items-center overflow-clip px-[var(--space-40,40px)] relative shrink-0 w-full" data-node-id="I300:446;207:139" data-name="Header">
+            <div className="content-stretch flex gap-[16px] items-center overflow-clip relative shrink-0 w-[620px]" data-node-id="I300:446;359:785" data-name="Logo and name">
+              <div className="bg-[var(--explore-hero-bg-base,#f7f7f4)] border border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-dashed content-stretch flex items-center justify-center overflow-clip relative rounded-[10px] shrink-0 size-[40px]" data-node-id="I300:446;359:786" data-name="Logo">
+                <p className="[word-break:break-word] font-['Geist:Medium'] font-medium leading-[20px] relative shrink-0 text-[14px] text-[color:var(--explore-hero-text-secondary,#4a5160)] whitespace-nowrap" data-node-id="I300:446;359:786;357:812">
+                  K
+                </p>
+              </div>
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[40px] min-w-px relative text-[32px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-0.32px]" data-node-id="I300:446;207:141">
+                Katron
+              </p>
+            </div>
+            <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[24px] min-w-px relative text-[15px] text-[color:var(--explore-hero-text-secondary,#4a5160)]" data-node-id="I300:446;207:142">
+              [Category to confirm]
+            </p>
+            <div className="border border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid content-stretch flex items-center justify-center relative rounded-[var(--radius-full,999px)] shrink-0 size-[44px]" data-node-id="I300:446;207:143" data-name="Indicator">
+              <div className="relative shrink-0 size-[16px]" data-node-id="I300:446;207:143;207:132" data-name="Icon/plus">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIconPlus} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-b border-solid content-stretch flex flex-col h-[104px] items-start relative shrink-0 w-full" data-node-id="216:228" data-name="Venture 05 — Tusimo Ads">
+          <div className="content-stretch flex h-[104px] items-center overflow-clip px-[var(--space-40,40px)] relative shrink-0 w-full" data-node-id="I216:228;207:139" data-name="Header">
+            <div className="content-stretch flex gap-[16px] items-center overflow-clip relative shrink-0 w-[620px]" data-node-id="I216:228;359:785" data-name="Logo and name">
+              <div className="bg-[var(--explore-hero-text-primary,#14213d)] border border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid overflow-clip relative rounded-[10px] shrink-0 size-[40px]" data-node-id="I216:228;359:786" data-name="Logo">
+                <div className="absolute h-[13.615px] left-[4px] overflow-clip top-[12.19px] w-[30px]" data-node-id="I216:228;359:786;358:801" data-name="Mark crop (clip)">
+                  <div className="absolute left-[-14.08px] size-[58.338px] top-[-18.46px]" data-node-id="I216:228;359:786;358:802" data-name="Tusimo Ads mark (cropped from official logo)">
+                    <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgTusimoAdsMarkCroppedFromOfficialLogo} />
+                  </div>
+                </div>
+              </div>
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[40px] min-w-px relative text-[32px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-0.32px]" data-node-id="I216:228;207:141">
+                Tusimo Ads
+              </p>
+            </div>
+            <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[24px] min-w-px relative text-[15px] text-[color:var(--explore-hero-text-secondary,#4a5160)]" data-node-id="I216:228;207:142">
+              Digital marketing and brand growth
+            </p>
+            <div className="border border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid content-stretch flex items-center justify-center relative rounded-[var(--radius-full,999px)] shrink-0 size-[44px]" data-node-id="I216:228;207:143" data-name="Indicator">
+              <div className="relative shrink-0 size-[16px]" data-node-id="I216:228;207:143;207:132" data-name="Icon/plus">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIconPlus} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-b border-solid content-stretch flex flex-col h-[104px] items-start relative shrink-0 w-full" data-node-id="216:236" data-name="Venture 06 — Trenvo">
+          <div className="content-stretch flex h-[104px] items-center overflow-clip px-[var(--space-40,40px)] relative shrink-0 w-full" data-node-id="I216:236;207:139" data-name="Header">
+            <div className="content-stretch flex gap-[16px] items-center overflow-clip relative shrink-0 w-[620px]" data-node-id="I216:236;359:785" data-name="Logo and name">
+              <div className="bg-[var(--explore-hero-text-primary,#14213d)] border border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid overflow-clip relative rounded-[10px] shrink-0 size-[40px]" data-node-id="I216:236;359:786" data-name="Logo">
+                <div className="absolute h-[30px] left-[5.5px] overflow-clip top-[4px] w-[27px]" data-node-id="I216:236;359:786;358:805" data-name="Mark crop (clip)">
+                  <div className="absolute left-[-28.5px] size-[279px] top-[-121.5px]" data-node-id="I216:236;359:786;358:806" data-name="Trenvo mark (cropped from official logo)">
+                    <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgTrenvoMarkCroppedFromOfficialLogo} />
+                  </div>
+                </div>
+              </div>
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[40px] min-w-px relative text-[32px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-0.32px]" data-node-id="I216:236;207:141">
+                Trenvo
+              </p>
+            </div>
+            <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[24px] min-w-px relative text-[15px] text-[color:var(--explore-hero-text-secondary,#4a5160)]" data-node-id="I216:236;207:142">
+              Brand development and creative production
+            </p>
+            <div className="border border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid content-stretch flex items-center justify-center relative rounded-[var(--radius-full,999px)] shrink-0 size-[44px]" data-node-id="I216:236;207:143" data-name="Indicator">
+              <div className="relative shrink-0 size-[16px]" data-node-id="I216:236;207:143;207:132" data-name="Icon/plus">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIconPlus} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-b border-solid content-stretch flex flex-col h-[104px] items-start relative shrink-0 w-full" data-node-id="216:212" data-name="Venture 03 — HAUST Technologies">
+          <div className="content-stretch flex h-[104px] items-center overflow-clip px-[var(--space-40,40px)] relative shrink-0 w-full" data-node-id="I216:212;207:139" data-name="Header">
+            <div className="content-stretch flex gap-[16px] items-center overflow-clip relative shrink-0 w-[620px]" data-node-id="I216:212;359:785" data-name="Logo and name">
+              <div className="bg-[var(--explore-hero-text-primary,#14213d)] border border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid overflow-clip relative rounded-[10px] shrink-0 size-[40px]" data-node-id="I216:212;359:786" data-name="Logo">
+                <div className="absolute h-[30px] left-[6.18px] overflow-clip top-[4px] w-[25.631px]" data-node-id="I216:212;359:786;358:793" data-name="Mark crop (clip)">
+                  <div className="absolute h-[98.155px] left-0 top-[-36.12px] w-[116.505px]" data-node-id="I216:212;359:786;358:794" data-name="HAUST Technologies mark (cropped from official logo)">
+                    <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgHaustTechnologiesMarkCroppedFromOfficialLogo} />
+                  </div>
+                </div>
+              </div>
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[40px] min-w-px relative text-[32px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-0.32px]" data-node-id="I216:212;207:141">
+                HAUST Technologies
+              </p>
+            </div>
+            <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[24px] min-w-px relative text-[15px] text-[color:var(--explore-hero-text-secondary,#4a5160)]" data-node-id="I216:212;207:142">
+              AI systems and software development
+            </p>
+            <div className="border border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid content-stretch flex items-center justify-center relative rounded-[var(--radius-full,999px)] shrink-0 size-[44px]" data-node-id="I216:212;207:143" data-name="Indicator">
+              <div className="relative shrink-0 size-[16px]" data-node-id="I216:212;207:143;207:132" data-name="Icon/plus">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIconPlus} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-b border-solid content-stretch flex flex-col h-[104px] items-start relative shrink-0 w-full" data-node-id="216:220" data-name="Venture 04 — Hazelift">
+          <div className="content-stretch flex h-[104px] items-center overflow-clip px-[var(--space-40,40px)] relative shrink-0 w-full" data-node-id="I216:220;207:139" data-name="Header">
+            <div className="content-stretch flex gap-[16px] items-center overflow-clip relative shrink-0 w-[620px]" data-node-id="I216:220;359:785" data-name="Logo and name">
+              <div className="bg-[var(--explore-hero-bg-base,#f7f7f4)] border border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid overflow-clip relative rounded-[10px] shrink-0 size-[40px]" data-node-id="I216:220;359:786" data-name="Logo">
+                <div className="absolute h-[30px] left-[4.81px] overflow-clip top-[4px] w-[28.378px]" data-node-id="I216:220;359:786;358:797" data-name="Mark crop (clip)">
+                  <div className="absolute left-0 size-[81.081px] top-[-24.32px]" data-node-id="I216:220;359:786;358:798" data-name="Hazelift mark (cropped from official logo)">
+                    <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgHazeliftMarkCroppedFromOfficialLogo} />
+                  </div>
+                </div>
+              </div>
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[40px] min-w-px relative text-[32px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-0.32px]" data-node-id="I216:220;207:141">
+                Hazelift
+              </p>
+            </div>
+            <p className="[word-break:break-word] flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[24px] min-w-px relative text-[15px] text-[color:var(--explore-hero-text-secondary,#4a5160)]" data-node-id="I216:220;207:142">
+              Industrial engineering and process automation
+            </p>
+            <div className="border border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid content-stretch flex items-center justify-center relative rounded-[var(--radius-full,999px)] shrink-0 size-[44px]" data-node-id="I216:220;207:143" data-name="Indicator">
+              <div className="relative shrink-0 size-[16px]" data-node-id="I216:220;207:143;207:132" data-name="Icon/plus">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIconPlus} />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+These styles are contained in the design: Explore/Hero/Venture Name: Font(family: "Geist", style: Regular, size: 32, weight: 400, lineHeight: 40, letterSpacing: -1), Explore/Hero/Credential: Font(family: "Geist", style: Regular, size: 15, weight: 400, lineHeight: 24, letterSpacing: 0), Explore/Hero/Body: Font(family: "Geist", style: Regular, size: 18, weight: 400, lineHeight: 28, letterSpacing: 0), Explore/Hero/Label: Font(family: "Geist", style: Medium, size: 13, weight: 500, lineHeight: 20, letterSpacing: 0).
+
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## Explore/Accordion/Item
+**Node ID:** 207:246
+
+Ventures accordion row (desktop, 1280). One row open at a time. Rows are buttons with aria-expanded / aria-controls; Enter/Space toggle.
+
+## Explore/Venture/Logo
+**Node ID:** 357:829
+
+Venture symbol marks cropped from the official logo files in "Assets — Venture logos (official)" (never redrawn or recoloured; aspect preserved). White artwork (HAUST, Tusimo Ads, Trenvo) sits on a navy tile; others on bg/base with a 1 px rule stroke. Size 40 desktop accordion, 32 mobile. Katron = PLACEHOLDER only: no official asset supplied — replace before launch.
+
+## Explore/Accordion/Indicator
+**Node ID:** 207:137
+
+Accordion toggle indicator, 44×44 target. Expanded=True shows the plus rotated 45° (animate 0→45°, 300 ms).
+
+The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

@@ -1,0 +1,113 @@
+<frame id="247:423" name="Section 04 — The journey so far" x="-1159" y="2616" width="1440" height="1755">
+  <rounded-rectangle id="247:424" name="BG/Light Tunnel (shader fill)" x="0" y="0" width="1440" height="1755" />
+  <frame id="247:425" name="Chapters (cols 6–12)" x="80" y="322" width="1343" height="805">
+    <frame id="247:426" name="Chapter 01 — Engineering foundation" x="0" y="0" width="1343" height="216">
+      <frame id="247:427" name="Date row (85 px inset)" x="0" y="6" width="1343" height="71">
+        <frame id="247:428" name="Date" x="85" y="0" width="419" height="71">
+          <text id="247:429" name="Date" x="0" y="0" width="419" height="71" />
+        </frame>
+      </frame>
+      <frame id="247:430" name="Content row (280 px inset)" x="0" y="79" width="1343" height="104">
+        <frame id="247:431" name="Content" x="280" y="0" width="1063" height="104">
+          <text id="247:432" name="Number and title" x="0" y="0" width="1063" height="28" />
+          <text id="247:433" name="Fact line" x="0" y="40" width="1063" height="28" />
+          <text id="247:434" name="Detail" x="0" y="80" width="1063" height="24" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="247:435" name="Chapter 02 — International education" x="0" y="216" width="1343" height="275">
+      <frame id="247:436" name="Content row (280 px inset)" x="0" y="151" width="1343" height="104">
+        <frame id="247:437" name="Content" x="280" y="0" width="1063" height="104">
+          <text id="247:438" name="Number and title" x="0" y="0" width="1063" height="28" />
+          <text id="247:439" name="Fact line" x="0" y="40" width="1063" height="28" />
+          <text id="247:440" name="Detail" x="0" y="80" width="1063" height="24" />
+        </frame>
+      </frame>
+      <frame id="247:441" name="Date row (85 px inset)" x="0" y="55" width="1343" height="81">
+        <frame id="247:442" name="Date" x="85" y="0" width="419" height="81">
+          <text id="247:443" name="Date — switch to Azonix Regular 64" x="0" y="0" width="419" height="79" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="247:444" name="Chapter 03 — UK engineering experience" x="0" y="491" width="1343" height="314">
+      <frame id="247:445" name="Date row (85 px inset)" x="0" y="32" width="1343" height="71">
+        <frame id="247:446" name="Date" x="74" y="0" width="456" height="71">
+          <text id="247:447" name="Date — switch to Azonix Regular 64" x="0" y="0" width="474" height="71" />
+        </frame>
+      </frame>
+      <frame id="247:448" name="Content row (280 px inset)" x="0" y="105" width="1343" height="176">
+        <frame id="247:449" name="Content" x="280" y="0" width="1063" height="176">
+          <text id="247:450" name="Number and title" x="0" y="0" width="1063" height="28" />
+          <frame id="247:451" name="Roles" x="0" y="40" width="1063" height="100">
+            <frame id="247:452" name="2022 · Planning Engineer · Stellantis, Ellesmere Port" x="0" y="0" width="1063" height="28">
+              <text id="247:453" name="Year" x="0" y="0" width="96" height="24" />
+              <text id="247:454" name="Entry" x="112" y="0" width="951" height="28" />
+            </frame>
+            <frame id="247:455" name="2022–2023 · Change Management Engineer · Jaguar Land Rover, Halewood" x="0" y="36" width="1063" height="28">
+              <text id="247:456" name="Year" x="0" y="0" width="96" height="24" />
+              <text id="247:457" name="Entry" x="112" y="0" width="951" height="28" />
+            </frame>
+            <frame id="247:458" name="2022 · Lean Six Sigma Green Belt" x="0" y="72" width="1063" height="28">
+              <text id="247:459" name="Year" x="0" y="0" width="96" height="24" />
+              <text id="247:460" name="Entry" x="112" y="0" width="951" height="28" />
+            </frame>
+          </frame>
+          <text id="247:461" name="Detail" x="0" y="152" width="1063" height="24" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="247:462" name="Chapter 05 — Entrepreneurship" x="0" y="1070" width="1343" height="363">
+      <frame id="247:463" name="Date row (85 px inset)" x="0" y="32" width="1343" height="87">
+        <frame id="247:464" name="Date" x="68" y="10" width="576" height="71">
+          <text id="247:465" name="Date — switch to Azonix Regular 64" x="0" y="0" width="647" height="71" />
+        </frame>
+      </frame>
+      <frame id="247:466" name="Content row (280 px inset)" x="0" y="119" width="1343" height="176">
+        <frame id="247:467" name="Content" x="280" y="0" width="1063" height="176">
+          <text id="247:468" name="Number and title" x="0" y="0" width="1063" height="28" />
+          <frame id="247:469" name="Ledger (names and years only)" x="0" y="40" width="1063" height="136">
+            <frame id="247:470" name="2022 · Founder, Tusimo Ads" x="0" y="0" width="1063" height="28">
+              <text id="247:471" name="Year" x="0" y="0" width="96" height="24" />
+              <text id="247:472" name="Entry" x="112" y="0" width="951" height="28" />
+            </frame>
+            <frame id="247:473" name="2023 · Co-founder, Hazelift Ltd, Liverpool" x="0" y="36" width="1063" height="28">
+              <text id="247:474" name="Year" x="0" y="0" width="96" height="24" />
+              <text id="247:475" name="Entry" x="112" y="0" width="951" height="28" />
+            </frame>
+            <frame id="247:476" name="2025 · Founder, AURTX Automation, AURTX Digital Assistant and Trenvo" x="0" y="72" width="1063" height="28">
+              <text id="247:477" name="Year" x="0" y="0" width="96" height="24" />
+              <text id="247:478" name="Entry" x="112" y="0" width="951" height="28" />
+            </frame>
+            <frame id="247:479" name="2026 · Founder, HAUST Technologies" x="0" y="108" width="1063" height="28">
+              <text id="247:480" name="Year" x="0" y="0" width="96" height="24" />
+              <text id="247:481" name="Entry" x="112" y="0" width="951" height="28" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+    <frame id="247:483" name="Chapter 04 — Education and perspective" x="0" y="799" width="1343" height="261">
+      <frame id="247:484" name="Date row (85 px inset)" x="0" y="32" width="1343" height="71">
+        <frame id="247:485" name="Date" x="85" y="0" width="419" height="71">
+          <text id="247:486" name="Date — switch to Azonix Regular 64" x="0" y="0" width="419" height="71" />
+        </frame>
+      </frame>
+      <frame id="247:487" name="Content row (280 px inset)" x="0" y="105" width="1343" height="136">
+        <frame id="247:488" name="Content" x="280" y="0" width="1063" height="136">
+          <text id="247:489" name="Concurrency note" x="0" y="0" width="1063" height="20" />
+          <text id="247:490" name="Number and title" x="0" y="32" width="1063" height="28" />
+          <text id="247:491" name="Fact line" x="0" y="72" width="1063" height="28" />
+          <text id="247:492" name="Detail" x="0" y="112" width="1063" height="24" />
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+  <frame id="247:493" name="Left rail (cols 1–4, sticky on desktop)" x="151" y="57" width="1138" height="194">
+    <frame id="247:494" name="Header" x="0" y="0" width="1138" height="229">
+      <frame id="247:495" name="Label and heading" x="0" y="0" width="1138" height="289">
+        <text id="247:496" name="Heading — Geist + Baskerville Italic (hand-set break)" x="281" y="32" width="577" height="64" />
+      </frame>
+      <text id="247:498" name="Quote (his words, verified)" x="376" y="121" width="387" height="48" />
+    </frame>
+  </frame>
+</frame>

@@ -1,0 +1,1 @@
+<link rel="icon" href="/icon.svg?81bc7b24da0998f7" type="image/svg+xml" sizes="any"/>

@@ -1,0 +1,152 @@
+const imgExploreIconLinkedIn = "https://www.figma.com/api/mcp/asset/3317f5d9-68e3-4b37-a101-460dc697c5ab.svg";
+const imgBgFieldMistLeft = "https://www.figma.com/api/mcp/asset/27fd6f53-a0cb-4a62-839c-789c29171feb.svg";
+const imgBgFieldMintRight = "https://www.figma.com/api/mcp/asset/9437a5de-d775-47dd-9150-5e363e6f3380.svg";
+const imgIcon = "https://www.figma.com/api/mcp/asset/2c0b2a39-0196-44aa-9389-05b24b613569.svg";
+const imgIcon1 = "https://www.figma.com/api/mcp/asset/b44e0c2b-a749-4855-9b3b-ce30987de6b6.svg";
+
+function ExploreIconLinkedIn({ className }: { className?: string }) {
+  return (
+    <div className={className || "relative size-[24px]"} data-node-id="390:1005" data-name="Explore/Icon/LinkedIn">
+      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgExploreIconLinkedIn} />
+    </div>
+  );
+}
+
+export default function FooterDesktop1440() {
+  return (
+    <div className="bg-[var(--explore-hero-bg-base,#f7f7f4)] content-stretch flex flex-col gap-[var(--space-120,120px)] items-start pb-[var(--space-40,40px)] pt-[var(--space-120,120px)] px-[var(--page-margin,120px)] relative size-full" data-node-id="391:1005" data-name="Footer — Desktop 1440">
+      <div className="absolute h-[1300px] left-[-560px] top-[-260px] w-[1100px]" data-node-id="394:1026" data-name="BG/Field mist (left)">
+        <div className="absolute inset-[-15.38%_-18.18%]">
+          <img alt="" className="block max-w-none size-full" src={imgBgFieldMistLeft} />
+        </div>
+      </div>
+      <div className="absolute h-[1300px] left-[900px] top-[-260px] w-[1100px]" data-node-id="394:1025" data-name="BG/Field mint (right)">
+        <div className="absolute inset-[-15.38%_-18.18%]">
+          <img alt="" className="block max-w-none size-full" src={imgBgFieldMintRight} />
+        </div>
+      </div>
+      <div className="absolute bg-[rgba(255,255,255,0.01)] inset-0" data-node-id="394:1024" data-name="BG/Grain" />
+      <div className="content-stretch flex items-start justify-between overflow-clip relative shrink-0 w-full" data-node-id="391:1006" data-name="Top row">
+        <div className="content-stretch flex flex-col gap-[var(--space-32,32px)] items-start overflow-clip relative shrink-0 w-[588px]" data-node-id="391:1007" data-name="Intro (cols 1–6)">
+          <div className="[word-break:break-word] content-stretch flex flex-col font-normal gap-[var(--space-24,24px)] items-start overflow-clip relative shrink-0 w-full" data-node-id="391:1008" data-name="Heading + statement">
+            <div className="content-stretch flex flex-col items-start leading-[64px] overflow-clip relative shrink-0 w-full whitespace-nowrap" data-node-id="391:1009" data-name="Heading">
+              <p className="font-['Geist:Regular'] relative shrink-0 text-[56px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-1.12px]" data-node-id="391:1010">{`Let's build`}</p>
+              <p className="font-['Libre_Baskerville:Italic'] italic relative shrink-0 text-[52px] text-[color:var(--explore-hero-accent-serif,#14213d)] tracking-[-0.52px]" data-node-id="391:1011">
+                what matters.
+              </p>
+            </div>
+            <p className="font-['Geist:Regular'] leading-[28px] relative shrink-0 text-[18px] text-[color:var(--explore-hero-text-secondary,#4a5160)] w-[486px]" data-node-id="391:1012">
+              Exploring ideas, building businesses, and connecting with people who see possibilities worth pursuing.
+            </p>
+          </div>
+          <div className="h-[44px] relative shrink-0 w-[175px]" data-node-id="394:1027" data-name="Email — optical inset (−8 px)">
+            <div className="absolute content-stretch flex h-[44px] items-center left-[-8px] px-[var(--space-8,8px)] rounded-[var(--radius-xs,2px)] top-0" data-node-id="394:1028" data-name="Link — Email (mailto:contact@hasnainali.co.uk)">
+              <p className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[24px] relative shrink-0 text-[15px] text-[color:var(--explore-hero-text-secondary,#4a5160)] whitespace-nowrap" data-node-id="I394:1028;140:122">
+                contact@hasnainali.co.uk
+              </p>
+            </div>
+          </div>
+        </div>
+        <div className="content-stretch flex flex-col gap-[var(--space-12,12px)] items-start overflow-clip relative shrink-0 w-[486px]" data-node-id="391:1015" data-name="Social links (cols 8–12, external)">
+          <div className="content-stretch flex h-[72px] items-center justify-between px-[var(--space-24,24px)] relative rounded-[16px] shrink-0 w-full" data-node-id="391:1016" data-name="LinkedIn — https://www.linkedin.com/in/hasnain-ali-eng/">
+            <div className="absolute bg-[var(--explore-hero-text-primary,#14213d)] inset-0 opacity-4 rounded-[16px]" data-node-id="I391:1016;393:1018" data-name="Surface (text/primary, layer 4%)" />
+            <div className="absolute border border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid inset-0 rounded-[16px]" data-node-id="I391:1016;393:1019" data-name="Border (rule 1 px)" />
+            <p className="[word-break:break-word] font-['Geist:Medium'] font-medium leading-[28px] relative shrink-0 text-[18px] text-[color:var(--explore-hero-text-primary,#14213d)] whitespace-nowrap" data-node-id="I391:1016;390:1012">
+              LinkedIn
+            </p>
+            <ExploreIconLinkedIn className="relative shrink-0 size-[24px]" />
+          </div>
+          <div className="content-stretch flex h-[72px] items-center justify-between px-[var(--space-24,24px)] relative rounded-[16px] shrink-0 w-full" data-node-id="391:1021" data-name="Instagram — https://www.instagram.com/r0zail/">
+            <div className="absolute bg-[var(--explore-hero-text-primary,#14213d)] inset-0 opacity-4 rounded-[16px]" data-node-id="I391:1021;393:1018" data-name="Surface (text/primary, layer 4%)" />
+            <div className="absolute border border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid inset-0 rounded-[16px]" data-node-id="I391:1021;393:1019" data-name="Border (rule 1 px)" />
+            <p className="[word-break:break-word] font-['Geist:Medium'] font-medium leading-[28px] relative shrink-0 text-[18px] text-[color:var(--explore-hero-text-primary,#14213d)] whitespace-nowrap" data-node-id="I391:1021;390:1012">
+              Instagram
+            </p>
+            <div className="relative shrink-0 size-[24px]" data-node-id="I391:1021;390:1013" data-name="Icon">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcon} />
+            </div>
+          </div>
+          <div className="content-stretch flex h-[72px] items-center justify-between px-[var(--space-24,24px)] relative rounded-[16px] shrink-0 w-full" data-node-id="391:1026" data-name="Facebook — https://www.facebook.com/husnain.ali.79656921">
+            <div className="absolute bg-[var(--explore-hero-text-primary,#14213d)] inset-0 opacity-4 rounded-[16px]" data-node-id="I391:1026;393:1018" data-name="Surface (text/primary, layer 4%)" />
+            <div className="absolute border border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid inset-0 rounded-[16px]" data-node-id="I391:1026;393:1019" data-name="Border (rule 1 px)" />
+            <p className="[word-break:break-word] font-['Geist:Medium'] font-medium leading-[28px] relative shrink-0 text-[18px] text-[color:var(--explore-hero-text-primary,#14213d)] whitespace-nowrap" data-node-id="I391:1026;390:1012">
+              Facebook
+            </p>
+            <div className="relative shrink-0 size-[24px]" data-node-id="I391:1026;390:1013" data-name="Icon">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcon1} />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="content-stretch flex flex-col gap-[var(--space-64,64px)] items-start overflow-clip relative shrink-0 w-full" data-node-id="391:1031" data-name="Signature">
+        <div className="h-[154px] relative shrink-0 w-full" data-node-id="391:1032" data-name="Wordmark">
+          <p className="[word-break:break-word] absolute font-['Geist:SemiBold'] font-semibold leading-[166px] left-[-16.59px] text-[207.4px] text-[color:var(--explore-hero-text-primary,#14213d)] top-[-6.43px] tracking-[-6.222px] whitespace-nowrap" data-node-id="391:1033">
+            HASNAIN ALI
+          </p>
+        </div>
+        <div className="content-stretch flex flex-col gap-[var(--space-16,16px)] items-start relative shrink-0 w-full" data-node-id="391:1034" data-name="Bottom bar">
+          <div className="bg-[var(--explore-hero-rule,rgba(20,33,61,0.16))] h-px relative shrink-0 w-full" data-node-id="391:1035" data-name="Separator (rule)" />
+          <div className="content-stretch flex items-center justify-between overflow-clip relative shrink-0 w-[1208px]" data-node-id="391:1036" data-name="Meta row">
+            <p className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[20px] relative shrink-0 text-[13px] text-[color:var(--explore-hero-text-secondary,#4a5160)] whitespace-nowrap" data-node-id="391:1037">
+              © 2026 Hasnain Ali.
+            </p>
+            <div className="content-stretch flex gap-[var(--space-16,16px)] items-center overflow-clip relative shrink-0" data-node-id="391:1038" data-name="Bottom links">
+              <div className="content-stretch flex h-[44px] items-center px-[var(--space-8,8px)] relative rounded-[var(--radius-xs,2px)] shrink-0 w-[57px]" data-node-id="394:1030" data-name="Link — Home (/)" />
+              <div className="content-stretch flex h-[44px] items-center px-[var(--space-8,8px)] relative rounded-[var(--radius-xs,2px)] shrink-0" data-node-id="394:1032" data-name="Link — Contact (/contact)">
+                <p className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[24px] relative shrink-0 text-[15px] text-[color:var(--explore-hero-text-secondary,#4a5160)] whitespace-nowrap" data-node-id="I394:1032;140:122">
+                  Contact
+                </p>
+              </div>
+              <div className="content-stretch flex h-[44px] items-center px-[var(--space-8,8px)] relative rounded-[var(--radius-xs,2px)] shrink-0" data-node-id="394:1034" data-name="Link — Back to top (#top)">
+                <p className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[24px] relative shrink-0 text-[15px] text-[color:var(--explore-hero-text-secondary,#4a5160)] whitespace-nowrap" data-node-id="I394:1034;140:122">
+                  Back to top ↑
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+These styles are contained in the design: Explore/Hero/Section Heading Desktop: Font(family: "Geist", style: Regular, size: 56, weight: 400, lineHeight: 64, letterSpacing: -2), Explore/Hero/Section Serif Desktop: Font(family: "Libre Baskerville", style: Italic, size: 52, weight: 400, lineHeight: 64, letterSpacing: -1), Explore/Hero/Body: Font(family: "Geist", style: Regular, size: 18, weight: 400, lineHeight: 28, letterSpacing: 0), Explore/Hero/Nav: Font(family: "Geist", style: Regular, size: 15, weight: 400, lineHeight: 24, letterSpacing: 0), Explore/Hero/Name: Font(family: "Geist", style: Medium, size: 18, weight: 500, lineHeight: 28, letterSpacing: 0), Explore/Hero/Caption: Font(family: "Geist", style: Regular, size: 13, weight: 400, lineHeight: 20, letterSpacing: 0).
+
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## Explore/Nav/Link
+**Node ID:** 140:129
+
+Quiet nav link, 15 px sentence case, 44 px tall target. Hover = primary + underline; Pressed = accent.
+
+## Explore/Footer/Social Link
+**Node ID:** 390:1025
+
+Footer social row. Label = platform name (Name 18/28, text/primary). Icon = instance swap (Explore/Icon/\*, text/primary). Default: text/primary surface at 4% layer opacity + 1 px rule stroke; Hover: 8% surface, text/primary stroke at 32%, icon nudged 4 px left (paddingRight 28); Focus: 2 px focus/ring outside a 2 px bg/base gap. Width FILL in parent. Opens in new tab.
+
+## Explore/Icon/LinkedIn
+**Node ID:** 390:1005
+
+LinkedIn glyph, 24 px, soft white (bg/base Light). Cloned from akar-icons:linkedin-box-fill (295:775).
+
+## Explore/Icon/Instagram
+**Node ID:** 390:1007
+
+Instagram glyph, 24 px, soft white (bg/base Light). Cloned from ant-design:instagram-filled (295:773).
+
+## Explore/Icon/Facebook
+**Node ID:** 390:1009
+
+Facebook glyph, 24 px, soft white (bg/base Light). Cloned from entypo-social:facebook (295:779).
+
+The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

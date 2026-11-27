@@ -1,0 +1,317 @@
+{
+  "fileKey": "0jfmkfc0psUttTSu13ixSy",
+  "sessionId": "34b96ade-fd09-4427-86c4-e51ff0214fbe",
+  "order": "left-to-right x coordinate; not generated JSX order",
+  "companies": [
+    {
+      "id": "automation",
+      "frame": "488:1622",
+      "screenshot": {
+        "image_url": "https://www.figma.com/api/mcp/asset/0d53f587-d201-4de7-8a80-b9ae17871eba.png",
+        "width": 1024,
+        "height": 381,
+        "format": "png",
+        "original_width": 1962,
+        "original_height": 730
+      },
+      "slots": [
+        {
+          "node": "488:1624",
+          "name": "Image/AURTX Automation — night living room, voice control (client-supplied 2026-10-24)",
+          "geometry": "absolute h-[518px] left-[57px] top-[108px] w-[550px]",
+          "imageClasses": "absolute inset-0 max-w-none object-cover pointer-events-none size-full",
+          "source": "https://www.figma.com/api/mcp/asset/1c84f178-fdf4-4248-a2aa-c7adf66a67ed.png",
+          "x": 57,
+          "destination": "public/assets/ventures/slides/automation/01.png"
+        },
+        {
+          "node": "488:1629",
+          "name": "Image/AURTX Automation — smart device range (client-supplied 2026-10-24)",
+          "geometry": "absolute h-[518px] left-[706px] top-[106px] w-[550px]",
+          "imageClasses": "absolute h-[99.93%] left-[0.03%] max-w-none top-[0.01%] w-[99.97%]",
+          "source": "https://www.figma.com/api/mcp/asset/3e0781a7-7721-49a1-b85c-1c189b024589.png",
+          "x": 706,
+          "destination": "public/assets/ventures/slides/automation/02.png"
+        },
+        {
+          "node": "488:1626",
+          "name": "Image/AURTX Automation — entrance with smart lock (client-supplied 2026-10-24)",
+          "geometry": "absolute h-[518px] left-[1355px] top-[106px] w-[550px]",
+          "imageClasses": "absolute h-[106.18%] left-0 max-w-none top-[-3.09%] w-full",
+          "source": "https://www.figma.com/api/mcp/asset/660924b5-0f73-4ef7-a936-86e16763f8c2.png",
+          "x": 1355,
+          "destination": "public/assets/ventures/slides/automation/03.png"
+        }
+      ]
+    },
+    {
+      "id": "assistant",
+      "frame": "488:1630",
+      "screenshot": {
+        "image_url": "https://www.figma.com/api/mcp/asset/f17e79f1-9742-4dd1-82cb-9bf2b3ebcf41.png",
+        "width": 1024,
+        "height": 393,
+        "format": "png",
+        "original_width": 1906,
+        "original_height": 730
+      },
+      "slots": [
+        {
+          "node": "488:1635",
+          "name": "Image/AURTX Digital Assistant — site hero, laptop dashboard (client-supplied 2026-10-24)",
+          "geometry": "absolute h-[518px] left-[41px] top-[106px] w-[550px]",
+          "imageClasses": "absolute h-[99.89%] left-0 max-w-none top-[0.06%] w-full",
+          "source": "https://www.figma.com/api/mcp/asset/5c209087-c6bb-42ad-bd10-b557b734fe66.png",
+          "x": 41,
+          "destination": "public/assets/ventures/slides/assistant/01.png"
+        },
+        {
+          "node": "488:1621",
+          "name": "image section 1",
+          "geometry": "absolute h-[518px] left-[651px] top-[106px] w-[550px]",
+          "imageClasses": "absolute inset-0 max-w-none object-cover pointer-events-none size-full",
+          "source": "https://www.figma.com/api/mcp/asset/9f8c69cc-1299-4812-b4fc-2fa80c1d2d93.png",
+          "x": 651,
+          "destination": "public/assets/ventures/slides/assistant/02.png"
+        },
+        {
+          "node": "488:1636",
+          "name": "Image/AURTX Digital Assistant — tasks and follow-ups (client-supplied 2026-10-24)",
+          "geometry": "absolute h-[518px] left-[1256px] top-[106px] w-[550px]",
+          "imageClasses": "absolute h-[99.89%] left-0 max-w-none top-[0.05%] w-full",
+          "source": "https://www.figma.com/api/mcp/asset/6704d22e-404e-4ad5-b75b-2ceb53741b6b.png",
+          "x": 1256,
+          "destination": "public/assets/ventures/slides/assistant/03.png"
+        }
+      ]
+    },
+    {
+      "id": "erp",
+      "frame": "488:1637",
+      "screenshot": {
+        "image_url": "https://www.figma.com/api/mcp/asset/58f1eaad-d030-402c-8803-5ac1edf3009b.png",
+        "width": 1024,
+        "height": 393,
+        "format": "png",
+        "original_width": 1906,
+        "original_height": 730
+      },
+      "slots": [
+        {
+          "node": "488:1641",
+          "name": "Image/AURTX ERP — business setup illustration (client-supplied 2026-10-24)",
+          "geometry": "absolute h-[518px] left-[52px] top-[80px] w-[590px]",
+          "imageClasses": "absolute h-[99.95%] left-[-9.49%] max-w-none top-[0.02%] w-[116.1%]",
+          "source": "https://www.figma.com/api/mcp/asset/aa9b6bfd-b5cf-4983-8d23-5925a222a43b.png",
+          "x": 52,
+          "destination": "public/assets/ventures/slides/erp/01.png"
+        },
+        {
+          "node": "488:1642",
+          "name": "Image/AURTX ERP — stock dashboard (client-supplied 2026-10-24)",
+          "geometry": "absolute h-[518px] left-[735px] top-[80px] w-[550px]",
+          "imageClasses": "absolute h-[99.94%] left-0 max-w-none top-[0.03%] w-full",
+          "source": "https://www.figma.com/api/mcp/asset/3ef8dc2b-6eeb-439f-a7d7-ec7ca2d49ab4.png",
+          "x": 735,
+          "destination": "public/assets/ventures/slides/erp/02.png"
+        },
+        {
+          "node": "488:1643",
+          "name": "Image/AURTX ERP — one action, everything stays updated (client-supplied 2026-10-24)",
+          "geometry": "absolute h-[518px] left-[1314px] top-[59px] w-[550px]",
+          "imageClasses": "absolute h-[99.98%] left-0 max-w-none top-[0.01%] w-full",
+          "source": "https://www.figma.com/api/mcp/asset/2840fb56-666a-41a1-aba5-c12283bcbb10.png",
+          "x": 1314,
+          "destination": "public/assets/ventures/slides/erp/03.png"
+        }
+      ]
+    },
+    {
+      "id": "katron",
+      "frame": "488:1644",
+      "screenshot": {
+        "image_url": "https://www.figma.com/api/mcp/asset/b9bdd7bd-7391-4dd2-8847-0c4bcb74b92d.png",
+        "width": 1024,
+        "height": 515,
+        "format": "png",
+        "original_width": 1452,
+        "original_height": 730
+      },
+      "slots": [
+        {
+          "node": "488:1648",
+          "name": "Image/Katron — automotive intelligence overview (client-supplied 2026-10-24)",
+          "geometry": "absolute h-[518px] left-[116px] top-[71px] w-[550px]",
+          "imageClasses": "absolute inset-0 max-w-none object-cover pointer-events-none size-full",
+          "source": "https://www.figma.com/api/mcp/asset/e0544f43-ee2a-4b43-86cb-d5358403dcb2.png",
+          "x": 116,
+          "destination": "public/assets/ventures/slides/katron/01.png"
+        },
+        {
+          "node": "488:1649",
+          "name": "Image/Katron — app beside car (client-supplied 2026-10-24)",
+          "geometry": "absolute h-[510px] left-[786px] top-[71px] w-[550px]",
+          "imageClasses": "absolute inset-0 max-w-none object-cover pointer-events-none size-full",
+          "source": "https://www.figma.com/api/mcp/asset/d42d2b30-cc92-45b6-af79-ced3d7e6f10a.png",
+          "x": 786,
+          "destination": "public/assets/ventures/slides/katron/02.png"
+        }
+      ]
+    },
+    {
+      "id": "tusimo",
+      "frame": "488:1650",
+      "screenshot": {
+        "image_url": "https://www.figma.com/api/mcp/asset/0d89d3e5-95a0-46f9-a945-90c83c5ea881.png",
+        "width": 1024,
+        "height": 393,
+        "format": "png",
+        "original_width": 1906,
+        "original_height": 730
+      },
+      "slots": [
+        {
+          "node": "488:1660",
+          "name": "Image/Tusimo Ads — laptop campaign dashboard (client-supplied 2026-10-24)",
+          "geometry": "absolute h-[510px] left-[70px] top-[103px] w-[550px]",
+          "imageClasses": "absolute inset-0 max-w-none object-cover pointer-events-none size-full",
+          "source": "https://www.figma.com/api/mcp/asset/c8b8bba5-7c9c-4569-a4d7-60a1e9aa7a2f.png",
+          "x": 70,
+          "destination": "public/assets/ventures/slides/tusimo/01.png"
+        },
+        {
+          "node": "488:1661",
+          "name": "Image/Tusimo Ads — laptop campaign dashboard (client-supplied 2026-10-24)",
+          "geometry": "absolute h-[510px] left-[700px] top-[113px] w-[550px]",
+          "imageClasses": "absolute inset-0 max-w-none object-cover pointer-events-none size-full",
+          "source": "https://www.figma.com/api/mcp/asset/c8b8bba5-7c9c-4569-a4d7-60a1e9aa7a2f.png",
+          "x": 700,
+          "destination": "public/assets/ventures/slides/tusimo/01.png"
+        },
+        {
+          "node": "488:1662",
+          "name": "Image/Trenvo — social post (client-supplied 2026-10-24)",
+          "geometry": "absolute h-[518px] left-[1330px] top-[113px] w-[550px]",
+          "imageClasses": "absolute inset-0 max-w-none object-cover pointer-events-none size-full",
+          "source": "https://www.figma.com/api/mcp/asset/d27ce81f-5523-4896-bab5-dd9b2a450e4b.png",
+          "x": 1330,
+          "destination": "public/assets/ventures/slides/tusimo/03.png"
+        }
+      ]
+    },
+    {
+      "id": "trenvo",
+      "frame": "488:1654",
+      "screenshot": {
+        "image_url": "https://www.figma.com/api/mcp/asset/16edbfdb-13bc-4641-a0a0-569bc9de98e7.png",
+        "width": 1024,
+        "height": 393,
+        "format": "png",
+        "original_width": 1906,
+        "original_height": 730
+      },
+      "slots": [
+        {
+          "node": "488:1663",
+          "name": "Image/Trenvo — services overview (client-supplied 2026-10-24)",
+          "geometry": "absolute h-[518px] left-0 top-[106px] w-[550px]",
+          "imageClasses": "absolute inset-0 max-w-none object-cover pointer-events-none size-full",
+          "source": "https://www.figma.com/api/mcp/asset/1c2a2097-1a01-460c-95de-989612b5255d.png",
+          "x": 0,
+          "destination": "public/assets/ventures/slides/trenvo/01.png"
+        },
+        {
+          "node": "488:1664",
+          "name": "Image/Trenvo — Read, Make, Run, Learn cycle (client-supplied 2026-10-24)",
+          "geometry": "absolute h-[518px] left-[613px] top-[106px] w-[550px]",
+          "imageClasses": "absolute inset-0 max-w-none object-cover pointer-events-none size-full",
+          "source": "https://www.figma.com/api/mcp/asset/d4303f40-6c97-408d-a99e-8b723e18f95d.png",
+          "x": 613,
+          "destination": "public/assets/ventures/slides/trenvo/02.png"
+        },
+        {
+          "node": "488:1665",
+          "name": "Image/Trenvo — laptop dashboard (client-supplied 2026-10-24)",
+          "geometry": "absolute h-[518px] left-[1288px] top-[106px] w-[550px]",
+          "imageClasses": "absolute inset-0 max-w-none object-cover pointer-events-none size-full",
+          "source": "https://www.figma.com/api/mcp/asset/e832f13b-1c07-44f3-a7e1-6cfe19822040.png",
+          "x": 1288,
+          "destination": "public/assets/ventures/slides/trenvo/03.png"
+        }
+      ]
+    },
+    {
+      "id": "haust",
+      "frame": "488:1666",
+      "screenshot": {
+        "image_url": "https://www.figma.com/api/mcp/asset/b5c199b6-18be-405e-9634-340609fd77b0.png",
+        "width": 1024,
+        "height": 393,
+        "format": "png",
+        "original_width": 1906,
+        "original_height": 730
+      },
+      "slots": [
+        {
+          "node": "488:1670",
+          "name": "Image/HAUST Technologies — services overview (client-supplied 2026-10-24)",
+          "geometry": "absolute h-[518px] left-[104px] top-[106px] w-[550px]",
+          "imageClasses": "absolute inset-0 max-w-none object-cover pointer-events-none size-full",
+          "source": "https://www.figma.com/api/mcp/asset/0bddcf9d-ad23-4a81-8da1-639587500159.png",
+          "x": 104,
+          "destination": "public/assets/ventures/slides/haust/01.png"
+        },
+        {
+          "node": "488:1671",
+          "name": "Image/HAUST Technologies — platform, server cube (client-supplied 2026-10-24)",
+          "geometry": "absolute h-[518px] left-[730px] top-[106px] w-[550px]",
+          "imageClasses": "absolute inset-0 max-w-none object-cover pointer-events-none size-full",
+          "source": "https://www.figma.com/api/mcp/asset/9167fed6-0d49-4669-9e45-fb8fc82a0ed0.png",
+          "x": 730,
+          "destination": "public/assets/ventures/slides/haust/02.png"
+        },
+        {
+          "node": "488:1672",
+          "name": "Image/HAUST Technologies — laptop with services row (client-supplied 2026-10-24)",
+          "geometry": "absolute h-[518px] left-[1356px] top-[106px] w-[550px]",
+          "imageClasses": "absolute inset-0 max-w-none object-cover pointer-events-none size-full",
+          "source": "https://www.figma.com/api/mcp/asset/60e83a07-bcd4-41c5-868a-5eba805ff234.png",
+          "x": 1356,
+          "destination": "public/assets/ventures/slides/haust/03.png"
+        }
+      ]
+    },
+    {
+      "id": "hazelift",
+      "frame": "488:1673",
+      "screenshot": {
+        "image_url": "https://www.figma.com/api/mcp/asset/9db262dd-20c1-4085-9528-ee4ab2881784.png",
+        "width": 1024,
+        "height": 515,
+        "format": "png",
+        "original_width": 1452,
+        "original_height": 730
+      },
+      "slots": [
+        {
+          "node": "488:1676",
+          "name": "Image/Hazelift — laptop with services row (client-supplied 2026-10-24)",
+          "geometry": "absolute h-[518px] left-[176px] top-[106px] w-[550px]",
+          "imageClasses": "absolute h-full left-[0.15%] max-w-none top-0 w-[99.7%]",
+          "source": "https://www.figma.com/api/mcp/asset/2b4842ca-c71e-4085-bc04-d976a90bfe19.png",
+          "x": 176,
+          "destination": "public/assets/ventures/slides/hazelift/01.png"
+        },
+        {
+          "node": "488:1677",
+          "name": "Image/Hazelift — services overview (client-supplied 2026-10-24)",
+          "geometry": "absolute h-[518px] left-[845px] top-[106px] w-[550px]",
+          "imageClasses": "absolute h-[99.75%] left-0 max-w-none top-[0.13%] w-full",
+          "source": "https://www.figma.com/api/mcp/asset/a3d3da73-f76b-4691-9c5d-2b8d32cb74d3.png",
+          "x": 845,
+          "destination": "public/assets/ventures/slides/hazelift/02.png"
+        }
+      ]
+    }
+  ]
+}

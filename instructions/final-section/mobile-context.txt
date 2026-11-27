@@ -1,0 +1,210 @@
+const imgMarkDont = "https://www.figma.com/api/mcp/asset/cca265e0-1e52-4353-b769-a72fe2fd5349.svg";
+const imgMarkDo = "https://www.figma.com/api/mcp/asset/d9d56ba7-6f73-417c-8b93-2b5f0961e713.svg";
+
+export default function Section06BusinessTakeawaysMobile() {
+  return (
+    <div className="bg-[var(--explore-hero-bg-base,#f7f7f4)] content-stretch flex flex-col gap-[var(--space-40,40px)] items-start pb-[var(--space-80,80px)] pt-[var(--space-64,64px)] px-[var(--space-24,24px)] relative size-full" data-node-id="317:653" data-name="Section 06 — Business Takeaways — Mobile">
+      <div className="content-stretch flex flex-col gap-[var(--space-24,24px)] items-start overflow-clip relative shrink-0 w-full" data-node-id="317:654" data-name="Label, heading and intro">
+        <div className="content-stretch flex flex-col gap-[var(--space-16,16px)] items-start overflow-clip relative shrink-0 w-full" data-node-id="317:655" data-name="Heading">
+          <div className="[word-break:break-word] content-stretch flex flex-col font-normal items-start leading-[40px] overflow-clip relative shrink-0 w-full whitespace-nowrap" data-node-id="317:657" data-name="Heading (h2)">
+            <p className="font-['Geist:Regular'] relative shrink-0 text-[34px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-0.68px]" data-node-id="317:658">
+              Lessons from
+            </p>
+            <p className="font-['Libre_Baskerville:Italic'] italic relative shrink-0 text-[30px] text-[color:var(--explore-hero-accent-serif,#14213d)] tracking-[-0.3px]" data-node-id="317:659">
+              building.
+            </p>
+          </div>
+        </div>
+        <p className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[24px] relative shrink-0 text-[16px] text-[color:var(--explore-hero-text-secondary,#4a5160)] w-full" data-node-id="317:660">
+          Building a business is not just about what you choose to pursue. It’s also about knowing what to question, simplify, and leave behind.
+        </p>
+      </div>
+      <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="317:661" data-name="Rows">
+        <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid border-t content-stretch flex flex-col gap-[var(--space-16,16px)] items-start py-[var(--space-32,32px)] relative shrink-0 w-full" data-node-id="317:662" data-name="Row 01 — Honest answers">
+          <div className="content-stretch flex gap-[var(--space-12,12px)] items-baseline overflow-clip relative shrink-0 w-full" data-node-id="I317:662;315:625" data-name="Number and topic">
+            <p className="[word-break:break-word] font-['Geist:Medium'] font-medium leading-[28px] relative shrink-0 text-[18px] text-[color:var(--explore-hero-text-primary,#14213d)] whitespace-nowrap" data-node-id="I317:662;315:627">
+              Honest answers
+            </p>
+          </div>
+          <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="I317:662;315:628" data-name="Pair">
+            <div className="content-stretch flex gap-[var(--space-16,16px)] items-start overflow-clip px-[20px] relative shrink-0 w-full" data-node-id="I317:662;315:629" data-name="Don't cell">
+              <div className="relative shrink-0 size-[28px]" data-node-id="I317:662;315:630" data-name="Mark — Don't">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMarkDont} />
+              </div>
+              <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col font-['Geist:Regular'] font-normal gap-[var(--space-4,4px)] items-start min-w-px overflow-clip pt-[2px] relative text-[color:var(--explore-hero-text-secondary,#4a5160)]" data-node-id="I317:662;315:632" data-name="Text">
+                <p className="leading-[24px] relative shrink-0 text-[17px] w-full" data-node-id="I317:662;315:633">
+                  Tell people what they want to hear to keep a deal alive.
+                </p>
+                <p className="leading-[22px] relative shrink-0 text-[15px] w-full" data-node-id="I317:662;315:634">
+                  Vague promises feel safe in the meeting and cost far more in delivery.
+                </p>
+              </div>
+            </div>
+            <div className="content-stretch flex items-start overflow-clip pl-[33.5px] py-[4px] relative shrink-0 w-full" data-node-id="I317:662;315:635" data-name="Connector">
+              <div className="bg-[var(--explore-hero-rule,rgba(20,33,61,0.16))] h-[24px] relative shrink-0 w-px" data-node-id="I317:662;315:636" data-name="Connector line" />
+            </div>
+            <div className="bg-[var(--field\/mist,#e9edf0)] content-stretch flex gap-[var(--space-16,16px)] items-start overflow-clip p-[20px] relative rounded-[12px] shrink-0 w-full" data-node-id="I317:662;315:637" data-name="Do cell">
+              <div className="relative shrink-0 size-[28px]" data-node-id="I317:662;315:638" data-name="Mark — Do">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMarkDo} />
+              </div>
+              <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[var(--space-4,4px)] items-start min-w-px overflow-clip pt-[2px] relative" data-node-id="I317:662;315:640" data-name="Text">
+                <p className="font-['Geist:Medium'] font-medium leading-[24px] relative shrink-0 text-[17px] text-[color:var(--explore-hero-text-primary,#14213d)] w-full" data-node-id="I317:662;315:641">
+                  Give a clear answer, even when it’s a no.
+                </p>
+                <div className="font-['Geist:Regular'] font-normal leading-[0] relative shrink-0 text-[15px] text-[color:var(--explore-hero-text-secondary,#4a5160)] w-full" data-node-id="I317:662;315:642">
+                  <p className="leading-[22px] mb-0">A proposal, a referral, or a straight</p>
+                  <p className="leading-[22px] mb-0">no — every conversation should end</p>
+                  <p className="leading-[22px]">with a defined outcome.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid border-t content-stretch flex flex-col gap-[var(--space-16,16px)] items-start py-[var(--space-32,32px)] relative shrink-0 w-full" data-node-id="317:681" data-name="Row 02 — Focus & priorities">
+          <div className="content-stretch flex gap-[var(--space-12,12px)] items-baseline overflow-clip relative shrink-0 w-full" data-node-id="I317:681;315:625" data-name="Number and topic">
+            <p className="[word-break:break-word] font-['Geist:Medium'] font-medium leading-[28px] relative shrink-0 text-[18px] text-[color:var(--explore-hero-text-primary,#14213d)] whitespace-nowrap" data-node-id="I317:681;315:627">{`Focus & priorities`}</p>
+          </div>
+          <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="I317:681;315:628" data-name="Pair">
+            <div className="content-stretch flex gap-[var(--space-16,16px)] items-start overflow-clip px-[20px] relative shrink-0 w-full" data-node-id="I317:681;315:629" data-name="Don't cell">
+              <div className="relative shrink-0 size-[28px]" data-node-id="I317:681;315:630" data-name="Mark — Don't">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMarkDont} />
+              </div>
+              <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col font-['Geist:Regular'] font-normal gap-[var(--space-4,4px)] items-start leading-[0] min-w-px overflow-clip pt-[2px] relative text-[color:var(--explore-hero-text-secondary,#4a5160)]" data-node-id="I317:681;315:632" data-name="Text">
+                <div className="relative shrink-0 text-[17px] w-full" data-node-id="I317:681;315:633">
+                  <p className="leading-[24px] mb-0">Confuse pursuing more</p>
+                  <p className="leading-[24px] mb-0">opportunities with making</p>
+                  <p className="leading-[24px]">more progress.</p>
+                </div>
+                <div className="relative shrink-0 text-[15px] w-full" data-node-id="I317:681;315:634">
+                  <p className="leading-[22px] mb-0">Too many competing priorities can</p>
+                  <p className="leading-[22px] mb-0">divide attention, resources,</p>
+                  <p className="leading-[22px]">and execution.</p>
+                </div>
+              </div>
+            </div>
+            <div className="content-stretch flex items-start overflow-clip pl-[33.5px] py-[4px] relative shrink-0 w-full" data-node-id="I317:681;315:635" data-name="Connector">
+              <div className="bg-[var(--explore-hero-rule,rgba(20,33,61,0.16))] h-[24px] relative shrink-0 w-px" data-node-id="I317:681;315:636" data-name="Connector line" />
+            </div>
+            <div className="bg-[var(--field\/mist,#e9edf0)] content-stretch flex gap-[var(--space-16,16px)] items-start overflow-clip p-[20px] relative rounded-[12px] shrink-0 w-full" data-node-id="I317:681;315:637" data-name="Do cell">
+              <div className="relative shrink-0 size-[28px]" data-node-id="I317:681;315:638" data-name="Mark — Do">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMarkDo} />
+              </div>
+              <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[var(--space-4,4px)] items-start min-w-px overflow-clip pt-[2px] relative" data-node-id="I317:681;315:640" data-name="Text">
+                <p className="font-['Geist:Medium'] font-medium leading-[24px] relative shrink-0 text-[17px] text-[color:var(--explore-hero-text-primary,#14213d)] w-full" data-node-id="I317:681;315:641">
+                  Choose where your effort can create the greatest value.
+                </p>
+                <p className="font-['Geist:Regular'] font-normal leading-[22px] relative shrink-0 text-[15px] text-[color:var(--explore-hero-text-secondary,#4a5160)] w-full" data-node-id="I317:681;315:642">
+                  Focus on opportunities that combine real customer demand, clear capabilities, and measurable business potential.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid border-t content-stretch flex flex-col gap-[var(--space-16,16px)] items-start py-[var(--space-32,32px)] relative shrink-0 w-full" data-node-id="317:700" data-name="Row 03 — Building systems">
+          <div className="content-stretch flex gap-[var(--space-12,12px)] items-baseline overflow-clip relative shrink-0 w-full" data-node-id="I317:700;315:625" data-name="Number and topic">
+            <p className="[word-break:break-word] font-['Geist:Medium'] font-medium leading-[28px] relative shrink-0 text-[18px] text-[color:var(--explore-hero-text-primary,#14213d)] whitespace-nowrap" data-node-id="I317:700;315:627">
+              Building systems
+            </p>
+          </div>
+          <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="I317:700;315:628" data-name="Pair">
+            <div className="content-stretch flex gap-[var(--space-16,16px)] items-start overflow-clip px-[20px] relative shrink-0 w-full" data-node-id="I317:700;315:629" data-name="Don't cell">
+              <div className="relative shrink-0 size-[28px]" data-node-id="I317:700;315:630" data-name="Mark — Don't">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMarkDont} />
+              </div>
+              <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col font-['Geist:Regular'] font-normal gap-[var(--space-4,4px)] items-start min-w-px overflow-clip pt-[2px] relative text-[color:var(--explore-hero-text-secondary,#4a5160)]" data-node-id="I317:700;315:632" data-name="Text">
+                <p className="leading-[24px] relative shrink-0 text-[17px] w-full" data-node-id="I317:700;315:633">
+                  Build a business that depends on you for every decision.
+                </p>
+                <p className="leading-[22px] relative shrink-0 text-[15px] w-full" data-node-id="I317:700;315:634">
+                  When everything requires the founder’s involvement, growth creates more bottlenecks instead of greater freedom.
+                </p>
+              </div>
+            </div>
+            <div className="content-stretch flex items-start overflow-clip pl-[33.5px] py-[4px] relative shrink-0 w-full" data-node-id="I317:700;315:635" data-name="Connector">
+              <div className="bg-[var(--explore-hero-rule,rgba(20,33,61,0.16))] h-[24px] relative shrink-0 w-px" data-node-id="I317:700;315:636" data-name="Connector line" />
+            </div>
+            <div className="bg-[var(--field\/mist,#e9edf0)] content-stretch flex gap-[var(--space-16,16px)] items-start overflow-clip p-[20px] relative rounded-[12px] shrink-0 w-full" data-node-id="I317:700;315:637" data-name="Do cell">
+              <div className="relative shrink-0 size-[28px]" data-node-id="I317:700;315:638" data-name="Mark — Do">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMarkDo} />
+              </div>
+              <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[var(--space-4,4px)] items-start min-w-px overflow-clip pt-[2px] relative" data-node-id="I317:700;315:640" data-name="Text">
+                <p className="font-['Geist:Medium'] font-medium leading-[24px] relative shrink-0 text-[17px] text-[color:var(--explore-hero-text-primary,#14213d)] w-full" data-node-id="I317:700;315:641">
+                  Build systems that allow people and businesses to grow.
+                </p>
+                <div className="font-['Geist:Regular'] font-normal leading-[0] relative shrink-0 text-[15px] text-[color:var(--explore-hero-text-secondary,#4a5160)] w-full" data-node-id="I317:700;315:642">
+                  <p className="leading-[22px] mb-0">Establish clear processes,</p>
+                  <p className="leading-[22px] mb-0">meaningful ownership, and</p>
+                  <p className="leading-[22px] mb-0">repeatable ways of working that</p>
+                  <p className="leading-[22px] mb-0">don’t depend on</p>
+                  <p className="leading-[22px]">constant supervision.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid border-t content-stretch flex flex-col gap-[var(--space-16,16px)] items-start py-[var(--space-32,32px)] relative shrink-0 w-full" data-node-id="317:719" data-name="Row 04 — Decisions & growth">
+          <div className="content-stretch flex gap-[var(--space-12,12px)] items-baseline overflow-clip relative shrink-0 w-full" data-node-id="I317:719;315:625" data-name="Number and topic">
+            <p className="[word-break:break-word] font-['Geist:Medium'] font-medium leading-[28px] relative shrink-0 text-[18px] text-[color:var(--explore-hero-text-primary,#14213d)] whitespace-nowrap" data-node-id="I317:719;315:627">{`Decisions & growth`}</p>
+          </div>
+          <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="I317:719;315:628" data-name="Pair">
+            <div className="content-stretch flex gap-[var(--space-16,16px)] items-start overflow-clip px-[20px] relative shrink-0 w-full" data-node-id="I317:719;315:629" data-name="Don't cell">
+              <div className="relative shrink-0 size-[28px]" data-node-id="I317:719;315:630" data-name="Mark — Don't">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMarkDont} />
+              </div>
+              <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col font-['Geist:Regular'] font-normal gap-[var(--space-4,4px)] items-start min-w-px overflow-clip pt-[2px] relative text-[color:var(--explore-hero-text-secondary,#4a5160)]" data-node-id="I317:719;315:632" data-name="Text">
+                <p className="leading-[24px] relative shrink-0 text-[17px] w-full" data-node-id="I317:719;315:633">
+                  Mistake activity, assumptions, or constant improvements for actual progress.
+                </p>
+                <p className="leading-[22px] relative shrink-0 text-[15px] w-full" data-node-id="I317:719;315:634">
+                  A polished product and a busy team mean little if the business isn’t producing meaningful results.
+                </p>
+              </div>
+            </div>
+            <div className="content-stretch flex items-start overflow-clip pl-[33.5px] py-[4px] relative shrink-0 w-full" data-node-id="I317:719;315:635" data-name="Connector">
+              <div className="bg-[var(--explore-hero-rule,rgba(20,33,61,0.16))] h-[24px] relative shrink-0 w-px" data-node-id="I317:719;315:636" data-name="Connector line" />
+            </div>
+            <div className="bg-[var(--field\/mist,#e9edf0)] content-stretch flex gap-[var(--space-16,16px)] items-start overflow-clip p-[20px] relative rounded-[12px] shrink-0 w-full" data-node-id="I317:719;315:637" data-name="Do cell">
+              <div className="relative shrink-0 size-[28px]" data-node-id="I317:719;315:638" data-name="Mark — Do">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMarkDo} />
+              </div>
+              <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[var(--space-4,4px)] items-start min-w-px overflow-clip pt-[2px] relative" data-node-id="I317:719;315:640" data-name="Text">
+                <p className="font-['Geist:Medium'] font-medium leading-[24px] relative shrink-0 text-[17px] text-[color:var(--explore-hero-text-primary,#14213d)] w-full" data-node-id="I317:719;315:641">
+                  Measure what matters, learn quickly, and adapt.
+                </p>
+                <p className="font-['Geist:Regular'] font-normal leading-[22px] relative shrink-0 text-[15px] text-[color:var(--explore-hero-text-secondary,#4a5160)] w-full" data-node-id="I317:719;315:642">
+                  Make decisions using customer feedback, operational evidence, and clear objectives. Improve what creates real value.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+These styles are contained in the design: Explore/Hero/Section Heading Mobile: Font(family: "Geist", style: Regular, size: 34, weight: 400, lineHeight: 40, letterSpacing: -2), Explore/Hero/Section Serif Mobile: Font(family: "Libre Baskerville", style: Italic, size: 30, weight: 400, lineHeight: 40, letterSpacing: -1), Explore/Hero/Body Mobile: Font(family: "Geist", style: Regular, size: 16, weight: 400, lineHeight: 24, letterSpacing: 0), Explore/Hero/Name: Font(family: "Geist", style: Medium, size: 18, weight: 500, lineHeight: 28, letterSpacing: 0), Explore/Takeaway/Statement Mobile: Font(family: "Geist", style: Regular, size: 17, weight: 400, lineHeight: 24, letterSpacing: 0), Explore/Takeaway/Detail: Font(family: "Geist", style: Regular, size: 15, weight: 400, lineHeight: 22, letterSpacing: 0), Explore/Takeaway/Statement Mobile Strong: Font(family: "Geist", style: Medium, size: 17, weight: 500, lineHeight: 24, letterSpacing: 0).
+
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## Explore/Takeaway/Row
+**Node ID:** 315:643
+
+One Don't → Do pair in the Business takeaways ledger. Desktop: 200 px rail (number + topic), Don't cell, Do cell; cells padded 32/40 and top-aligned so both statements share a baseline; bottom hairline (rule) runs across the row. The Do column's mist field is one band in the section, not part of the row. Mobile: number + topic, Don't block, 1 px connector, Do block on field/mist (radius 12). Non-interactive content.
+
+## Explore/Icon/Takeaway Mark
+**Node ID:** 315:607
+
+Small mark for the Business takeaways ledger. Don't = 1.5 px ring + cross (text/secondary). Do = navy disc (text/primary) + white check (action/text). Meaning is also carried by the column head and position, never colour alone. Size 32 desktop, 28 mobile. Decorative: hide from screen readers; the column head names the meaning.
+
+The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

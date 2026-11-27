@@ -1,0 +1,558 @@
+import { ShaderFill } from "./lib/custom-effect-runtime/index";
+import { setup as setupCodeComponentId_c17613e8084ef4810e10c46428bf4de06baae9c3_989eaf9564f7b94882227ce549ac5087d2b8722c, render as renderCodeComponentId_c17613e8084ef4810e10c46428bf4de06baae9c3_989eaf9564f7b94882227ce549ac5087d2b8722c, manifest as manifestCodeComponentId_c17613e8084ef4810e10c46428bf4de06baae9c3_989eaf9564f7b94882227ce549ac5087d2b8722c } from "./lib/custom-effects/CodeComponentId_c17613e8084ef4810e10c46428bf4de06baae9c3_989eaf9564f7b94882227ce549ac5087d2b8722c";
+
+export default function Section04TheJourneySoFar() {
+  return (
+    <div className="bg-[var(--explore-hero-bg-base,#f7f7f4)] content-stretch flex flex-col items-start justify-between pb-[var(--space-128,128px)] pt-[var(--space-120,120px)] px-[var(--space-80,80px)] relative size-full" data-node-id="234:441" data-name="Section 04 — The journey so far">
+      <div aria-hidden className="absolute inset-0 pointer-events-none">
+        <div className="absolute bg-[var(--explore-hero-bg-base,#f7f7f4)] inset-0" />
+        <ShaderFill className="absolute" shader={{ setup: setupCodeComponentId_c17613e8084ef4810e10c46428bf4de06baae9c3_989eaf9564f7b94882227ce549ac5087d2b8722c, render: renderCodeComponentId_c17613e8084ef4810e10c46428bf4de06baae9c3_989eaf9564f7b94882227ce549ac5087d2b8722c, params: { phase: 4, tunnelColor: { r: 0.9139999747276306, g: 0.9290000200271606, b: 0.9409999847412109, a: 1 }, tunnelOpacity: 0, pulseBlend: 0.6000000238418579, colorVariance: true, sway: 0.5, fadeFar: 2, flowDirection: 0, glow: 1, pulseDensity: 0.5, pulseLength: 0.2800000011920929, grainIntensity: 0.05000000074505806, fadeNear: 0.8999999761581421, centerY: 0, bend: 0.4000000059604645, pulseSpeed: 2, grain: false, rimWidth: 0.15000000596046448, pulseWidth: 1, waviness: 0.30000001192092896, pulseColor: { r: 0.37299999594688416, g: 0.6589999794960022, b: 0.6269999742507935, a: 1 }, size: 1, variation: 0, cableColor: { r: 0.07800000160932541, g: 0.1289999932050705, b: 0.23899999260902405, a: 1 }, cableCount: 56, centerX: 0.25, thickness: 0.3499999940395355, opacity: 0.30000001192092896, speed: 0.10000000149011612 }, manifest: manifestCodeComponentId_c17613e8084ef4810e10c46428bf4de06baae9c3_989eaf9564f7b94882227ce549ac5087d2b8722c }} />
+      </div>
+      <div className="-translate-x-1/2 absolute content-stretch flex flex-col items-start left-1/2 top-[320px] w-[1280px]" data-node-id="234:483" data-name="Chapters (01–04, date · content · Alongside lane)">
+        <div className="content-stretch flex gap-[var(--space-40,40px)] items-start pb-[var(--space-40,40px)] relative shrink-0 w-full" data-node-id="234:484" data-name="Chapter 01 — Learning how systems work">
+          <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-[280px]" data-node-id="326:729" data-name="Date column (x 80–360)">
+            <p className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[48px] relative shrink-0 text-[40px] text-[color:var(--explore-hero-text-secondary,#4a5160)] tracking-[-0.8px] whitespace-nowrap" data-node-id="326:730">
+              2016-2020
+            </p>
+          </div>
+          <div className="content-stretch flex flex-col gap-[var(--space-16,16px)] items-start overflow-clip relative shrink-0 w-[520px]" data-node-id="326:731" data-name="Content (x 400–920)">
+            <div className="content-stretch flex gap-[var(--space-16,16px)] items-baseline overflow-clip relative shrink-0" data-node-id="326:732" data-name="Number and heading">
+              <p className="[word-break:break-word] font-['Geist:Medium'] font-medium leading-[36px] relative shrink-0 text-[28px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-0.28px] whitespace-nowrap" data-node-id="326:734">
+                Learning how systems work
+              </p>
+            </div>
+            <p className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[28px] relative shrink-0 text-[18px] text-[color:var(--explore-hero-text-primary,#14213d)] w-[520px]" data-node-id="326:735">
+              BS Mechanical Engineering · NUST, Pakistan
+            </p>
+            <div className="content-stretch flex flex-col gap-[var(--space-32,32px)] items-start overflow-clip relative shrink-0" data-node-id="326:736" data-name="Description">
+              <p className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[28px] relative shrink-0 text-[18px] text-[color:var(--explore-hero-text-secondary,#4a5160)] w-[480px]" data-node-id="326:737">
+                Four years of systems design, thermodynamics, manufacturing and automation — the foundation, in his words, that everything else is built on.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid border-t content-stretch flex gap-[var(--space-40,40px)] items-start py-[var(--space-40,40px)] relative shrink-0 w-full" data-node-id="234:491" data-name="Chapter 02 — A more precise way of thinking">
+          <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-[280px]" data-node-id="326:738" data-name="Date column (x 80–360)">
+            <p className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[48px] relative shrink-0 text-[40px] text-[color:var(--explore-hero-text-secondary,#4a5160)] tracking-[-0.8px] whitespace-nowrap" data-node-id="326:739">
+              2021-2022
+            </p>
+          </div>
+          <div className="content-stretch flex flex-col gap-[var(--space-16,16px)] items-start overflow-clip relative shrink-0 w-[520px]" data-node-id="326:740" data-name="Content (x 400–920)">
+            <div className="content-stretch flex gap-[var(--space-16,16px)] items-baseline overflow-clip relative shrink-0" data-node-id="326:741" data-name="Number and heading">
+              <p className="[word-break:break-word] font-['Geist:Medium'] font-medium leading-[36px] relative shrink-0 text-[28px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-0.28px] whitespace-nowrap" data-node-id="326:743">
+                A more precise way of thinking
+              </p>
+            </div>
+            <div className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[0] relative shrink-0 text-[18px] text-[color:var(--explore-hero-text-primary,#14213d)] w-[520px]" data-node-id="326:744">
+              <p className="leading-[28px] mb-0">MS Automotive Engineering</p>
+              <p className="leading-[28px]">University of Hertfordshire, UK</p>
+            </div>
+            <div className="content-stretch flex flex-col gap-[var(--space-32,32px)] items-start overflow-clip relative shrink-0" data-node-id="326:745" data-name="Description">
+              <div className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[0] relative shrink-0 text-[18px] text-[color:var(--explore-hero-text-secondary,#4a5160)] w-[480px]" data-node-id="326:746">
+                <p className="leading-[28px] mb-0">Postgraduate study in automotive systems, powertrains</p>
+                <p className="leading-[28px] mb-0">and vehicle dynamics. The degree opened the door</p>
+                <p className="leading-[28px]">to UK industry.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid border-t content-stretch flex gap-[var(--space-40,40px)] items-start py-[var(--space-40,40px)] relative shrink-0 w-full" data-node-id="234:498" data-name="Chapter 03 — Factory-floor discipline">
+          <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-[280px]" data-node-id="326:747" data-name="Date column (x 80–360)">
+            <p className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[48px] relative shrink-0 text-[40px] text-[color:var(--explore-hero-text-secondary,#4a5160)] tracking-[-0.8px] whitespace-nowrap" data-node-id="326:748">
+              2022-2023
+            </p>
+          </div>
+          <div className="content-stretch flex flex-col gap-[var(--space-16,16px)] items-start overflow-clip relative shrink-0 w-[520px]" data-node-id="326:749" data-name="Content (x 400–920)">
+            <div className="content-stretch flex gap-[var(--space-16,16px)] items-baseline overflow-clip relative shrink-0" data-node-id="326:750" data-name="Number and heading">
+              <p className="[word-break:break-word] font-['Geist:Medium'] font-medium leading-[36px] relative shrink-0 text-[28px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-0.28px] whitespace-nowrap" data-node-id="326:752">
+                Factory-floor discipline
+              </p>
+            </div>
+            <div className="[word-break:break-word] content-stretch flex flex-col gap-[var(--space-8,8px)] items-start overflow-clip relative shrink-0 w-full" data-node-id="326:753" data-name="Milestones">
+              <div className="content-stretch flex gap-[var(--space-16,16px)] items-start overflow-clip relative shrink-0 w-full" data-node-id="326:754" data-name="2022 · Planning Engineer · Stellantis, Ellesmere Port">
+                <p className="font-['Geist:Medium'] font-medium leading-[20px] relative shrink-0 text-[13px] text-[color:var(--explore-hero-text-secondary,#4a5160)] w-[88px]" data-node-id="326:755">
+                  2022
+                </p>
+                <p className="flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[28px] min-w-px relative text-[18px] text-[color:var(--explore-hero-text-primary,#14213d)]" data-node-id="326:756">
+                  Planning Engineer · Stellantis, Ellesmere Port
+                </p>
+              </div>
+              <div className="content-stretch flex gap-[var(--space-16,16px)] items-start overflow-clip relative shrink-0 w-full" data-node-id="326:757" data-name="2022–2023 · Change Management Engineer Jaguar Land Rover, Halewood">
+                <p className="font-['Geist:Medium'] font-medium leading-[20px] relative shrink-0 text-[13px] text-[color:var(--explore-hero-text-secondary,#4a5160)] w-[88px]" data-node-id="326:758">
+                  2022–2023
+                </p>
+                <div className="flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[0] min-w-px relative text-[18px] text-[color:var(--explore-hero-text-primary,#14213d)]" data-node-id="326:759">
+                  <p className="leading-[28px] mb-0">Change Management Engineer</p>
+                  <p className="leading-[28px]">Jaguar Land Rover, Halewood</p>
+                </div>
+              </div>
+              <div className="content-stretch flex gap-[var(--space-16,16px)] items-start overflow-clip relative shrink-0 w-full" data-node-id="326:760" data-name="Lean Six Sigma Green Belt">
+                <p className="font-['Geist:Medium'] font-medium leading-[20px] relative shrink-0 text-[13px] text-[color:var(--explore-hero-text-secondary,#4a5160)] w-[88px]" data-node-id="326:761">{` `}</p>
+                <p className="flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[28px] min-w-px relative text-[18px] text-[color:var(--explore-hero-text-primary,#14213d)]" data-node-id="326:762">
+                  Lean Six Sigma Green Belt
+                </p>
+              </div>
+            </div>
+            <div className="content-stretch flex flex-col gap-[var(--space-32,32px)] items-start overflow-clip relative shrink-0" data-node-id="326:763" data-name="Description">
+              <p className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[28px] relative shrink-0 text-[18px] text-[color:var(--explore-hero-text-secondary,#4a5160)] w-[480px]" data-node-id="326:764">
+                Production planning at one of the UK’s largest car plants, then managing engineering change at Halewood. On a factory floor you cannot defer a decision: a part fits the tolerance or it does not.
+              </p>
+            </div>
+          </div>
+          <div className="[word-break:break-word] border-[var(--field\/mint,#c9dedc)] border-l-2 border-solid content-stretch flex flex-col gap-[var(--space-16,16px)] items-start overflow-clip pl-[var(--space-24,24px)] relative shrink-0 w-[400px]" data-node-id="326:765" data-name="Alongside lane, 2022–2023 (x 960–1360)">
+            <p className="font-['Geist:Medium'] font-medium leading-[20px] relative shrink-0 text-[13px] text-[color:var(--explore-hero-text-secondary,#4a5160)] tracking-[1.04px] uppercase whitespace-nowrap" data-node-id="326:766">
+              Alongside, 2022–2023
+            </p>
+            <div className="content-stretch flex flex-col gap-[var(--space-4,4px)] items-start overflow-clip relative shrink-0 w-full" data-node-id="326:767" data-name="2022 · Teaching, primary to A-level, UK">
+              <p className="font-['Geist:Medium'] font-medium leading-[20px] relative shrink-0 text-[13px] text-[color:var(--explore-hero-text-secondary,#4a5160)] w-[88px]" data-node-id="326:768">
+                2022
+              </p>
+              <p className="font-['Geist:Regular'] font-normal leading-[0] min-w-full relative shrink-0 text-[16px] text-[color:var(--explore-hero-text-primary,#14213d)] w-[min-content]" data-node-id="326:769">
+                <span className="leading-[24px]">Teaching, primary to A-level, UK</span>
+                <span className="leading-[24px] text-[#4a5160]">{` — saw how a student’s direction shapes decisions long before ability does`}</span>
+              </p>
+            </div>
+            <div className="content-stretch flex flex-col gap-[var(--space-4,4px)] items-start overflow-clip relative shrink-0 w-full" data-node-id="326:770" data-name="2022 · Founded Tusimo Ads">
+              <p className="font-['Geist:Medium'] font-medium leading-[20px] relative shrink-0 text-[13px] text-[color:var(--explore-hero-text-secondary,#4a5160)] w-[88px]" data-node-id="326:771">
+                2022
+              </p>
+              <p className="font-['Geist:Regular'] font-normal leading-[0] min-w-full relative shrink-0 text-[16px] text-[color:var(--explore-hero-text-primary,#14213d)] w-[min-content]" data-node-id="326:772">
+                <span className="leading-[24px]">Founded Tusimo Ads</span>
+                <span className="leading-[24px] text-[#4a5160]">{` — his first venture`}</span>
+              </p>
+            </div>
+            <div className="content-stretch flex flex-col gap-[var(--space-4,4px)] items-start overflow-clip relative shrink-0 w-full" data-node-id="326:773" data-name="2023 · Co-founded Hazelift Ltd, Liverpool">
+              <p className="font-['Geist:Medium'] font-medium leading-[20px] relative shrink-0 text-[13px] text-[color:var(--explore-hero-text-secondary,#4a5160)] w-[88px]" data-node-id="326:774">
+                2023
+              </p>
+              <p className="font-['Geist:Regular'] font-normal leading-[0] min-w-full relative shrink-0 text-[16px] text-[color:var(--explore-hero-text-primary,#14213d)] w-[min-content]" data-node-id="326:775">
+                <span className="leading-[24px]">Co-founded Hazelift Ltd, Liverpool</span>
+                <span className="leading-[24px] text-[#4a5160]">{` — a UK engineering consultancy`}</span>
+              </p>
+            </div>
+          </div>
+        </div>
+        <div className="border-[var(--explore-hero-rule,rgba(20,33,61,0.16))] border-solid border-t content-stretch flex gap-[var(--space-40,40px)] items-start pt-[var(--space-40,40px)] relative shrink-0 w-full" data-node-id="234:528" data-name="Chapter 04 — Coming back to build">
+          <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-[280px]" data-node-id="326:776" data-name="Date column (x 80–360)">
+            <p className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[48px] relative shrink-0 text-[40px] text-[color:var(--explore-hero-text-secondary,#4a5160)] tracking-[-0.8px] whitespace-nowrap" data-node-id="326:777">
+              2025 onwards
+            </p>
+          </div>
+          <div className="content-stretch flex flex-col gap-[var(--space-16,16px)] items-start overflow-clip relative shrink-0 w-[520px]" data-node-id="326:778" data-name="Content (x 400–920)">
+            <div className="content-stretch flex gap-[var(--space-16,16px)] items-baseline overflow-clip relative shrink-0" data-node-id="326:779" data-name="Number and heading">
+              <p className="[word-break:break-word] font-['Geist:Medium'] font-medium leading-[36px] relative shrink-0 text-[28px] text-[color:var(--explore-hero-text-primary,#14213d)] tracking-[-0.28px] whitespace-nowrap" data-node-id="326:781">
+                Coming back to build
+              </p>
+            </div>
+            <div className="[word-break:break-word] content-stretch flex flex-col gap-[var(--space-8,8px)] items-start overflow-clip relative shrink-0 w-full" data-node-id="326:782" data-name="Milestones">
+              <div className="content-stretch flex gap-[var(--space-16,16px)] items-start overflow-clip relative shrink-0 w-full" data-node-id="326:783" data-name="2025 · Founded AURTX Automation, AURTX Digital Assistant and Trenvo">
+                <p className="font-['Geist:Medium'] font-medium leading-[20px] relative shrink-0 text-[13px] text-[color:var(--explore-hero-text-secondary,#4a5160)] w-[88px]" data-node-id="326:784">
+                  2025
+                </p>
+                <div className="flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[0] min-w-px relative text-[18px] text-[color:var(--explore-hero-text-primary,#14213d)]" data-node-id="326:785">
+                  <p className="leading-[28px] mb-0">Founded AURTX Automation,</p>
+                  <p className="leading-[28px]">AURTX Digital Assistant and Trenvo</p>
+                </div>
+              </div>
+              <div className="content-stretch flex gap-[var(--space-16,16px)] items-start overflow-clip relative shrink-0 w-full" data-node-id="326:786" data-name="2026 · Founded HAUST Technologies">
+                <p className="font-['Geist:Medium'] font-medium leading-[20px] relative shrink-0 text-[13px] text-[color:var(--explore-hero-text-secondary,#4a5160)] w-[88px]" data-node-id="326:787">
+                  2026
+                </p>
+                <p className="flex-[1_0_0] font-['Geist:Regular'] font-normal leading-[28px] min-w-px relative text-[18px] text-[color:var(--explore-hero-text-primary,#14213d)]" data-node-id="326:788">
+                  Founded HAUST Technologies
+                </p>
+              </div>
+            </div>
+            <div className="content-stretch flex flex-col gap-[var(--space-32,32px)] items-start overflow-clip relative shrink-0" data-node-id="326:789" data-name="Description and link">
+              <div className="[word-break:break-word] font-['Geist:Regular'] font-normal leading-[0] relative shrink-0 text-[18px] text-[color:var(--explore-hero-text-secondary,#4a5160)] w-[480px]" data-node-id="326:790">
+                <p className="leading-[28px] mb-0">He came back to Islamabad to build rather than stay and</p>
+                <p className="leading-[28px] mb-0">climb. In his words, engineering built the discipline, UK</p>
+                <p className="leading-[28px] mb-0">industry sharpened the execution, and entrepreneurship</p>
+                <p className="leading-[28px]">turned both into businesses.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="-translate-x-1/2 absolute content-stretch flex flex-col gap-[var(--space-64,64px)] h-[197px] items-start left-1/2 overflow-clip top-[57px] w-[1138px]" data-node-id="234:442" data-name="Left rail (cols 1–4, sticky on desktop)">
+        <div className="content-stretch flex flex-col gap-[var(--space-12,12px)] h-[197px] items-start overflow-clip relative shrink-0 w-full" data-node-id="234:443" data-name="Header">
+          <div className="content-stretch flex flex-col gap-[var(--space-16,16px)] h-[245px] items-start overflow-clip relative shrink-0 w-full" data-node-id="234:444" data-name="Label and heading">
+            <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Libre_Baskerville:Italic'] font-normal italic leading-[0] left-[calc(50%+7.5px)] text-[0px] text-[color:var(--explore-hero-text-primary,#14213d)] text-center top-[4px] tracking-[-0.64px] w-[577px]" data-node-id="234:446">
+              <span className="font-['Geist:Regular'] leading-[64px] text-[64px]">The journey</span>
+              <span className="font-['Libre_Baskerville:Bold_Italic'] font-bold leading-[64px] text-[64px]">{` `}</span>
+              <span className="font-['Libre_Baskerville:SemiBold_Italic'] font-semibold leading-[64px] text-[#14213d] text-[64px]">so far.</span>
+            </p>
+          </div>
+          <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Geist:Regular'] font-normal leading-[24px] left-[calc(50%+0.5px)] text-[24px] text-[color:var(--explore-hero-text-secondary,#4a5160)] text-center top-[132px] w-[387px]" data-node-id="234:448">
+            “Every stage added a system, a skill, and a standard.”
+          </p>
+          <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Geist:Regular'] font-normal leading-[28px] left-1/2 text-[20px] text-[color:var(--explore-hero-text-primary,#14213d)] text-center top-[91px] w-[394px]" data-node-id="234:447">
+            From engineering to entrepreneurship.
+          </p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+These styles are contained in the design: Explore/Journey/Date Desktop: Font(family: "Geist", style: Regular, size: 40, weight: 400, lineHeight: 48, letterSpacing: -2), Explore/Journey/Chapter Heading Desktop: Font(family: "Geist", style: Medium, size: 28, weight: 500, lineHeight: 36, letterSpacing: -1), Explore/Hero/Body: Font(family: "Geist", style: Regular, size: 18, weight: 400, lineHeight: 28, letterSpacing: 0), Explore/Hero/Label: Font(family: "Geist", style: Medium, size: 13, weight: 500, lineHeight: 20, letterSpacing: 0), Explore/Hero/Body Mobile: Font(family: "Geist", style: Regular, size: 16, weight: 400, lineHeight: 24, letterSpacing: 0).
+
+The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.
+
+IMPORTANT: This design contains authored shader fills and/or effects. Implementing these shaders is part of the requested task, including static, subtle, and decorative shaders. Do NOT omit them, approximate them with CSS or other techniques, or ask whether the user wants them implemented later.
+
+The <ShaderEffect> and <ShaderFill> components require the Figma shader runtime library. Before implementing the shader-backed elements:
+1. Read the shader-runtime-index MCP resource at file://shader-runtime-index.json/.
+2. For EVERY filename returned, read file:///shader-runtime/{filename} using the shader-runtime-file MCP resource template. Preserve the THREE slashes after file:. Example: file:///shader-runtime/components/ShaderFill.tsx. shader-runtime-file is a template name, NOT a URI path.
+3. Copy the runtime and each of the following design-specific shader source files VERBATIM, preserving their paths and resolving all imports.
+4. Keep <ShaderFill> and <ShaderEffect> connected to the rendered component, preserving shader parameters, opacity, and effect order.
+
+If a resource read fails, rediscover its exact URI with resources/list or resources/templates/list and retry. Do NOT infer that resource reads are unsupported from a failed request to a guessed URI. If a required file remains unavailable, report the exact blocked resource without substituting an approximation.
+
+HTML-in-Canvas is a browser API that lets a canvas capture rendered DOM elements as input to graphics rendering. The supplied <ShaderEffect> runtime uses it to apply WebGPU shaders to HTML content. <ShaderFill> renders a shader-generated fill using WebGPU and does NOT require HTML-in-Canvas. The supplied runtime already implements the integration: copy it verbatim and use the provided components; you do not need to recreate it. API specification: https://github.com/WICG/html-in-canvas. If the target browser lacks a required API, preserve the shader implementation and explain the compatibility limitation. Do NOT replace it with CSS or omit it.
+
+Before declaring completion, verify that the provided runtime and shader modules exist, are imported, and are used by the rendered component.
+
+// lib/custom-effects/CodeComponentId_c17613e8084ef4810e10c46428bf4de06baae9c3_989eaf9564f7b94882227ce549ac5087d2b8722c.ts
+// @ts-nocheck
+
+// Property metadata is only used in Figma Design, so this is a no-op.
+function defineProperties(
+  _component: unknown,
+  _properties: unknown,
+): void {}
+
+export default function Effect() { }
+export function setup(device, frame) {
+    var wgsl = `diagnostic(off,derivative_uniformity);
+struct U {
+  a0: vec4f, // resolution.xy, center.xy (px)
+  a1: vec4f, // scale, ratio, time, drift
+  a2: vec4f, // steer.xy, bend, count
+  a3: vec4f, // swing, wave, width, pulseWidth
+  a4: vec4f, // head, tail, chance, spacing
+  a5: vec4f, // pulseSpeed, flow, halo, glow
+  a6: vec4f, // variance, body, fadeNear, fadeFar
+  a7: vec4f, // cable rgb, opacity
+  a8: vec4f, // pulse rgb, seed
+  a9: vec4f, // tunnel rgb, reveal
+  a10: vec4f, // surge xyz, grain
+};
+@group(0) @binding(0) var<uniform> u: U;
+
+struct VsIn {
+  @location(0) pos: vec2f,
+  @location(1) uv: vec2f,
+};
+struct VsOut {
+  @builtin(position) position: vec4f,
+  @location(0) uv: vec2f,
+};
+
+@vertex fn vs_main(inp: VsIn) -> VsOut {
+  var o: VsOut;
+  o.position = vec4f(inp.pos, 0.0, 1.0);
+  o.uv = inp.uv;
+  return o;
+}
+
+fn sstep(e0: f32, e1: f32, x: f32) -> f32 {
+  let t = clamp((x - e0) / (e1 - e0), 0.0, 1.0);
+  return t * t * (3.0 - 2.0 * t);
+}
+
+fn hash1(n: f32) -> f32 {
+  return fract(sin(n * 127.1 + u.a8.w * 311.7) * 43758.5453);
+}
+
+fn inkOf(color: vec3f, depthOfInk: f32) -> vec3f {
+  let luma = dot(color, vec3f(0.2126, 0.7152, 0.0722));
+  let peak = max(color.r, max(color.g, color.b));
+  let chroma = (peak - min(color.r, min(color.g, color.b))) / max(peak, 0.001);
+  return color * min(1.0, mix(depthOfInk, depthOfInk * 1.7, chroma) / max(luma, 0.001));
+}
+
+fn bendAt(depth: f32) -> vec2f {
+  let drift = u.a1.w;
+  let reach = 1.0 - exp(-max(depth, 0.0) * 0.55);
+  let wobble = vec2f(sin(drift * 0.37 + depth * 0.31), cos(drift * 0.29 + depth * 0.23)) * u.a2.z;
+  return (wobble + u.a2.xy) * reach;
+}
+
+@fragment fn fs_main(@location(0) uv: vec2f) -> @location(0) vec4f {
+  let res = u.a0.xy;
+  let fc = vec2f(uv.x * res.x, (1.0 - uv.y) * res.y);
+  let uScale = u.a1.x;
+  let uRatio = u.a1.y;
+  let uTime = u.a1.z;
+  let uDrift = u.a1.w;
+  let uCount = u.a2.w;
+  let uSwing = u.a3.x;
+  let uWave = u.a3.y;
+  let uWidth = u.a3.z;
+  let uPulseWidth = u.a3.w;
+  let uHead = u.a4.x;
+  let uTail = u.a4.y;
+  let uChance = u.a4.z;
+  let uSpacing = u.a4.w;
+  let uPulseSpeed = u.a5.x;
+  let uFlow = u.a5.y;
+  let uHalo = u.a5.z;
+  let uGlow = u.a5.w;
+  let uVariance = u.a6.x;
+  let uBody = u.a6.y;
+  let uFadeNear = u.a6.z;
+  let uFadeFar = u.a6.w;
+  let uCable = u.a7.xyz;
+  let uOpacity = u.a7.w;
+  let uPulse = u.a8.xyz;
+  let uTunnel = u.a9.xyz;
+  let uReveal = u.a9.w;
+  let uSurge = u.a10.xyz;
+  let uGrain = u.a10.w;
+  let TAU = 6.2831853;
+
+  let p = (fc - 0.5 * res - u.a0.zw) / uScale;
+  var depth = -log(max(length(p), 1e-5));
+  var q = p;
+  for (var i: i32 = 0; i < 4; i++) {
+    q = p - bendAt(depth);
+    depth = -log(max(length(q), 1e-5));
+  }
+  let r = length(q);
+  let px = r * uScale;
+  let turn = atan2(q.y, q.x) / TAU;
+  let s = turn - uSwing - uWave * sin(depth * 1.2 + uDrift * 0.5);
+  let cell = floor(s * uCount);
+  let spacing = TAU * px / uCount;
+  let nearV = sstep(0.55, 1.25, r);
+  let width = uWidth * (1.0 + nearV * 1.2);
+  let soft = uRatio * (0.55 + nearV * 0.9);
+  let tight = uRatio * uHalo * (1.0 + nearV);
+  let wide = tight * 4.5;
+
+  var lines = 0.0;
+  var body = 0.0;
+  var glow = vec3f(0.0);
+  var strokes = 0.0;
+  for (var k: i32 = -3; k <= 3; k++) {
+    let ci = cell + f32(k);
+    let id = ci - uCount * floor(ci / uCount);
+    let h1 = hash1(id);
+    let h2 = hash1(id + 17.0);
+    let h3 = hash1(id + 41.0);
+    let h4 = hash1(id + 73.0);
+    var center = (ci + 0.5 + (h1 - 0.5) * 0.55) / uCount;
+    center = center + 0.12 * sin(depth * (0.8 + h2 * 0.9) + uDrift * (0.4 + h3 * 0.5) + h4 * TAU) / uCount;
+    let d = abs(s - center) * TAU * px;
+    let shade = 1.0 + uVariance * (h3 - 0.5) * 0.9;
+    let reach = sstep(spacing * 2.4, spacing * 1.4, d);
+
+    lines = lines + sstep(width + soft, width - soft, d) * shade;
+    body = body + exp(-d / max(spacing * 0.22, 0.001)) * shade * reach;
+
+    let x = depth * uSpacing + uTime * uPulseSpeed * (0.55 + h2 * 0.6) * uFlow + h4 * 7.0;
+    let lead = (fract(x) - 0.5) / uSpacing * uFlow;
+    let lit = step(hash1(id * 3.7 + floor(x) * 13.1), uChance);
+    let limit = 0.5 / uSpacing;
+    let headV = exp(-pow(max(-lead, 0.0) / uHead, 2.0)) * sstep(-limit, -limit * 0.8, lead);
+    let tailV = exp(-max(lead, 0.0) / uTail) * sstep(limit, limit * 0.55, lead);
+    var pulse = select(tailV, headV, lead < 0.0) * lit;
+    let ring = uSurge.y * exp(-pow((depth - uSurge.x) / uSurge.z, 2.0));
+    pulse = max(pulse, ring);
+    let hot = pulse * select(exp(-max(lead, 0.0) / (uTail * 0.35)), 1.0, lead < 0.0);
+
+    let core = uPulseWidth * width + 0.35 * uRatio;
+    let strokeV = sstep(core + soft, core - soft, d);
+    let bloom = (exp(-d / tight) * 0.7 + exp(-d / wide) * 0.18) * uGlow * reach;
+    let tint = mix(uPulse, vec3f(1.0), hot * 0.55 * 0.0);
+    glow = glow + tint * pulse * (strokeV * 1.5 + bloom) * shade;
+    strokes = strokes + pulse * strokeV * shade;
+  }
+
+  let lod = sstep(4.0, 1.2, spacing);
+  let average = min(2.0 * uWidth / max(spacing, 0.001), 1.0);
+  lines = mix(lines, average, lod);
+  glow = mix(glow, uPulse * average * 0.6 * uChance, lod);
+  strokes = mix(strokes, average * 0.6 * uChance, lod);
+  body = mix(body, 1.0, lod) * uBody;
+
+  let rr = r * 0.25;
+  var fade = sstep(0.0, uFadeNear, rr) * sstep(uFadeFar, uFadeFar * 0.55, rr);
+  fade = fade * sstep(uReveal - 0.6, uReveal, depth);
+
+  var grain = 1.0;
+  if (uGrain > 0.0) {
+    grain = grain + (fract(sin(dot(fc, vec2f(12.9898, 78.233)) + uTime * 7.0) * 43758.5453) - 0.5) * uGrain * 4.0;
+  }
+
+  let hairline = clamp(lines * 0.26 + body * 0.2, 0.0, 1.0);
+  let strokeC = clamp(strokes * 1.6, 0.0, 1.0);
+  let haze = clamp(length(glow) * 0.12, 0.0, 0.25);
+  let ink = clamp(hairline + strokeC + haze, 0.0, 1.0) * fade * uOpacity * grain;
+  var tone = mix(inkOf(uCable, 0.3), inkOf(uPulse, 0.16), clamp(strokeC + haze * 2.0, 0.0, 1.0));
+  tone = mix(tone, inkOf(uTunnel, 0.3), clamp(body * uBody, 0.0, 1.0) * 0.5);
+  return vec4f(tone, clamp(ink, 0.0, 1.0));
+}
+`;
+    frame.state.module = device.createShaderModule({ code: wgsl });
+    frame.state.pipeline = null;
+    frame.state.pipelineFormat = null;
+    frame.state.quad = device.createBuffer({
+        size: 6 * 4 * 4,
+        usage: GPUBufferUsage.VERTEX,
+        mappedAtCreation: true,
+    });
+    new Float32Array(frame.state.quad.getMappedRange()).set([
+        -1, -1, 0, 1,
+        1, -1, 1, 1,
+        -1, 1, 0, 0,
+        -1, 1, 0, 0,
+        1, -1, 1, 1,
+        1, 1, 1, 0,
+    ]);
+    frame.state.quad.unmap();
+    frame.state.uniforms = device.createBuffer({
+        size: 11 * 16,
+        usage: GPUBufferUsage.UNIFORM | GPUBufferUsage.COPY_DST,
+    });
+}
+export function render(device, frame) {
+    var p = frame.params || {};
+    function num(v, fallback) {
+        var n = Number(v);
+        return Number.isFinite(n) ? n : fallback;
+    }
+    function col(c, fr, fg, fb) {
+        c = c || {};
+        return [num(c.r, fr), num(c.g, fg), num(c.b, fb)];
+    }
+    function clampN(v, lo, hi) {
+        return Math.min(hi, Math.max(lo, v));
+    }
+    var W = frame.output.width;
+    var H = frame.output.height;
+    var minSide = Math.max(1, Math.min(W, H));
+    var ratio = Math.max(1, minSide / 900);
+    var speed = Math.max(0, num(p.speed, 0.1));
+    var seconds = Number(frame.time) * 0.001 + num(p.phase, 0);
+    var time = seconds * speed;
+    var drift = seconds * (speed + 0.2);
+    var size = Math.max(0.05, num(p.size, 1));
+    var sway = Math.max(0, num(p.sway, 0.5));
+    var waviness = Math.max(0, num(p.waviness, 0.3));
+    var thickness = clampN(num(p.thickness, 0.35), 0.05, 2);
+    var pulseWidth = clampN(num(p.pulseWidth, 1), 0.1, 3);
+    var pulseLength = clampN(num(p.pulseLength, 0.28), 0.02, 1);
+    var pulseBlend = clampN(num(p.pulseBlend, 0.6), 0, 1);
+    var len = pulseLength * 1.2;
+    var flow = num(p.flowDirection, 0) === 1 ? 1 : -1;
+    var cable = col(p.cableColor, 0.078, 0.129, 0.239);
+    var pulse = col(p.pulseColor, 0.373, 0.659, 0.627);
+    var tunnel = col(p.tunnelColor, 0.914, 0.929, 0.941);
+    device.queue.writeBuffer(frame.state.uniforms, 0, new Float32Array([
+        W, H, num(p.centerX, 0) * minSide, num(p.centerY, 0) * minSide,
+        minSide * 0.5 * size, ratio, time, drift,
+        0, 0, Math.max(0, num(p.bend, 0.4)) * 0.45, clampN(Math.round(num(p.cableCount, 56)), 4, 200),
+        (Math.sin(drift * 0.9) * sway * 0.5) / (Math.PI * 2), waviness * 0.15, (0.25 + thickness * 1.5) * ratio, 0.6 + pulseWidth * 0.9,
+        len * (0.08 + pulseBlend * 0.22), len * (0.5 + pulseBlend * 0.7), clampN(num(p.pulseDensity, 0.5), 0, 1), 0.4,
+        Math.max(0, num(p.pulseSpeed, 2)) * 4, flow, 1.2 + clampN(num(p.rimWidth, 0.15), 0, 1) * 8, Math.max(0, num(p.glow, 1)),
+        p.colorVariance === false ? 0 : 1, clampN(num(p.tunnelOpacity, 0), 0, 1), Math.max(0.001, num(p.fadeNear, 0.5)), Math.max(0.01, num(p.fadeFar, 2)),
+        cable[0], cable[1], cable[2], clampN(num(p.opacity, 0.35), 0, 1),
+        pulse[0], pulse[1], pulse[2], num(p.variation, 0),
+        tunnel[0], tunnel[1], tunnel[2], -1.9,
+        0, 0, 0.22, p.grain ? Math.max(0, num(p.grainIntensity, 0.05)) : 0,
+    ]));
+    var outputFormat = frame.output.format;
+    if (frame.state.pipeline == null || frame.state.pipelineFormat !== outputFormat) {
+        frame.state.pipeline = device.createRenderPipeline({
+            layout: 'auto',
+            vertex: {
+                module: frame.state.module,
+                entryPoint: 'vs_main',
+                buffers: [{
+                        arrayStride: 16,
+                        attributes: [
+                            { shaderLocation: 0, format: 'float32x2', offset: 0 },
+                            { shaderLocation: 1, format: 'float32x2', offset: 8 },
+                        ],
+                    }],
+            },
+            fragment: {
+                module: frame.state.module,
+                entryPoint: 'fs_main',
+                targets: [{ format: outputFormat }],
+            },
+            primitive: { topology: 'triangle-list' },
+        });
+        frame.state.pipelineFormat = outputFormat;
+    }
+    var encoder = device.createCommandEncoder();
+    var pass = encoder.beginRenderPass({
+        colorAttachments: [{
+                view: frame.output.createView(),
+                loadOp: 'clear',
+                clearValue: { r: 0, g: 0, b: 0, a: 0 },
+                storeOp: 'store',
+            }],
+    });
+    pass.setPipeline(frame.state.pipeline);
+    var bindGroup = device.createBindGroup({
+        layout: frame.state.pipeline.getBindGroupLayout(0),
+        entries: [{ binding: 0, resource: { buffer: frame.state.uniforms } }],
+    });
+    pass.setBindGroup(0, bindGroup);
+    pass.setVertexBuffer(0, frame.state.quad);
+    pass.draw(6);
+    pass.end();
+    device.queue.submit([encoder.finish()]);
+}
+defineProperties(Effect, {
+    cableColor: { type: 'color', label: 'Fibre colour', defaultValue: { r: 0.078, g: 0.129, b: 0.239, a: 1 } },
+    pulseColor: { type: 'color', label: 'Pulse colour', defaultValue: { r: 0.373, g: 0.659, b: 0.627, a: 1 } },
+    tunnelColor: { type: 'color', label: 'Glow colour', defaultValue: { r: 0.914, g: 0.929, b: 0.941, a: 1 } },
+    opacity: { type: 'number', label: 'Opacity', defaultValue: 0.35, min: 0, max: 1, step: 0.01, control: 'slider' },
+    speed: { type: 'number', label: 'Speed', defaultValue: 0.1, min: 0, max: 1, step: 0.01, control: 'slider' },
+    phase: { type: 'number', label: 'Time offset (s)', defaultValue: 4, min: 0, max: 60, step: 0.1, control: 'slider' },
+    flowDirection: { type: 'number', label: 'Flow', defaultValue: 0, control: 'select', options: [{ label: 'Inward', value: 0 }, { label: 'Outward', value: 1 }] },
+    cableCount: { type: 'number', label: 'Fibres', defaultValue: 56, min: 8, max: 160, step: 1, control: 'slider' },
+    pulseDensity: { type: 'number', label: 'Pulse density', defaultValue: 0.5, min: 0, max: 1, step: 0.01, control: 'slider' },
+    pulseSpeed: { type: 'number', label: 'Pulse speed', defaultValue: 2, min: 0, max: 6, step: 0.1, control: 'slider' },
+    pulseLength: { type: 'number', label: 'Pulse length', defaultValue: 0.28, min: 0.02, max: 1, step: 0.01, control: 'slider' },
+    pulseBlend: { type: 'number', label: 'Pulse softness', defaultValue: 0.6, min: 0, max: 1, step: 0.01, control: 'slider' },
+    pulseWidth: { type: 'number', label: 'Pulse width', defaultValue: 1, min: 0.1, max: 3, step: 0.05, control: 'slider' },
+    thickness: { type: 'number', label: 'Fibre thickness', defaultValue: 0.35, min: 0.05, max: 2, step: 0.01, control: 'slider' },
+    rimWidth: { type: 'number', label: 'Rim glow', defaultValue: 0.15, min: 0, max: 1, step: 0.01, control: 'slider' },
+    glow: { type: 'number', label: 'Glow', defaultValue: 1, min: 0, max: 3, step: 0.05, control: 'slider' },
+    tunnelOpacity: { type: 'number', label: 'Tunnel tint', defaultValue: 0, min: 0, max: 1, step: 0.01, control: 'slider' },
+    waviness: { type: 'number', label: 'Waviness', defaultValue: 0.3, min: 0, max: 1.5, step: 0.01, control: 'slider' },
+    sway: { type: 'number', label: 'Sway', defaultValue: 0.5, min: 0, max: 1.5, step: 0.01, control: 'slider' },
+    bend: { type: 'number', label: 'Bend', defaultValue: 0.4, min: 0, max: 1.5, step: 0.01, control: 'slider' },
+    size: { type: 'number', label: 'Size', defaultValue: 1, min: 0.2, max: 4, step: 0.01, control: 'slider' },
+    centerX: { type: 'number', label: 'Centre X', defaultValue: 0, min: -1, max: 1, step: 0.01, control: 'slider' },
+    centerY: { type: 'number', label: 'Centre Y', defaultValue: 0, min: -1, max: 1, step: 0.01, control: 'slider' },
+    fadeNear: { type: 'number', label: 'Clear centre', defaultValue: 0.5, min: 0.01, max: 2, step: 0.01, control: 'slider' },
+    fadeFar: { type: 'number', label: 'Edge fade', defaultValue: 2, min: 0.2, max: 4, step: 0.01, control: 'slider' },
+    variation: { type: 'number', label: 'Variation', defaultValue: 0, min: 0, max: 20, step: 1, control: 'slider' },
+    colorVariance: { type: 'boolean', label: 'Fibre variance', defaultValue: true },
+    grain: { type: 'boolean', label: 'Grain', defaultValue: false },
+    grainIntensity: { type: 'number', label: 'Grain amount', defaultValue: 0.05, min: 0, max: 0.3, step: 0.01, control: 'slider' },
+});
+
+export const manifest = {
+  "isAnimated": true,
+  "name": "Light Tunnel — ink (Hasnain Ali)",
+  "usesMouse": false,
+  "version": 2
+}
+

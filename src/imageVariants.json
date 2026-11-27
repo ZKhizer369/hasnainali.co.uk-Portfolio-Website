@@ -1,0 +1,366 @@
+{
+  "/assets/hasnain-ali-portrait-transparent.png": [
+    {
+      "src": "/assets/hasnain-ali-portrait-transparent-540w.webp",
+      "width": 540
+    },
+    {
+      "src": "/assets/hasnain-ali-portrait-transparent-810w.webp",
+      "width": 810
+    },
+    {
+      "src": "/assets/hasnain-ali-portrait-transparent-960w.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/hasnain-ali-portrait-transparent.webp",
+      "width": 1087
+    }
+  ],
+  "/assets/about-portrait.png": [
+    {
+      "src": "/assets/about-portrait.jpg",
+      "width": 510
+    }
+  ],
+  "/assets/ventures/slides/automation/01.png": [
+    {
+      "src": "/assets/ventures/slides/automation/01-600w.webp",
+      "width": 600
+    },
+    {
+      "src": "/assets/ventures/slides/automation/01-900w.webp",
+      "width": 900
+    },
+    {
+      "src": "/assets/ventures/slides/automation/01.webp",
+      "width": 1200
+    }
+  ],
+  "/assets/ventures/slides/automation/02.png": [
+    {
+      "src": "/assets/ventures/slides/automation/02-600w.webp",
+      "width": 600
+    },
+    {
+      "src": "/assets/ventures/slides/automation/02-900w.webp",
+      "width": 900
+    },
+    {
+      "src": "/assets/ventures/slides/automation/02.webp",
+      "width": 1200
+    }
+  ],
+  "/assets/ventures/slides/automation/03.png": [
+    {
+      "src": "/assets/ventures/slides/automation/03-600w.webp",
+      "width": 600
+    },
+    {
+      "src": "/assets/ventures/slides/automation/03-900w.webp",
+      "width": 900
+    },
+    {
+      "src": "/assets/ventures/slides/automation/03.webp",
+      "width": 1200
+    }
+  ],
+  "/assets/ventures/slides/assistant/01.png": [
+    {
+      "src": "/assets/ventures/slides/assistant/01-600w.webp",
+      "width": 600
+    },
+    {
+      "src": "/assets/ventures/slides/assistant/01-900w.webp",
+      "width": 900
+    },
+    {
+      "src": "/assets/ventures/slides/assistant/01.webp",
+      "width": 1200
+    }
+  ],
+  "/assets/ventures/slides/assistant/02.png": [
+    {
+      "src": "/assets/ventures/slides/assistant/02-600w.webp",
+      "width": 600
+    },
+    {
+      "src": "/assets/ventures/slides/assistant/02-900w.webp",
+      "width": 900
+    },
+    {
+      "src": "/assets/ventures/slides/assistant/02.webp",
+      "width": 1200
+    }
+  ],
+  "/assets/ventures/slides/assistant/03.png": [
+    {
+      "src": "/assets/ventures/slides/assistant/03-600w.webp",
+      "width": 600
+    },
+    {
+      "src": "/assets/ventures/slides/assistant/03-900w.webp",
+      "width": 900
+    },
+    {
+      "src": "/assets/ventures/slides/assistant/03.webp",
+      "width": 1200
+    }
+  ],
+  "/assets/ventures/slides/erp/01.png": [
+    {
+      "src": "/assets/ventures/slides/erp/01-600w.webp",
+      "width": 600
+    },
+    {
+      "src": "/assets/ventures/slides/erp/01-900w.webp",
+      "width": 900
+    },
+    {
+      "src": "/assets/ventures/slides/erp/01.webp",
+      "width": 1200
+    }
+  ],
+  "/assets/ventures/slides/erp/02.png": [
+    {
+      "src": "/assets/ventures/slides/erp/02-600w.webp",
+      "width": 600
+    },
+    {
+      "src": "/assets/ventures/slides/erp/02-900w.webp",
+      "width": 900
+    },
+    {
+      "src": "/assets/ventures/slides/erp/02.webp",
+      "width": 1200
+    }
+  ],
+  "/assets/ventures/slides/erp/03.png": [
+    {
+      "src": "/assets/ventures/slides/erp/03-600w.webp",
+      "width": 600
+    },
+    {
+      "src": "/assets/ventures/slides/erp/03-900w.webp",
+      "width": 900
+    },
+    {
+      "src": "/assets/ventures/slides/erp/03.webp",
+      "width": 1200
+    }
+  ],
+  "/assets/ventures/slides/katron/01.png": [
+    {
+      "src": "/assets/ventures/slides/katron/01-600w.webp",
+      "width": 600
+    },
+    {
+      "src": "/assets/ventures/slides/katron/01-900w.webp",
+      "width": 900
+    },
+    {
+      "src": "/assets/ventures/slides/katron/01.webp",
+      "width": 1200
+    }
+  ],
+  "/assets/ventures/slides/katron/02.png": [
+    {
+      "src": "/assets/ventures/slides/katron/02-600w.webp",
+      "width": 600
+    },
+    {
+      "src": "/assets/ventures/slides/katron/02-900w.webp",
+      "width": 900
+    },
+    {
+      "src": "/assets/ventures/slides/katron/02.webp",
+      "width": 1200
+    }
+  ],
+  "/assets/ventures/slides/katron/03.png": [
+    {
+      "src": "/assets/ventures/slides/katron/03-600w.webp",
+      "width": 600
+    },
+    {
+      "src": "/assets/ventures/slides/katron/03-900w.webp",
+      "width": 900
+    },
+    {
+      "src": "/assets/ventures/slides/katron/03.webp",
+      "width": 1200
+    }
+  ],
+  "/assets/ventures/slides/tusimo/01.png": [
+    {
+      "src": "/assets/ventures/slides/tusimo/01-600w.webp",
+      "width": 600
+    },
+    {
+      "src": "/assets/ventures/slides/tusimo/01-900w.webp",
+      "width": 900
+    },
+    {
+      "src": "/assets/ventures/slides/tusimo/01.webp",
+      "width": 1200
+    }
+  ],
+  "/assets/ventures/slides/tusimo/02.png": [
+    {
+      "src": "/assets/ventures/slides/tusimo/02-600w.webp",
+      "width": 600
+    },
+    {
+      "src": "/assets/ventures/slides/tusimo/02-900w.webp",
+      "width": 900
+    },
+    {
+      "src": "/assets/ventures/slides/tusimo/02.webp",
+      "width": 1200
+    }
+  ],
+  "/assets/ventures/slides/tusimo/03.png": [
+    {
+      "src": "/assets/ventures/slides/tusimo/03-600w.webp",
+      "width": 600
+    },
+    {
+      "src": "/assets/ventures/slides/tusimo/03-900w.webp",
+      "width": 900
+    },
+    {
+      "src": "/assets/ventures/slides/tusimo/03.webp",
+      "width": 1200
+    }
+  ],
+  "/assets/ventures/slides/haust/01.png": [
+    {
+      "src": "/assets/ventures/slides/haust/01-600w.webp",
+      "width": 600
+    },
+    {
+      "src": "/assets/ventures/slides/haust/01-900w.webp",
+      "width": 900
+    },
+    {
+      "src": "/assets/ventures/slides/haust/01.webp",
+      "width": 1200
+    }
+  ],
+  "/assets/ventures/slides/haust/02.png": [
+    {
+      "src": "/assets/ventures/slides/haust/02-600w.webp",
+      "width": 600
+    },
+    {
+      "src": "/assets/ventures/slides/haust/02-900w.webp",
+      "width": 900
+    },
+    {
+      "src": "/assets/ventures/slides/haust/02.webp",
+      "width": 1200
+    }
+  ],
+  "/assets/ventures/slides/haust/03.png": [
+    {
+      "src": "/assets/ventures/slides/haust/03-600w.webp",
+      "width": 600
+    },
+    {
+      "src": "/assets/ventures/slides/haust/03-900w.webp",
+      "width": 900
+    },
+    {
+      "src": "/assets/ventures/slides/haust/03.webp",
+      "width": 1200
+    }
+  ],
+  "/assets/ventures/slides/trenvo/01.png": [
+    {
+      "src": "/assets/ventures/slides/trenvo/01-600w.webp",
+      "width": 600
+    },
+    {
+      "src": "/assets/ventures/slides/trenvo/01-900w.webp",
+      "width": 900
+    },
+    {
+      "src": "/assets/ventures/slides/trenvo/01.webp",
+      "width": 1200
+    }
+  ],
+  "/assets/ventures/slides/trenvo/02.png": [
+    {
+      "src": "/assets/ventures/slides/trenvo/02-600w.webp",
+      "width": 600
+    },
+    {
+      "src": "/assets/ventures/slides/trenvo/02-900w.webp",
+      "width": 900
+    },
+    {
+      "src": "/assets/ventures/slides/trenvo/02.webp",
+      "width": 1200
+    }
+  ],
+  "/assets/ventures/slides/trenvo/03.png": [
+    {
+      "src": "/assets/ventures/slides/trenvo/03-600w.webp",
+      "width": 600
+    },
+    {
+      "src": "/assets/ventures/slides/trenvo/03-900w.webp",
+      "width": 900
+    },
+    {
+      "src": "/assets/ventures/slides/trenvo/03-1200w.webp",
+      "width": 1200
+    },
+    {
+      "src": "/assets/ventures/slides/trenvo/03.webp",
+      "width": 1536
+    }
+  ],
+  "/assets/ventures/slides/hazelift/01.png": [
+    {
+      "src": "/assets/ventures/slides/hazelift/01-600w.webp",
+      "width": 600
+    },
+    {
+      "src": "/assets/ventures/slides/hazelift/01-900w.webp",
+      "width": 900
+    },
+    {
+      "src": "/assets/ventures/slides/hazelift/01.webp",
+      "width": 1200
+    }
+  ],
+  "/assets/ventures/slides/hazelift/02.png": [
+    {
+      "src": "/assets/ventures/slides/hazelift/02-600w.webp",
+      "width": 600
+    },
+    {
+      "src": "/assets/ventures/slides/hazelift/02-900w.webp",
+      "width": 900
+    },
+    {
+      "src": "/assets/ventures/slides/hazelift/02.webp",
+      "width": 1200
+    }
+  ],
+  "/assets/ventures/slides/hazelift/03.png": [
+    {
+      "src": "/assets/ventures/slides/hazelift/03-600w.webp",
+      "width": 600
+    },
+    {
+      "src": "/assets/ventures/slides/hazelift/03-900w.webp",
+      "width": 900
+    },
+    {
+      "src": "/assets/ventures/slides/hazelift/03.webp",
+      "width": 1200
+    }
+  ]
+}
