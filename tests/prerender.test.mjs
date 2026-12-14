@@ -152,8 +152,9 @@ test('approved metadata updates preserve the remaining Phase 1 metadata, crawl f
     const current = await readFile(`public/${file}`, 'utf8');
     const original = await readFile(`.task/verification/seo-phase2-baseline/source/public/${file}`, 'utf8');
     if (file === 'sitemap.xml') {
-      assert.deepEqual([...current.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map((match) => match[1]), ['2026-11-28']);
-      assert.equal(current.replace(/^[ \t]*<lastmod>2026-11-28<\/lastmod>\r?\n/m, ''), original);
+      const homepage = current.replace(/  <url>\r?\n    <loc>https:\/\/www\.hasnainali\.co\.uk\/legal\/<\/loc>[\s\S]*?<\/url>\r?\n/, '');
+      assert.deepEqual([...current.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map((match) => match[1]), ['2026-11-28', '2026-12-14']);
+      assert.equal(homepage.replace(/^[ \t]*<lastmod>2026-11-28<\/lastmod>\r?\n/m, ''), original);
     } else {
       assert.equal(current, original.replace('User-agent: *\n',
         'User-agent: *\nContent-Signal: search=yes, ai-input=yes\n'));
@@ -178,7 +179,10 @@ test('every generated local reference exists and server staging is not published
   assert.ok(references.some((ref) => /^\/assets\/index-[\w-]+\.js$/.test(ref)));
   assert.ok(references.some((ref) => /^\/assets\/index-[\w-]+\.css$/.test(ref)));
   assert.equal(new Set(references.filter((ref) => /\/ventures\/slides\/.*\.png$/.test(ref))).size, 24);
-  for (const reference of new Set(references)) assert.ok((await stat(join('dist', decodeURIComponent(reference)))).isFile(), reference);
+  for (const reference of new Set(references)) {
+    const file = reference.endsWith('/') ? `${reference}index.html` : reference;
+    assert.ok((await stat(join('dist', decodeURIComponent(file)))).isFile(), reference);
+  }
   const files = await readdir('dist', { recursive: true });
   assert.ok(!files.some((file) => /entry-server|prerender|\.task|\.tsx$/.test(file)));
   assert.ok(!(await readdir('.task')).some((file) => file.startsWith('prerender-')));

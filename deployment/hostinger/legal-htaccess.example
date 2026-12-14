@@ -1,0 +1,26 @@
+# Copied to dist/legal/.htaccess. Root Files rules match basenames and would
+# otherwise advertise homepage discovery links for legal/index.html and index.md.
+# The child configuration overrides those headers using the live-verified literal
+# quote syntax. Apache/LiteSpeed directory inheritance still requires a hosting
+# check after merging/upload; local policy tests do not execute the hosting engine.
+# No legal content negotiation: /legal/ is HTML; /legal/index.md is Markdown.
+<IfModule mod_mime.c>
+    AddType text/markdown .md
+</IfModule>
+
+<IfModule mod_headers.c>
+    <FilesMatch "^index\.(?:html|md)$">
+        Header set Cache-Control "no-store"
+        Header set CDN-Cache-Control "no-store"
+        Header set X-LiteSpeed-Cache-Control "no-cache"
+        Header set Vary "Accept, Accept-Encoding"
+    </FilesMatch>
+    <Files "index.html">
+        Header set Content-Type "text/html; charset=utf-8"
+        Header set Link '<https://www.hasnainali.co.uk/legal/index.md>; rel="alternate"; type="text/markdown", <https://www.hasnainali.co.uk/llms.txt>; rel="describedby"; type="text/plain"'
+    </Files>
+    <Files "index.md">
+        Header set Content-Type "text/markdown; charset=utf-8"
+        Header set Link '<https://www.hasnainali.co.uk/legal/>; rel="canonical", <https://www.hasnainali.co.uk/legal/>; rel="alternate"; type="text/html", <https://www.hasnainali.co.uk/llms.txt>; rel="describedby"; type="text/plain"'
+    </Files>
+</IfModule>

@@ -2,7 +2,8 @@ import { FooterIntro } from './FooterIntro';
 import { FooterSignature } from './FooterSignature';
 import { FooterSocialLinks } from './FooterSocialLinks';
 
-export function SiteFooter() {
+export function SiteFooter({ page = 'home' }: { page?: 'home' | 'legal' }) {
+  const homePath = page === 'home' ? '' : '/';
   return (
     <footer
       aria-labelledby="footer-heading"
@@ -31,10 +32,10 @@ export function SiteFooter() {
       </div>
       <div className="relative flex w-full flex-col gap-20 min-[40rem]:gap-24 min-[80rem]:gap-[calc(120px_-_48*var(--footer-step))]">
         <div className="grid grid-cols-1 gap-y-12 min-[40rem]:gap-y-16 min-[80rem]:flex min-[80rem]:items-start min-[80rem]:justify-between min-[80rem]:gap-x-20">
-          <FooterIntro />
+          <FooterIntro connectHref={`${homePath}#connect`} />
           <FooterSocialLinks />
         </div>
-        <FooterSignature />
+        <FooterSignature homePath={homePath} />
       </div>
     </footer>
   );

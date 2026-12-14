@@ -84,6 +84,16 @@ for (const line of directives) {
 assert.equal(conditions.length, 0);
 assert.equal(moduleOpen, false);
 const redirects = rules.filter((rule) => rule.flags.includes('R=301'));
+const legalSource = await readFile('deployment/hostinger/legal-htaccess.example', 'utf8');
+const legalHeaders = [];
+let legalScope;
+for (const line of legalSource.split(/\r?\n/).map((line) => line.trim())) {
+  const match = line.match(/^<(Files|FilesMatch) "([^"]+)">$/);
+  if (match) legalScope = { tag: match[1], matcher: match[1] === 'Files' ? match[2] : new RegExp(match[2]) };
+  else if (/^<\/Files(?:Match)?>$/.test(line)) legalScope = undefined;
+  else if (line.startsWith('Header ')) legalHeaders.push({ ...parseHeaderDirective(line), scope: legalScope });
+  else assert.ok(!line || line.startsWith('#') || /^<\/?IfModule\b/.test(line) || line === '</IfModule>' || line === 'AddType text/markdown .md', line);
+}
 
 function conditionMatches(condition, variables) {
   const negated = condition.pattern.startsWith('!');
@@ -130,10 +140,12 @@ function redirectFor(input, options) {
   return resolveRequest(input, options).redirect;
 }
 
-function policyFor(path) {
-  const file = basename(path === '/' ? '/index.html' : path);
+function policyFor(path, { inheritLegal = true } = {}) {
+  const resolvedPath = path.endsWith('/') ? `${path}index.html` : path;
+  const file = basename(resolvedPath);
   const result = {};
-  for (const header of headers) {
+  const effectiveHeaders = inheritLegal && resolvedPath.startsWith('/legal/') ? [...headers, ...legalHeaders] : headers;
+  for (const header of effectiveHeaders) {
     if (!header.scope || (header.scope.tag === 'Files'
       ? header.scope.matcher === file : header.scope.matcher.test(file))) {
       result[header.name] = header.value;
@@ -146,8 +158,8 @@ test('the Hostinger build includes exactly the authoritative hidden configuratio
   assert.equal(await readFile('dist/.htaccess', 'utf8'), source);
   assert.match(source, /back up the existing document-root \.htaccess and merge/);
   assert.match(source, /Keep Hostinger Force HTTPS enabled/);
-  assert.equal(redirects.length, 7);
-  assert.equal(rules.length, 9);
+  assert.equal(redirects.length, 9);
+  assert.equal(rules.length, 11);
   assert.deepEqual(mime, [{ type: 'text/markdown', extension: '.md' }]);
   assert.doesNotMatch(directives.join('\n'), /HTTPS|FORWARDED|expr=|ErrorDocument|Content-Signal/);
   assert.deepEqual(rules.filter((rule) => rule.target === '-').map((rule) => rule.flags), [['E=cache-control:no-cache']]);
@@ -158,6 +170,49 @@ test('the Hostinger build includes exactly the authoritative hidden configuratio
     assert.ok(rule.flags.includes('L'));
     assert.match(rule.target, /^https:\/\/www\.hasnainali\.co\.uk(?:\/|%\{REQUEST_URI\}$)/);
     if (rule.target.includes('#')) assert.ok(rule.flags.includes('NE'));
+  }
+});
+
+test('legal directory headers override inherited homepage basenames with legal discovery links', async () => {
+  assert.equal(await readFile('dist/legal/.htaccess', 'utf8'), legalSource);
+  for (const path of ['/legal/', '/legal/index.html', '/legal/index.md']) {
+    const policy = policyFor(path);
+    assert.equal(policy['cache-control'], 'no-store', path);
+    assert.equal(policy['cdn-cache-control'], 'no-store', path);
+    assert.equal(policy['x-litespeed-cache-control'], 'no-cache', path);
+    assert.equal(policy.vary, 'Accept, Accept-Encoding', path);
+    assert.equal(policy['content-type'], path.endsWith('.md') ? 'text/markdown; charset=utf-8' : 'text/html; charset=utf-8');
+    const links = parseLinkValue(policy.link);
+    assert.ok(links.some((link) => link.url === (path.endsWith('.md')
+      ? 'https://www.hasnainali.co.uk/legal/' : 'https://www.hasnainali.co.uk/legal/index.md')));
+    assert.ok(!links.some((link) => link.url === 'https://www.hasnainali.co.uk/' || link.url === 'https://www.hasnainali.co.uk/index.md'));
+    assert.notEqual(policy.link, policyFor(path, { inheritLegal: false }).link, 'child must correct inherited root basename header');
+  }
+  for (const line of legalSource.split(/\r?\n/).map((line) => line.trim()).filter((line) => line.startsWith('Header set Link '))) {
+    assert.match(line, /^Header set Link '[^']+'$/);
+    assert.doesNotMatch(line, /\\/);
+    parseLinkValue(parseHeaderDirective(line).value);
+  }
+  assert.doesNotMatch(legalSource, /Header\s+.*expr=/);
+});
+
+test('legal canonical redirects preserve queries and do not redirect internal directory indexes', () => {
+  for (const host of ['hasnainali.co.uk', 'www.hasnainali.co.uk']) {
+    for (const path of ['/legal', '/legal/index.html']) {
+      assert.equal(redirectFor(`https://${host}${path}?ref=a%23b&lang=en`),
+        'https://www.hasnainali.co.uk/legal/?ref=a%23b&lang=en');
+    }
+  }
+  assert.equal(redirectFor('https://www.hasnainali.co.uk/legal/'), null);
+  // THE_REQUEST stays /legal/ while DirectoryIndex maps to legal/index.html.
+  const rule = rules.find((rule) => rule.matcher.source === '^legal\\/index\\.html$');
+  assert.ok(rule);
+  assert.equal(conditionMatches(rule.conditions[0], { THE_REQUEST: 'GET /legal/ HTTP/1.1' }), false);
+  for (const path of ['/legal/index.md', '/legal/unknown', '/unknown/legal', '/unknown/legal/index.html']) {
+    const result = resolveRequest(`https://www.hasnainali.co.uk${path}`, { accept: 'text/markdown' });
+    assert.equal(result.redirect, null);
+    assert.equal(result.destination.pathname, path);
+    assert.equal(result.rewrites, 0);
   }
 });
 

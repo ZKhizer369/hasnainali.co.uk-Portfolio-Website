@@ -1,4 +1,11 @@
-export function FooterSignature() {
+export function FooterSignature({ homePath = '' }: { homePath?: '' | '/' }) {
+  const links = [
+    { label: 'About', href: `${homePath}#about` },
+    { label: 'Contact', href: `${homePath}#connect` },
+    { label: 'Legal', href: '/legal/' },
+    { label: 'WhatsApp', href: 'https://wa.me/923001680938' },
+    { label: 'Back to top ↑', href: '#top' },
+  ];
   return (
     <div className="flex w-full flex-col gap-8 [container-type:inline-size] min-[40rem]:gap-12 min-[80rem]:gap-[calc(64px_+_56*var(--footer-step))]">
       <div className="relative h-[12.833333cqw] w-full min-[80rem]:h-[calc(133.4667px_+_42.5333*var(--footer-step))]">
@@ -14,21 +21,17 @@ export function FooterSignature() {
           </p>
           <nav
             aria-label="Footer navigation"
-            className="-ml-2 flex items-center gap-4 self-end min-[40rem]:ml-0"
+            className="-ml-2 flex max-w-[calc(100%+8px)] flex-wrap items-center justify-end gap-x-2 self-end min-[40rem]:ml-0"
           >
-            <span aria-hidden="true" className="h-11 w-[57px] shrink-0" />
-            <a
-              href="https://wa.me/923001680938"
-              className="flex h-11 w-[71px] items-center rounded-[2px] px-2 text-[15px] leading-6 whitespace-nowrap text-muted transition-colors hover:text-ink hover:underline active:text-action min-[80rem]:w-auto min-[80rem]:text-[length:calc(15px_+_5*var(--footer-step))]"
-            >
-              Contact
-            </a>
-            <a
-              href="#top"
-              className="flex h-11 w-[111px] items-center rounded-[2px] px-2 text-[15px] leading-6 whitespace-nowrap text-muted transition-colors hover:text-ink hover:underline active:text-action min-[80rem]:w-auto min-[80rem]:text-[length:calc(15px_+_5*var(--footer-step))]"
-            >
-              Back to top ↑
-            </a>
+            {links.map(({ label, href }) => (
+              <a
+                key={label}
+                href={href}
+                className="flex h-11 min-w-11 items-center rounded-[2px] px-2 text-[15px] leading-6 whitespace-nowrap text-muted transition-colors hover:text-ink hover:underline active:text-action min-[80rem]:text-[length:calc(15px_+_5*var(--footer-step))]"
+              >
+                {label}
+              </a>
+            ))}
           </nav>
         </div>
       </div>
