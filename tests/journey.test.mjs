@@ -23,7 +23,7 @@ for (const dependency of ['timeline', 'gesture']) {
 }
 const { useJourneySnap } = await import(moduleUrl(snapSource));
 
-function snapFixture() {
+function snapFixture(width = 1280) {
   const names = ['window', 'document', 'Element', 'scrollY', 'innerHeight', 'performance',
     'requestAnimationFrame', 'cancelAnimationFrame', '__journeyEffectCleanup'];
   const original = new Map(names.map((name) => [name, Object.getOwnPropertyDescriptor(globalThis, name)]));
@@ -32,6 +32,12 @@ function snapFixture() {
   let time = 0;
   let frameId = 0;
   const window = new EventTarget();
+  const desktopQuery = new EventTarget();
+  desktopQuery.matches = width >= 768;
+  window.matchMedia = (query) => {
+    assert.equal(query, '(min-width: 48rem)');
+    return desktopQuery;
+  };
   const document = new EventTarget();
   const wrapper = new EventTarget();
   wrapper.getBoundingClientRect = () => ({
@@ -57,11 +63,34 @@ function snapFixture() {
   useJourneySnap({ current: wrapper }, count, true);
   return {
     frames, writes,
-    wheel() {
+    wheel(expectedPrevented = true, deltaY = 90) {
       const event = new Event('wheel', { cancelable: true });
-      Object.assign(event, { deltaY: 90, deltaX: 0, ctrlKey: false });
+      Object.assign(event, { deltaY, deltaX: 0, ctrlKey: false });
       wrapper.dispatchEvent(event);
-      assert.equal(event.defaultPrevented, true);
+      assert.equal(event.defaultPrevented, expectedPrevented);
+    },
+    key(expectedPrevented = true) {
+      const event = new Event('keydown', { cancelable: true });
+      Object.assign(event, { key: 'ArrowDown', code: 'ArrowDown', repeat: false });
+      window.dispatchEvent(event);
+      assert.equal(event.defaultPrevented, expectedPrevented);
+    },
+    touch(expectedPrevented = true) {
+      const start = new Event('touchstart');
+      Object.assign(start, { touches: [{ clientX: 100, clientY: 200 }] });
+      wrapper.dispatchEvent(start);
+      const move = new Event('touchmove', { cancelable: true });
+      Object.assign(move, { touches: [{ clientX: 100, clientY: 100 }] });
+      wrapper.dispatchEvent(move);
+      assert.equal(move.defaultPrevented, expectedPrevented);
+      wrapper.dispatchEvent(new Event('touchend'));
+    },
+    resize(nextWidth) {
+      const nextMatches = nextWidth >= 768;
+      const changed = desktopQuery.matches !== nextMatches;
+      desktopQuery.matches = nextMatches;
+      window.dispatchEvent(new Event('resize'));
+      if (changed) desktopQuery.dispatchEvent(new Event('change'));
     },
     tick(milliseconds = 16) {
       time += milliseconds;
@@ -181,5 +210,49 @@ test('external scrolling during or outside a snap remains authoritative', () => 
     } finally {
       page.cleanup();
     }
+  }
+});
+
+test('mobile input remains native in both scroll directions without center writes', () => {
+  for (const width of [390, 767]) {
+    const page = snapFixture(width);
+    try {
+      page.wheel(false);
+      page.key(false);
+      page.touch(false);
+      page.externalScroll(1300);
+      page.tick(1200);
+      assert.equal(globalThis.scrollY, 1300);
+      page.wheel(false, -90);
+      page.externalScroll(1240);
+      page.tick(1200);
+      assert.equal(globalThis.scrollY, 1240);
+      assert.equal(page.writes.length, 0);
+      assert.equal(page.frames.size, 0);
+    } finally {
+      page.cleanup();
+    }
+  }
+});
+
+test('crossing the md breakpoint cancels snapping and restores desktop input ownership', () => {
+  const page = snapFixture(768);
+  try {
+    page.touch();
+    page.tick(100);
+    assert.ok(page.writes.length > 0);
+    page.resize(767);
+    const writeCount = page.writes.length;
+    assert.equal(page.frames.size, 0);
+    page.wheel(false);
+    page.touch(false);
+    page.key(false);
+    page.tick(1200);
+    assert.equal(page.writes.length, writeCount);
+    page.resize(768);
+    page.wheel();
+    assert.equal(page.frames.size, 1);
+  } finally {
+    page.cleanup();
   }
 });

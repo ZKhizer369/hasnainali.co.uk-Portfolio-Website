@@ -19,8 +19,8 @@ export function Takeaways() {
             </em>
           </h2>
           <p className="max-w-[560px] text-base leading-6 text-muted min-[80rem]:min-h-[calc(56px_+_13*var(--takeaways-step))] min-[80rem]:max-w-[calc(560px_+_292*var(--takeaways-step))] min-[80rem]:text-[length:calc(18px_+_9*var(--takeaways-step))] min-[80rem]:leading-7">
-            Building a business is not just about what you choose to pursue. It’s also about knowing
-            what to question, simplify, and leave behind.
+            Engineering and entrepreneurship both involve knowing what to question, simplify, and
+            leave behind. These are the lessons I carry into building businesses.
           </p>
         </header>
         <TakeawayLedger />

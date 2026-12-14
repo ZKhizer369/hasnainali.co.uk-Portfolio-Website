@@ -5,12 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="color-scheme" content="only light" />
     <meta name="theme-color" content="#f7f7f4" />
+    <style id="site-theme-style">
+      html { color-scheme: only light; }
+      html, body, #root { background-color: #f7f7f4; color: #14213d; }
+    </style>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="description" content="Hasnain Ali — founder, technologist and business builder. Engineer by training. Entrepreneur by choice." />
-    <title>Hasnain Ali — Founder, Technologist & Business Builder</title>
+    <meta name="description" content="Explore Hasnain Ali's journey from engineering to entrepreneurship, his work across technology and automation, and the businesses he is building through AURTX and beyond." />
+    <title>Hasnain Ali | Engineer, Entrepreneur &amp; AURTX Co-Founder</title>
     <link rel="canonical" href="https://www.hasnainali.co.uk/" />
-    <meta property="og:title" content="Hasnain Ali — Founder, Technologist &amp; Business Builder" />
-    <meta property="og:description" content="Hasnain Ali — founder, technologist and business builder. Engineer by training. Entrepreneur by choice." />
+    <link rel="alternate" type="text/markdown" href="/index.md" title="Markdown representation" />
+    <link rel="describedby" type="text/plain" href="/llms.txt" />
+    <meta property="og:title" content="Hasnain Ali | Engineer, Entrepreneur &amp; AURTX Co-Founder" />
+    <meta property="og:description" content="Explore Hasnain Ali's journey from engineering to entrepreneurship, his work across technology and automation, and the businesses he is building through AURTX and beyond." />
     <meta property="og:url" content="https://www.hasnainali.co.uk/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Hasnain Ali" />
@@ -20,24 +26,63 @@
     <meta property="og:image:height" content="1402" />
     <meta property="og:image:alt" content="Hasnain Ali" />
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Hasnain Ali — Founder, Technologist &amp; Business Builder" />
-    <meta name="twitter:description" content="Hasnain Ali — founder, technologist and business builder. Engineer by training. Entrepreneur by choice." />
+    <meta name="twitter:title" content="Hasnain Ali | Engineer, Entrepreneur &amp; AURTX Co-Founder" />
+    <meta name="twitter:description" content="Explore Hasnain Ali's journey from engineering to entrepreneurship, his work across technology and automation, and the businesses he is building through AURTX and beyond." />
     <meta name="twitter:image" content="https://www.hasnainali.co.uk/assets/hasnain-ali-portrait.png" />
     <meta name="twitter:image:alt" content="Hasnain Ali" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "@id": "https://www.hasnainali.co.uk/#person",
-        "name": "Hasnain Ali",
-        "url": "https://www.hasnainali.co.uk/",
-        "image": "https://www.hasnainali.co.uk/assets/hasnain-ali-portrait.png",
-        "email": "contact@hasnainali.co.uk",
-        "jobTitle": "Founder, Technologist & Business Builder",
-        "sameAs": [
-          "https://www.instagram.com/r0zail?mdxt=MXRhdW1za2JzNmNuNA==",
-          "https://www.facebook.com/share/1PqGYMrgWA/",
-          "https://www.linkedin.com/in/hasnain-ali-eng?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://www.hasnainali.co.uk/#person",
+            "name": "Hasnain Ali",
+            "url": "https://www.hasnainali.co.uk/",
+            "image": "https://www.hasnainali.co.uk/assets/hasnain-ali-portrait.png",
+            "email": "contact@hasnainali.co.uk",
+            "jobTitle": "Engineer, Entrepreneur & Co-Founder of AURTX Automation",
+            "description": "Explore Hasnain Ali's journey from engineering to entrepreneurship, his work across technology and automation, and the businesses he is building through AURTX and beyond.",
+            "affiliation": {
+              "@id": "https://www.hasnainali.co.uk/#aurtx-automation"
+            },
+            "sameAs": [
+              "https://www.instagram.com/r0zail?mdxt=MXRhdW1za2JzNmNuNA==",
+              "https://www.facebook.com/share/1PqGYMrgWA/",
+              "https://www.linkedin.com/in/hasnain-ali-eng"
+            ],
+            "mainEntityOfPage": {
+              "@id": "https://www.hasnainali.co.uk/#profilepage"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.hasnainali.co.uk/#website",
+            "url": "https://www.hasnainali.co.uk/",
+            "name": "Hasnain Ali"
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://www.hasnainali.co.uk/#profilepage",
+            "url": "https://www.hasnainali.co.uk/",
+            "name": "Hasnain Ali | Engineer, Entrepreneur & AURTX Co-Founder",
+            "description": "Explore Hasnain Ali's journey from engineering to entrepreneurship, his work across technology and automation, and the businesses he is building through AURTX and beyond.",
+            "mainEntity": {
+              "@id": "https://www.hasnainali.co.uk/#person"
+            },
+            "isPartOf": {
+              "@id": "https://www.hasnainali.co.uk/#website"
+            }
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://www.hasnainali.co.uk/#aurtx-automation",
+            "name": "AURTX Automation",
+            "url": "https://www.aurtxautomation.com/",
+            "founder": {
+              "@id": "https://www.hasnainali.co.uk/#person"
+            }
+          }
         ]
       }
     </script>

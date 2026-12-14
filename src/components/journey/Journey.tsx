@@ -18,7 +18,7 @@ import { useJourneySnap } from './useJourneySnap';
 
 function JourneyHeader() {
   return (
-    <header className="journey-header relative flex-none px-6 pt-18 pb-4 text-center max-md:pt-10">
+    <header className="journey-header relative flex-none px-6 pt-30 pb-4 text-center max-md:pt-10">
       <h2
         id="journey-heading"
         className="m-0 font-serif text-[clamp(32px,4.45vw,64px)] leading-none font-bold tracking-[-0.01em] italic"

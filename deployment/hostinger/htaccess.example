@@ -1,0 +1,91 @@
+# Hostinger / LiteSpeed static-site configuration.
+# The build copies this file to dist/.htaccess; package:hostinger includes it.
+# Before uploading, back up the existing document-root .htaccess and merge its
+# provider/application sections. Inspect DirectoryIndex, redirects, ErrorDocument,
+# MIME types, cache/Expires rules, X-LiteSpeed-Cache-Control and CDN overrides.
+# Keep Hostinger Force HTTPS enabled: it is already verified on the live edge.
+# Do not add an origin HTTPS check behind unverified CDN TLS termination.
+# Test the merged rules on staging before replacing the live site. Upload the
+# CONTENTS of dist (or extract the archive contents) into the actual document root,
+# not a nested dist directory. Do not upload the archive itself as public content.
+# Remove obsolete application entrypoints/fallbacks only after inspecting/backing
+# them up; this file cannot neutralize an unknown provider ErrorDocument or CDN rule.
+#
+# Root-only Markdown negotiation follows canonical redirects. Only a single
+# explicit text/markdown media type with an optional positive HTTP quality value
+# is accepted; normal browser Accept lists remain HTML. Both representations use
+# no-store (including Hostinger CDN), LiteSpeed no-cache and Vary: Accept.
+# Verify alternating HTML/Markdown GET and HEAD requests on the merged Hostinger
+# configuration before deployment; these rules have not run on local LiteSpeed.
+# Approved search/AI-input Content Signals are active in robots.txt; the training
+# preference remains an inactive proposal outside this deployment output.
+#
+# Supported mechanisms (no Apache Header expressions or application server):
+# https://docs.litespeedtech.com/lsws/cp/cpanel/switch-apache/
+# https://docs.litespeedtech.com/lscache/devguide/controls/
+# https://www.hostinger.com/support/how-hostinger-cdn-caching-works/
+# https://www.hostinger.com/support/8052370-advanced-cdn-header-management-at-hostinger/
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Prevent LiteSpeed page-cache reuse for these distinct representations.
+    RewriteRule ^(?:index\.html|index\.md|llms\.txt)?$ - [E=cache-control:no-cache]
+
+    # Direct requests only: internal DirectoryIndex resolution must not redirect.
+    RewriteCond %{THE_REQUEST} \s/index\.html(?:[?\s])
+    RewriteRule ^index\.html$ https://www.hasnainali.co.uk/ [R=301,L]
+
+    # Approved equivalents only. Original query strings survive before fragments.
+    RewriteRule ^about/?$ https://www.hasnainali.co.uk/#about [R=301,NE,L]
+    RewriteRule ^journey/?$ https://www.hasnainali.co.uk/#journey [R=301,NE,L]
+    RewriteRule ^ventures/?$ https://www.hasnainali.co.uk/#ventures [R=301,NE,L]
+    RewriteRule ^contact/?$ https://www.hasnainali.co.uk/#connect [R=301,NE,L]
+    RewriteRule ^writing/?$ https://www.hasnainali.co.uk/#perspective [R=301,NE,L]
+
+    # /work-with-me, /ventures/aurtx-digital-assistant and /ventures/hazelift
+    # remain unresolved. No catch-all rewrite, homepage fallback or soft 404.
+    # Fixed canonical host; retain encoded paths and query strings.
+    RewriteCond %{HTTP_HOST} !^www\.hasnainali\.co\.uk$ [NC]
+    RewriteRule ^ https://www.hasnainali.co.uk%{REQUEST_URI} [R=301,NE,L]
+
+    # Entire-header match: no wildcards, browser lists, zero or invalid quality.
+    # The internal substitution preserves queries and cannot match on re-entry.
+    RewriteCond %{HTTP_ACCEPT} ^[\t\x20]*text/markdown[\t\x20]*(?:;[\t\x20]*q=(?:1(?:\.0{0,3})?|0\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9]))[\t\x20]*)?$ [NC]
+    RewriteRule ^$ index.md [L]
+</IfModule>
+
+<IfModule mod_mime.c>
+    AddType text/markdown .md
+</IfModule>
+
+<IfModule mod_headers.c>
+    # All unversioned assets and crawl files revalidate by default.
+    Header set Cache-Control "no-cache"
+
+    # FilesMatch matches basenames, not URI paths. Only these generated filename
+    # families contain verified Vite content hashes; images remain revalidated.
+    <FilesMatch "^(?:index-[A-Za-z0-9_-]{8}\.(?:js|css)|webmcp-[A-Za-z0-9_-]{8}\.js|(?:geist|libre-baskerville)-(?:latin|latin-ext|cyrillic|vietnamese)-(?:400|500|600|700)-(?:normal|italic)-[A-Za-z0-9_-]{8}\.woff2?)$">
+        Header set Cache-Control "public, max-age=31536000, immutable"
+    </FilesMatch>
+
+    <FilesMatch "^(?:index\.html|index\.md|llms\.txt)$">
+        Header set Cache-Control "no-store"
+        Header set CDN-Cache-Control "no-store"
+        Header set X-LiteSpeed-Cache-Control "no-cache"
+    </FilesMatch>
+
+    <Files "index.html">
+        Header set Content-Type "text/html; charset=utf-8"
+        Header set Vary "Accept, Accept-Encoding"
+        Header set Link "<https://www.hasnainali.co.uk/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://www.hasnainali.co.uk/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+    </Files>
+    <Files "index.md">
+        Header set Content-Type "text/markdown; charset=utf-8"
+        Header set Vary "Accept, Accept-Encoding"
+        Header set Link "<https://www.hasnainali.co.uk/>; rel=\"canonical\", <https://www.hasnainali.co.uk/>; rel=\"alternate\"; type=\"text/html\", <https://www.hasnainali.co.uk/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+    </Files>
+    <Files "llms.txt">
+        Header set Content-Type "text/plain; charset=utf-8"
+    </Files>
+</IfModule>

@@ -32,15 +32,28 @@ function compileSource(source) {
   return new RegExp(`${pattern}$`);
 }
 
-const rules = config.headers.map((rule) => ({ ...rule, matcher: compileSource(rule.source) }));
+const rules = config.headers
+  .filter((rule) => rule.source.startsWith('/assets/'))
+  .map((rule) => ({ ...rule, matcher: compileSource(rule.source) }));
 const matchingRules = (url) => rules.filter((rule) => rule.matcher.test(url));
 
-test('immutable headers apply only to the current generated JavaScript, CSS and font assets', async () => {
+test('inactive Vercel immutable rules cover the initial JavaScript, CSS and fonts only', async () => {
   const generated = (await readdir('dist/assets')).filter((file) => /\.(?:js|css|woff2)$/.test(file));
-  assert.equal(generated.filter((file) => file.endsWith('.js')).length, 1);
+  const html = await readFile('dist/index.html', 'utf8');
+  const initialScripts = [...html.matchAll(/<script\b[^>]*type="module"[^>]*src="\/assets\/([^"/]+)"/g)]
+    .map((match) => match[1]);
+  assert.equal(initialScripts.length, 1);
+  assert.match(initialScripts[0], /^index-[A-Za-z0-9_-]{8}\.js$/);
+  assert.ok(generated.includes(initialScripts[0]));
+  const deferredScripts = generated.filter((file) => file.endsWith('.js') && !initialScripts.includes(file));
+  assert.equal(deferredScripts.length, 1);
+  assert.match(deferredScripts[0], /^webmcp-[A-Za-z0-9_-]{8}\.js$/);
+  // Hostinger owns the active deferred-chunk cache policy. The retained Vercel
+  // configuration has no explicit immutable rule for this newly generated file.
+  assert.equal(matchingRules(`/assets/${deferredScripts[0]}`).length, 0);
   assert.equal(generated.filter((file) => file.endsWith('.css')).length, 1);
   assert.ok(generated.some((file) => file.endsWith('.woff2')));
-  for (const file of generated) {
+  for (const file of generated.filter((file) => !deferredScripts.includes(file))) {
     const matches = matchingRules(`/assets/${file}`);
     assert.equal(matches.length, 1, file);
     assert.deepEqual(matches[0].headers, [{
@@ -50,7 +63,7 @@ test('immutable headers apply only to the current generated JavaScript, CSS and 
   }
 });
 
-test('all public files and unversioned resources retain default revalidation', async () => {
+test('immutable asset headers exclude all public files and unversioned resources', async () => {
   const publicEntries = await readdir('public', { recursive: true, withFileTypes: true });
   for (const entry of publicEntries.filter((entry) => entry.isFile())) {
     const parent = entry.parentPath.replaceAll('\\', '/');
@@ -70,8 +83,8 @@ test('all public files and unversioned resources retain default revalidation', a
   ]) assert.equal(matchingRules(url).length, 0, url);
 });
 
-test('the configuration changes headers without overriding build, routing or hosting defaults', () => {
-  assert.deepEqual(Object.keys(config).sort(), ['$schema', 'headers']);
+test('the asset cache policy preserves its three narrowly scoped rules', () => {
+  assert.deepEqual(Object.keys(config).sort(), ['$schema', 'headers', 'redirects', 'rewrites']);
   assert.equal(rules.length, 3);
   for (const rule of rules) assert.deepEqual(Object.keys(rule).sort(), ['headers', 'matcher', 'source']);
 });

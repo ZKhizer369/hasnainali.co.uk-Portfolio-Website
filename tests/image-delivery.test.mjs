@@ -8,6 +8,15 @@ const html = await readFile('dist/index.html', 'utf8');
 const variants = JSON.parse(await readFile('src/imageVariants.json', 'utf8'));
 const originals = JSON.parse(await readFile('scripts/image-originals.json', 'utf8'));
 
+test('every prerendered image, including no-JS fallbacks, declares positive integer dimensions', () => {
+  const images = [...html.matchAll(/<img\b[^>]*>/gi)].map((match) => match[0]);
+  assert.ok(images.length > 0, 'The prerendered page must contain images');
+  for (const image of images) {
+    assert.match(image, /\swidth="[1-9]\d*"/i, image);
+    assert.match(image, /\sheight="[1-9]\d*"/i, image);
+  }
+});
+
 test('responsive image candidates are real lossless WebPs with accurate width descriptors', async () => {
   assert.equal(Object.keys(variants).length, 26);
   for (const [original, sources] of Object.entries(variants)) {
@@ -65,6 +74,11 @@ test('the hero has one matching preload while deferred pictures retain complete 
     .map((match) => match[0]);
   const hero = pictures.find((picture) => picture.includes('hasnain-ali-portrait-transparent.png'));
   const sourceSet = hero.match(/srcset="([^"]+)"/i)[1];
+  assert.ok(
+    sourceSet.split(',').map((entry) => entry.trim())
+      .includes('/assets/hasnain-ali-portrait-transparent-640w.webp 640w'),
+    'The hero source set must include its 640px candidate',
+  );
   const sizes = hero.match(/sizes="([^"]+)"/i)[1];
   const heroPreloads = preloads.filter((preload) => preload.includes('portrait-transparent'));
   assert.equal(heroPreloads.length, 1);

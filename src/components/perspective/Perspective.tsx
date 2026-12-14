@@ -25,8 +25,9 @@ export function Perspective() {
               and on the social structures that shape expectations, particularly in Pakistan.
             </p>
             <p>
-              It grows from the same habit behind his work: understand how someone sees a problem
-              before trying to solve it. In his words, it is “the thing I wished existed”.
+              It grows from the same systems thinking behind his engineering and business work:
+              understand how someone sees a problem before trying to solve it. In his words, it is
+              “the thing I wished existed”.
             </p>
           </div>
         </div>
