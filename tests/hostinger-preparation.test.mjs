@@ -10,6 +10,27 @@ const directives = source.split(/\r?\n/).map((line) => line.trim())
 
 // This strict parser models this file's documented directive subset only.
 // It does NOT execute Apache/LiteSpeed or certify Hostinger/CDN behavior.
+function parseHeaderDirective(line) {
+  const match = line.match(/^Header set ([\w-]+) (?:"((?:\\.|[^"\\])*)"|'([^']*)')$/);
+  assert.ok(match, `unsupported directive: ${line}`);
+  // Preserve literal bytes: unescaping here would hide malformed Link headers
+  // observed on LiteSpeed when escaped quotes were used in the configuration.
+  return { name: match[1].toLowerCase(), value: match[2] ?? match[3] };
+}
+
+function parseLinkValue(value) {
+  // Only the RFC 8288 relation/type subset used by this configuration is modeled.
+  return value.split(', ').map((entry) => {
+    const match = entry.match(/^<([^<>\s]+)>; rel="([a-z]+)"(?:; type="([a-z]+\/[a-z+.-]+)")?$/);
+    assert.ok(match, `invalid Link value: ${entry}`);
+    return {
+      url: new URL(match[1]).href,
+      rel: match[2],
+      ...(match[3] ? { type: match[3] } : {}),
+    };
+  });
+}
+
 const rules = [];
 const headers = [];
 const mime = [];
@@ -58,9 +79,7 @@ for (const line of directives) {
     scope = undefined;
     continue;
   }
-  match = line.match(/^Header set ([\w-]+) "((?:\\.|[^"\\])*)"$/);
-  assert.ok(match, `unsupported directive: ${line}`);
-  headers.push({ name: match[1].toLowerCase(), value: match[2].replaceAll('\\"', '"'), scope });
+  headers.push({ ...parseHeaderDirective(line), scope });
 }
 assert.equal(conditions.length, 0);
 assert.equal(moduleOpen, false);
@@ -271,6 +290,30 @@ test('both representation orders retain non-storing cache, Vary and discovery he
     '<https://www.hasnainali.co.uk/index.md>; rel="alternate"; type="text/markdown", <https://www.hasnainali.co.uk/llms.txt>; rel="describedby"; type="text/plain"');
   assert.equal(policyFor('/index.md').link,
     '<https://www.hasnainali.co.uk/>; rel="canonical", <https://www.hasnainali.co.uk/>; rel="alternate"; type="text/html", <https://www.hasnainali.co.uk/llms.txt>; rel="describedby"; type="text/plain"');
+});
+
+test('Link configuration preserves literal HTTP quotes and valid discovery relations', () => {
+  const linkDirectives = directives.filter((line) => /^Header set Link /.test(line));
+  assert.equal(linkDirectives.length, 2);
+  for (const line of linkDirectives) {
+    assert.match(line, /^Header set Link '[^']+'$/);
+    assert.doesNotMatch(line, /\\/);
+    assert.doesNotMatch(parseHeaderDirective(line).value, /\\/);
+  }
+  assert.deepEqual(parseLinkValue(policyFor('/').link), [
+    { url: 'https://www.hasnainali.co.uk/index.md', rel: 'alternate', type: 'text/markdown' },
+    { url: 'https://www.hasnainali.co.uk/llms.txt', rel: 'describedby', type: 'text/plain' },
+  ]);
+  assert.deepEqual(parseLinkValue(policyFor('/index.md').link), [
+    { url: 'https://www.hasnainali.co.uk/', rel: 'canonical' },
+    { url: 'https://www.hasnainali.co.uk/', rel: 'alternate', type: 'text/html' },
+    { url: 'https://www.hasnainali.co.uk/llms.txt', rel: 'describedby', type: 'text/plain' },
+  ]);
+  const escapedConfiguration = String.raw`Header set Link "<https://www.hasnainali.co.uk/index.md>; rel=\"alternate\"; type=\"text/markdown\""`;
+  const escapedValue = parseHeaderDirective(escapedConfiguration).value;
+  assert.match(escapedValue, /\\"/);
+  assert.throws(() => parseLinkValue(escapedValue), /invalid Link value/);
+  assert.throws(() => parseLinkValue('<https://www.hasnainali.co.uk/index.md>; rel="alternate"; type=text/markdown'), /invalid Link value/);
 });
 
 test('only known content-hashed filename families are immutable; images revalidate', async () => {

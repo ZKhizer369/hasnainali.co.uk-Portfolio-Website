@@ -78,12 +78,12 @@
     <Files "index.html">
         Header set Content-Type "text/html; charset=utf-8"
         Header set Vary "Accept, Accept-Encoding"
-        Header set Link "<https://www.hasnainali.co.uk/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://www.hasnainali.co.uk/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        Header set Link '<https://www.hasnainali.co.uk/index.md>; rel="alternate"; type="text/markdown", <https://www.hasnainali.co.uk/llms.txt>; rel="describedby"; type="text/plain"'
     </Files>
     <Files "index.md">
         Header set Content-Type "text/markdown; charset=utf-8"
         Header set Vary "Accept, Accept-Encoding"
-        Header set Link "<https://www.hasnainali.co.uk/>; rel=\"canonical\", <https://www.hasnainali.co.uk/>; rel=\"alternate\"; type=\"text/html\", <https://www.hasnainali.co.uk/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        Header set Link '<https://www.hasnainali.co.uk/>; rel="canonical", <https://www.hasnainali.co.uk/>; rel="alternate"; type="text/html", <https://www.hasnainali.co.uk/llms.txt>; rel="describedby"; type="text/plain"'
     </Files>
     <Files "llms.txt">
         Header set Content-Type "text/plain; charset=utf-8"
