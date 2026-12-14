@@ -2,7 +2,7 @@ import { ScrollLinkedText } from './ScrollLinkedText';
 
 const socialLinks = [
   { name: 'Instagram', mask: "[mask-image:url('/assets/about-instagram.svg')]", color: 'hover:text-[#C13584] focus-visible:text-[#C13584]', position: 'left-0 top-0.5', href: 'https://www.instagram.com/r0zail?mdxt=MXRhdW1za2JzNmNuNA==' },
-  { name: 'LinkedIn', mask: "[mask-image:url('/assets/about-linkedin.svg')]", color: 'hover:text-[#0A66C2] focus-visible:text-[#0A66C2]', position: 'left-[75px] top-0.5', href: 'https://www.linkedin.com/in/hasnain-ali-eng?utm_source=share_via&utm_content=profile&utm_medium=member_android' },
+  { name: 'LinkedIn', mask: "[mask-image:url('/assets/about-linkedin.svg')]", color: 'hover:text-[#0A66C2] focus-visible:text-[#0A66C2]', position: 'left-[75px] top-0.5', href: 'https://www.linkedin.com/in/hasnain-ali-eng' },
   { name: 'Facebook', mask: "[mask-image:url('/assets/about-facebook.svg')]", color: 'hover:text-[#1877F2] focus-visible:text-[#1877F2]', position: 'left-[153px] top-0', href: 'https://www.facebook.com/share/1PqGYMrgWA/' },
 ];
 

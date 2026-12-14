@@ -51,6 +51,9 @@ function OpeningSheet() {
             <div className="pointer-events-none absolute top-[4em] left-[2.1667em] h-[1.4px] w-[208px]" aria-hidden="true">
               <img
                 src="/assets/manuscript-pencil-underline.svg"
+                width={210}
+                height={4}
+                style={{ width: 'auto', height: 'auto' }}
                 loading="lazy"
                 fetchPriority="low"
                 alt=""
@@ -78,6 +81,8 @@ export function Manuscript() {
       <div className="pointer-events-none absolute top-10 left-[13.8889%] -z-10 size-[560px]" aria-hidden="true">
         <img
           src="/assets/manuscript-mint-glow.svg"
+          width={880}
+          height={880}
           loading="lazy"
           fetchPriority="low"
           alt=""

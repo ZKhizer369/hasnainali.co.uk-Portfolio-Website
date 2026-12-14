@@ -22,8 +22,8 @@ export function AboutBiography({ reducedMotion }: { reducedMotion: boolean }) {
             factories in the UK. Now, I'm back in Pakistan, building businesses and offering help.
           </p>
           <p>
-            I build businesses the way engineers build systems, and I'll tell you plainly whether I
-            can help.
+            As co-founder of AURTX Automation, I build businesses the way engineers build systems,
+            and I'll tell you plainly whether I can help.
           </p>
         </div>
       </ScrollLinkedText>

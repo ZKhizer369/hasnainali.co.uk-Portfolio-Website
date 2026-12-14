@@ -1,0 +1,6 @@
+# INACTIVE PROPOSAL: owner approval is required before publishing this policy.
+# This file is outside public/ and dist/ and does not change active crawler policy.
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+Sitemap: https://www.hasnainali.co.uk/sitemap.xml

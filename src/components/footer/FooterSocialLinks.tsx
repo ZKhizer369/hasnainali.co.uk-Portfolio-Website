@@ -1,5 +1,5 @@
 const footerSocialLinks = [
-  { label: 'LinkedIn', icon: '/assets/footer/linkedin.svg', href: 'https://www.linkedin.com/in/hasnain-ali-eng?utm_source=share_via&utm_content=profile&utm_medium=member_android' },
+  { label: 'LinkedIn', icon: '/assets/footer/linkedin.svg', href: 'https://www.linkedin.com/in/hasnain-ali-eng' },
   { label: 'Instagram', icon: '/assets/footer/instagram.svg', href: 'https://www.instagram.com/r0zail?mdxt=MXRhdW1za2JzNmNuNA==' },
   { label: 'Facebook', icon: '/assets/footer/facebook.svg', href: 'https://www.facebook.com/share/1PqGYMrgWA/' },
 ];

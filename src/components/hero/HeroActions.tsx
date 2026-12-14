@@ -14,6 +14,9 @@ export function HeroAction({ variant }: { variant: 'primary' | 'story' }) {
       {primary ? 'Get in Touch' : 'Read my story'}
       <img
         src={primary ? '/assets/hero-button-primary-arrow.svg' : '/assets/hero-button-story-arrow.svg'}
+        width={44}
+        height={47}
+        style={{ width: 'auto', height: 'auto' }}
         alt=""
         className={`absolute top-[calc(50%-0.33px)] block max-w-none -translate-y-1/2 ${primary ? 'right-[12.67px]' : 'right-[8.67px] rotate-90'}`}
       />

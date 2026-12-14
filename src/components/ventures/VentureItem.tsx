@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { motion, useScroll, useSpring, useTransform } from 'motion/react';
 import { useEnhancement } from '../../EnhancementProvider';
 import CardSwap, { Card } from './CardSwap';
-import { ventures, type Venture } from './ventureData';
+import type { Venture } from './ventureData';
 import { useMotionEnvironment } from './useMotionEnvironment';
 import { whenHeroReady } from '../../imageDelivery';
 import { useNearViewport } from '../../useNearViewport';
@@ -41,8 +41,6 @@ export function VentureItem({ venture, index, onDragActiveChange }: {
     releaseImages.current = release;
     return release;
   }, [near, heroReady]);
-  const autoplayDelayRef = useRef<number | null>(null);
-  const [autoplayDelay, setAutoplayDelay] = useState(4500);
   const [dragActive, setDragActive] = useState(false);
   const [wideLayout, setWideLayout] = useState(false);
   useEffect(() => {
@@ -52,14 +50,6 @@ export function VentureItem({ venture, index, onDragActiveChange }: {
     query.addEventListener('change', update);
     return () => query.removeEventListener('change', update);
   }, []);
-  useEffect(() => {
-    if (autoplayDelayRef.current === null) {
-      // Separate random timing bands keep each business on its own cadence.
-      const band = 3000 / ventures.length;
-      autoplayDelayRef.current = Math.round(4500 + index * band + Math.random() * (band - 1));
-    }
-    setAutoplayDelay(autoplayDelayRef.current);
-  }, [index]);
   const enhanced = useEnhancement();
   const { ready, reducedMotion } = useMotionEnvironment();
   const moving = enhanced && ready && !reducedMotion && wideLayout;
@@ -116,7 +106,7 @@ export function VentureItem({ venture, index, onDragActiveChange }: {
             depth={70}
             skewAmount={index % 2 ? 4 : -4}
             visibleCards={3}
-            delay={autoplayDelay}
+            delay={2000}
             speed={0.8}
             onDragActiveChange={handleDragActiveChange}
             intro={false}
@@ -131,7 +121,7 @@ export function VentureItem({ venture, index, onDragActiveChange }: {
                 <DeferredVenturePicture
                   src={slide.src}
                   sizes={imageSizes}
-                  alt={`${venture.name} — image ${slot + 1}`}
+                  alt={slide.alt}
                   contain={slide.fit === 'contain'}
                   active={imagesActive && (slot === 0 || frontSettled)}
                   front={slot === 0}

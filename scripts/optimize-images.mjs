@@ -34,7 +34,7 @@ for (const original of originals) {
   const decodedOriginal = await sharp(input).ensureAlpha().raw().toBuffer();
   const smallerWidths = original.includes('/ventures/slides/')
     ? [600, 900, 1200]
-    : original.includes('portrait-transparent') ? [540, 810, 960] : [];
+    : original.includes('portrait-transparent') ? [540, 640, 810, 960] : [];
   const widths = [...smallerWidths.filter((width) => width < metadata.width), metadata.width];
   const variants = [];
 

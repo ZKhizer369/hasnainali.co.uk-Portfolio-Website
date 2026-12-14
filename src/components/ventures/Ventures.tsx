@@ -36,7 +36,7 @@ export function Ventures() {
             </h2>
           </div>
           <p className="text-lg leading-7 text-muted">
-            Eight businesses, started one at a time. I take the same approach to each. I work to understand the problem, build the system, and say plainly what&apos;s ready and what&apos;s still in progress.
+            Eight businesses across technology, automation, AI and beyond. I take the same approach to each: understand the problem, build the system, and say plainly what&apos;s ready and what&apos;s still in progress.
           </p>
         </header>
       </div>

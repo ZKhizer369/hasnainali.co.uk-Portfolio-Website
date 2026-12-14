@@ -1,5 +1,6 @@
 import { createRoot, hydrateRoot, type Root } from 'react-dom/client';
 import { App } from './App';
+import { initializePublicTools } from './webmcpSupport';
 import './styles.css';
 
 const container = document.getElementById('root')!;
@@ -42,3 +43,6 @@ try {
 } catch (error) {
   reportFatal(error);
 }
+
+// Unsupported browsers do not download or execute the optional WebMCP module.
+void initializePublicTools(document, () => import('./webmcp'));

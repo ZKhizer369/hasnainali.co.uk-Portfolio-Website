@@ -16,8 +16,21 @@ function TakeawayCell({
       }`}
     >
       <picture aria-hidden="true" className="block shrink-0">
-        <source media="(min-width: 80rem)" srcSet={`/assets/takeaways-${mark}-desktop.svg`} />
-        <img src={`/assets/takeaways-${mark}-mobile.svg`} loading="lazy" fetchPriority="low" alt="" className="block max-w-none" />
+        <source
+          media="(min-width: 80rem)"
+          srcSet={`/assets/takeaways-${mark}-desktop.svg`}
+          width={32}
+          height={32}
+        />
+        <img
+          src={`/assets/takeaways-${mark}-mobile.svg`}
+          width={28}
+          height={28}
+          loading="lazy"
+          fetchPriority="low"
+          alt=""
+          className="block size-[28px] max-w-none min-[80rem]:size-[32px]"
+        />
       </picture>
       <div className="flex min-w-0 flex-1 flex-col gap-1 pt-0.5 min-[80rem]:gap-2">
         <p

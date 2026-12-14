@@ -9,6 +9,7 @@ export function useJourneySnap(wrapperRef: RefObject<HTMLElement | null>, count:
   useEffect(() => {
     const wrapper = wrapperRef.current;
     if (!wrapper || !enabled) return;
+    const desktopQuery = window.matchMedia('(min-width: 48rem)');
     const wheel = createGestureLatch();
     let frame = 0;
     let destination = 0;
@@ -24,6 +25,7 @@ export function useJourneySnap(wrapperRef: RefObject<HTMLElement | null>, count:
       touch = null;
     };
     const geometry = () => {
+      if (!desktopQuery.matches) return null;
       const boot = window.__SITE_BOOT__;
       if (boot && (boot.state !== 'complete' || !boot.layoutReady)) return null;
       const bounds = wrapper.getBoundingClientRect();
@@ -129,18 +131,7 @@ export function useJourneySnap(wrapperRef: RefObject<HTMLElement | null>, count:
     const onTouchEnd = () => { touch = null; };
     const onVisibility = () => { if (document.hidden) stop(); };
 
-    wrapper.addEventListener('wheel', onWheel, { passive: false });
-    wrapper.addEventListener('touchstart', onTouchStart, { passive: true });
-    wrapper.addEventListener('touchmove', onTouchMove, { passive: false });
-    wrapper.addEventListener('touchend', onTouchEnd);
-    wrapper.addEventListener('touchcancel', stop);
-    window.addEventListener('keydown', onKeyDown);
-    window.addEventListener('keyup', onKeyUp);
-    const cancelEvents = ['blur', 'pagehide', 'hashchange', 'popstate', 'resize', 'pointerdown'] as const;
-    for (const event of cancelEvents) window.addEventListener(event, stop);
-    document.addEventListener('visibilitychange', onVisibility);
-    return () => {
-      stop();
+    const removeInputs = () => {
       wrapper.removeEventListener('wheel', onWheel);
       wrapper.removeEventListener('touchstart', onTouchStart);
       wrapper.removeEventListener('touchmove', onTouchMove);
@@ -148,6 +139,28 @@ export function useJourneySnap(wrapperRef: RefObject<HTMLElement | null>, count:
       wrapper.removeEventListener('touchcancel', stop);
       window.removeEventListener('keydown', onKeyDown);
       window.removeEventListener('keyup', onKeyUp);
+    };
+    const syncInputs = () => {
+      stop();
+      removeInputs();
+      if (!desktopQuery.matches) return;
+      wrapper.addEventListener('wheel', onWheel, { passive: false });
+      wrapper.addEventListener('touchstart', onTouchStart, { passive: true });
+      wrapper.addEventListener('touchmove', onTouchMove, { passive: false });
+      wrapper.addEventListener('touchend', onTouchEnd);
+      wrapper.addEventListener('touchcancel', stop);
+      window.addEventListener('keydown', onKeyDown);
+      window.addEventListener('keyup', onKeyUp);
+    };
+    syncInputs();
+    desktopQuery.addEventListener('change', syncInputs);
+    const cancelEvents = ['blur', 'pagehide', 'hashchange', 'popstate', 'resize', 'pointerdown'] as const;
+    for (const event of cancelEvents) window.addEventListener(event, stop);
+    document.addEventListener('visibilitychange', onVisibility);
+    return () => {
+      stop();
+      removeInputs();
+      desktopQuery.removeEventListener('change', syncInputs);
       for (const event of cancelEvents) window.removeEventListener(event, stop);
       document.removeEventListener('visibilitychange', onVisibility);
     };

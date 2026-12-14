@@ -60,7 +60,7 @@ export const chapters: JourneyChapter[] = [
     date: '2025 onwards',
     title: 'Coming back to build',
     rows: [
-      { year: '2025', entry: 'Founded AURTX Automation, AURTX Digital Assistant and Trenvo' },
+      { year: '2025', entry: 'Co-founded AURTX Automation; founded AURTX Digital Assistant and Trenvo' },
       { year: '2026', entry: 'Founded HAUST Technologies' },
     ],
     detail:

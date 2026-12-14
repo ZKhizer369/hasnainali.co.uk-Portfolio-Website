@@ -24,8 +24,8 @@ export function ConnectSection() {
             </em>
           </h2>
           <p className="max-w-[560px] text-base leading-6 text-muted min-[80rem]:text-lg min-[80rem]:leading-7">
-            Whether you have a business idea, a collaboration opportunity, or a challenge worth
-            solving, let's start a conversation.
+            For business enquiries or collaboration in technology and automation, let's start a
+            conversation.
           </p>
         </header>
         <div className="w-full min-[40rem]:w-[205px]">
