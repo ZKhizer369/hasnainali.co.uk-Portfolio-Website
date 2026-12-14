@@ -71,6 +71,13 @@ test('the homepage schema preserves Person facts and connects the profile, websi
     '@id': `${url}#aurtx-automation`,
     name: 'AURTX Automation',
     url: 'https://www.aurtxautomation.com/',
+    telephone: '+923001680938',
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: '503, Prime Mall, Topcity-1',
+      addressLocality: 'Islamabad',
+      addressCountry: 'PK',
+    },
     founder: { '@id': person['@id'] },
   });
 });
