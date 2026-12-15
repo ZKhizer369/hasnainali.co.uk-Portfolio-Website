@@ -44,6 +44,7 @@ test('the homepage schema preserves Person facts and connects the profile, websi
   assert.equal(structuredData['@context'], baselineContext);
   const expectedPerson = {
     ...baselinePerson,
+    email: '007hasnainali@gmail.com',
     jobTitle: 'Engineer, Entrepreneur & Co-Founder of AURTX Automation',
     description: pageDescription,
     affiliation: { '@id': organization['@id'] },
@@ -169,7 +170,7 @@ test('approved metadata updates preserve the remaining Phase 1 metadata, crawl f
   for (const url of [
     'https://www.aurtxautomation.com/', 'https://www.aurtxdigital.com/',
     'https://www.aurtxerp.com/', 'https://www.trenvomedia.com/',
-    'https://wa.me/923001680938', 'mailto:contact@hasnainali.co.uk', '#about', '#connect', '#top',
+    'https://wa.me/923001680938', 'mailto:007hasnainali@gmail.com', '#about', '#connect', '#top',
   ]) assert.ok(links.includes(url), `missing approved link ${url}`);
   assert.equal(source.match(/rel="canonical"/g).length, 1);
 });

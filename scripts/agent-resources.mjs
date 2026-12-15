@@ -245,6 +245,50 @@ export function generateMarkdown({ markup, canonical }) {
   return documentMarkdown(parseHtml(markup), canonical);
 }
 
+/** Public-only MCP snapshot; generated beside the server, never in static dist. */
+export function generateMcpSnapshot({ markup, template, chapters, ventures }) {
+  const profile = profileFromTemplate(template);
+  const tree = parseHtml(markup);
+  const about = findPublic(tree, (node) => node.attrs?.id === 'about')[0];
+  if (!about) throw new Error('The public biography is required for MCP.');
+  const biographyContainer = findPublic(about, (node) => node.children?.some((child) => child.attrs?.id === 'about-heading'))[0];
+  const headingIndex = biographyContainer?.children.findIndex((node) => node.attrs?.id === 'about-heading');
+  const biographySource = biographyContainer?.children.slice(headingIndex + 1).find((node) => node.tag === 'div');
+  if (!biographySource) throw new Error('The public biography source is required for MCP.');
+  const biography = findPublic(biographySource, (node) => node.tag === 'p')
+    .map((node) => normalize(plainText(node))).filter(Boolean);
+  if (!biography.length || !chapters.length || !ventures.length) {
+    throw new Error('Incomplete public MCP sources.');
+  }
+  const contacts = new Map();
+  const scopes = findPublic(tree, (node) => node.tag === 'footer'
+    || node.attrs?.id === 'connect' || (node.tag === 'nav' && node.attrs?.['aria-label'] === 'Social profiles'));
+  for (const scope of scopes) {
+    for (const node of findPublic(scope, (candidate) => candidate.tag === 'a')) {
+      const url = publicUrl(node.attrs.href, profile.canonical);
+      if (!url) continue;
+      const parsed = new URL(url);
+      const type = parsed.protocol === 'mailto:' ? 'email'
+        : parsed.protocol === 'https:' && parsed.hostname === 'wa.me' ? 'whatsapp'
+          : profile.socialUrls.includes(url) ? 'social' : null;
+      if (!type) continue;
+      contacts.set(url, { type, label: type === 'whatsapp' ? 'WhatsApp'
+        : normalize(node.attrs['aria-label'] || plainText(node)), url });
+    }
+  }
+  if (!contacts.size) throw new Error('Public contact links are required for MCP.');
+  return {
+    profile: { name: profile.name, url: profile.canonical, jobTitle: profile.jobTitle,
+      description: profile.description, biography },
+    ventures: ventures.map(({ name, subtitle, url }) => ({ name, description: subtitle,
+      url: url === '#' ? null : publicUrl(url, profile.canonical) })),
+    chapters: chapters.map(({ date, title, note, fact, detail, rows }) => ({
+      date, title, note, fact, detail, rows: rows?.map(({ year, entry }) => ({ year, entry })),
+    })),
+    contactOptions: [...contacts.values()],
+  };
+}
+
 /** Generate both public resources from the exact SSR string and HTML metadata. */
 export function generateAgentResources({ markup, template }) {
   const profile = profileFromTemplate(template);

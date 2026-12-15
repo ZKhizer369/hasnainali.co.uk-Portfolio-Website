@@ -3,8 +3,12 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
   "scripts": {
     "dev": "vite --host 127.0.0.1",
+    "start": "node server/index.mjs",
     "build": "tsc -b && node scripts/build.mjs",
     "package:hostinger": "npm run build && node scripts/package-hostinger.mjs",
     "test": "node --test tests/*.test.mjs",
@@ -14,6 +18,8 @@
   "dependencies": {
     "@fontsource/geist": "^5.3.0",
     "@fontsource/libre-baskerville": "^5.3.0",
+    "@modelcontextprotocol/node": "2.1.2",
+    "@modelcontextprotocol/server": "2.5.0",
     "motion": "^14.6.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"

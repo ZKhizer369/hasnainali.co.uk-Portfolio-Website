@@ -122,13 +122,13 @@ test('published Markdown contains the education, career, eight ventures, writing
     'AURTX Automation', 'AURTX Digital Assistant', 'AURTX ERP', 'Katron', 'Tusimo Ads', 'HAUST Technologies', 'Trenvo', 'Hazelift',
     'co-founder of AURTX Automation', 'Perspective', 'In draft',
     'How People See', 'What Shapes Us', 'Problems and Frameworks', 'Society and the Individual',
-    'Do: ', 'Don’t: ', 'contact@hasnainali.co.uk', 'https://wa.me/923001680938',
+    'Do: ', 'Don’t: ', '007hasnainali@gmail.com', 'https://wa.me/923001680938',
     'https://www.linkedin.com/in/hasnain-ali-eng',
   ]) assert.ok(markdown.includes(content), `missing current public content: ${content}`);
   assert.doesNotMatch(markdown, /\[Katron\]\(|\[Hazelift\]\(/);
   const llms = await readFile('dist/llms.txt', 'utf8');
   for (const content of ['BS Mechanical Engineering', 'MS Automotive Engineering', 'Stellantis', 'Jaguar Land Rover',
-    'AURTX Automation', 'co-founder of AURTX Automation', 'In draft', 'contact@hasnainali.co.uk']) {
+    'AURTX Automation', 'co-founder of AURTX Automation', 'In draft', '007hasnainali@gmail.com']) {
     assert.ok(llms.includes(content), `missing source-derived directory context: ${content}`);
   }
   for (const section of ['top', 'ventures', 'journey', 'perspective', 'about', 'takeaways', 'connect']) {

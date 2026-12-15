@@ -20,10 +20,10 @@ export function FooterIntro({ connectHref = '#connect' }: { connectHref?: string
       </div>
       <div className="relative h-11 w-full">
         <a
-          href="mailto:contact@hasnainali.co.uk"
+          href="mailto:007hasnainali@gmail.com"
           className="absolute top-0 -left-2 flex h-11 items-center rounded-[2px] px-2 text-[15px] leading-6 whitespace-nowrap text-muted transition-colors hover:text-ink hover:underline active:text-action min-[80rem]:text-[length:calc(15px_+_11*var(--footer-step))]"
         >
-          contact@hasnainali.co.uk
+          007hasnainali@gmail.com
         </a>
       </div>
     </div>

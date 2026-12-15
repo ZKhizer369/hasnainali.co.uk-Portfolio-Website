@@ -61,6 +61,7 @@ Preview the production build locally:
 | `npm run dev` | Start the development server |
 | `npm run build` | Type-check, build and prerender the website |
 | `npm run preview` | Preview the production build |
+| `npm start` | Opt in to the Node portfolio and public MCP server after building |
 | `npm run typecheck` | Run TypeScript checks |
 | `npm test` | Run automated tests |
 
@@ -158,6 +159,11 @@ Carousels provide pause controls and pause during interaction. Reduced-motion mo
 Build the project and deploy the contents of `dist/` to a static hosting provider.
 
 The production build requires no Node.js server. Keep the canonical URL, social metadata and sitemap consistent with the deployed domain.
+
+An optional Node 24 runtime serves the same static build plus four public read-only
+MCP tools. Its separate setup and staging requirements are in
+[the Node runtime note](deployment/hostinger/node-runtime.md); `package:hostinger`
+continues to produce the static recovery archive.
 
 ## Credits
 

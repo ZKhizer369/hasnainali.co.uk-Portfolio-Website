@@ -37,10 +37,10 @@ test('approved notice facts and uncertain enquiry handling remain explicit', () 
     'This notice does not specify a fixed retention period for enquiry messages.',
     'When you use those services, their own privacy information and practices apply.',
   ]) assert.ok(text.includes(content), content);
-  assert.equal((html.match(/href="mailto:007hasnainali@gmail\.com"/g) ?? []).length, 3);
+  assert.equal((html.match(/href="mailto:007hasnainali@gmail\.com"/g) ?? []).length, 4);
   assert.match(html, /href="https:\/\/www\.hostinger\.com\/support\/hostinger-cdn-the-browser-verification-page\/"/);
   assert.doesNotMatch(text, /GDPR|UK law|English law|exclusive jurisdiction|all rights reserved|fully compliant|never collect|do not collect|only Hasnain|30 days|90 days|retain.*(?:year|month)/i);
-  assert.doesNotMatch(homepage, /007hasnainali@gmail/);
+  assert.match(homepage, /href="mailto:007hasnainali@gmail\.com"/);
 });
 
 test('legal Markdown derives from the same rendered document and preserves every notice paragraph', () => {
@@ -62,7 +62,7 @@ test('footer navigation is clear and resolves across both public pages', async (
       ['About', `${prefix}#about`], ['Contact', `${prefix}#connect`], ['Legal', '/legal/'],
       ['WhatsApp', 'https://wa.me/923001680938'], ['Back to top ↑', '#top'],
     ]) assert.ok(navigation.includes(`href="${href}"`) && navigation.includes(`>${label}</a>`), `${pageUrl}: ${label}`);
-    assert.match(footer, /href="mailto:contact@hasnainali\.co\.uk"/);
+    assert.match(footer, /href="mailto:007hasnainali@gmail\.com"/);
     assert.ok(footer.includes(`href="${prefix}#connect" class="block"`));
     for (const [, rawHref] of page.matchAll(/<a\b[^>]*href="([^"]+)"/g)) {
       const url = new URL(decodeEntities(rawHref), pageUrl);
@@ -82,7 +82,7 @@ test('legal discovery is website information rather than a contact or social pro
   assert.match(llms, /## Website information\n\n- \[Legal\]\(https:\/\/www\.hasnainali\.co\.uk\/legal\/\)/);
   const contacts = llms.split('## Contact and social profiles')[1];
   assert.doesNotMatch(contacts, /\/legal\/|#about|#connect|Back to top/);
-  for (const contact of ['mailto:contact@hasnainali.co.uk', 'https://wa.me/923001680938', 'https://www.linkedin.com/in/hasnain-ali-eng']) {
+  for (const contact of ['mailto:007hasnainali@gmail.com', 'https://wa.me/923001680938', 'https://www.linkedin.com/in/hasnain-ali-eng']) {
     assert.ok(contacts.includes(contact), contact);
   }
   assert.match(await readFile('dist/index.md', 'utf8'), /\[Legal\]\(https:\/\/www\.hasnainali\.co\.uk\/legal\/\)/);

@@ -2,7 +2,9 @@ import { build } from 'vite';
 import { access, copyFile, mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { resolve, join } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { generateAgentResources, generateMarkdown } from './agent-resources.mjs';
+import { generateAgentResources, generateMarkdown, generateMcpSnapshot } from './agent-resources.mjs';
+import { chapters } from '../src/components/journey/chapters.ts';
+import { ventures } from '../src/components/ventures/ventureData.ts';
 
 const project = process.cwd();
 const output = resolve(project, 'dist');
@@ -32,6 +34,10 @@ try {
   if (template.split(marker).length !== 2) throw new Error('Expected exactly one application HTML marker.');
   const html = template.replace(marker, () => markup);
   const { indexMarkdown, llmsText } = generateAgentResources({ markup, template });
+  const serverOutput = resolve(project, 'server/generated');
+  await mkdir(serverOutput, { recursive: true });
+  await writeFile(join(serverOutput, 'public-data.json'), JSON.stringify(
+    generateMcpSnapshot({ markup, template, chapters, ventures }), null, 2) + '\n');
   await writeFile(join(output, 'index.md'), indexMarkdown);
   await writeFile(join(output, 'llms.txt'), llmsText);
   for (const match of html.matchAll(/(?:src|href)="(\/[^"#?]*)(?:[?#][^"]*)?"/g)) {

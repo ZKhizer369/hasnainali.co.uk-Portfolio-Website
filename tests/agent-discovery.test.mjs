@@ -141,7 +141,7 @@ test('the existing footer heading gains an ordinary Connect link without extra v
   assert.match(heading, /<a href="#connect" class="block">\s*<span class="block">Let(?:'|&#x27;)s build<\/span>\s*<em\b[^>]*>\s*what matters\.\s*<\/em>\s*<\/a>/);
   assert.equal((heading.match(/<a\b/g) ?? []).length, 1);
   assert.doesNotMatch(heading, /aria-label|sr-only|hidden/);
-  assert.match(footer, /href="mailto:contact@hasnainali\.co\.uk"/);
+  assert.match(footer, /href="mailto:007hasnainali@gmail\.com"/);
 });
 
 test('approved Content Signals declare permissions without changing crawler access rules', async () => {
