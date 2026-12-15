@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { request } from 'node:http';
 import { readFile, readdir } from 'node:fs/promises';
 import test from 'node:test';
-import { createPortfolioServer } from '../server/index.mjs';
+import { createPortfolioServer } from '../server/app.mjs';
 import { identity, protocolVersions, maxBodyBytes } from '../server/mcp.mjs';
 import { generateMcpSnapshot } from '../scripts/agent-resources.mjs';
 import { chapters } from '../src/components/journey/chapters.ts';

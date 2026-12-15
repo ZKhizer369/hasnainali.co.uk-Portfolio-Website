@@ -15,6 +15,10 @@ server controls. Use the platform-assigned `PORT`;
 do not pin a different port. Confirm these controls and the assigned-port proxy
 are offered by the account's actual hosting plan before activation.
 
+`server/index.mjs` starts listening whether Node executes it directly or the host
+loader imports it. Import `server/app.mjs` only when a server factory without
+startup side effects is needed, such as in tests.
+
 Ship `server/` (including build-generated `server/generated/public-data.json`),
 `dist/`, `package.json`, `package-lock.json`, and installed production dependencies.
 The build host also needs dev dependencies and source files. The snapshot is
