@@ -87,6 +87,11 @@ for (const version of protocolVersions) {
       assert.equal(notification.status, 202);
     }
     assert.deepEqual(Object.keys(result.capabilities), ['tools']);
+    const compatibilityCard = JSON.parse((await send('/.well-known/mcp/server-card.json')).text);
+    assert.deepEqual(compatibilityCard.capabilities, result.capabilities);
+    const serverInfo = modern ? result._meta['io.modelcontextprotocol/serverInfo'] : result.serverInfo;
+    assert.equal(compatibilityCard.name, serverInfo.name);
+    assert.equal(compatibilityCard.version, serverInfo.version);
     const listing = await rpc(send, 'tools/list', {}, version);
     assert.equal(listing.status, 200, listing.text);
     const tools = JSON.parse(listing.text).result.tools;
@@ -222,7 +227,7 @@ test('only genuine public files are served; no traversal, source/config/archive 
   assert.equal((await send('/', { method: 'POST', body: '{}' })).status, 405);
 });
 
-test('runtime-only card, compatibility alias and AI Catalog match actual server identity and revisions', async (t) => {
+test('runtime-only official card, compatibility document and AI Catalog retain distinct shapes', async (t) => {
   const send = await fixture(t);
   const response = await send('/mcp/server-card');
   const card = JSON.parse(response.text);
@@ -239,11 +244,42 @@ test('runtime-only card, compatibility alias and AI Catalog match actual server 
   assert.match(card.version, /^\d+\.\d+\.\d+$/);
   assert.equal(new URL(card.websiteUrl).origin, origin);
   assert.deepEqual(card.remotes, [{ type: 'streamable-http', url: `${origin}/mcp`, supportedProtocolVersions: protocolVersions }]);
-  assert.deepEqual(JSON.parse((await send('/.well-known/mcp/server-card.json')).text), card);
+  assert.equal(card.endpoint, undefined);
+  assert.equal(card.capabilities, undefined);
+  const compatibility = await send('/.well-known/mcp/server-card.json');
+  assert.equal(compatibility.status, 200);
+  assert.equal(compatibility.headers['content-type'], 'application/json; charset=utf-8');
+  assert.deepEqual(JSON.parse(compatibility.text), {
+    ...identity,
+    endpoint: `${origin}/mcp`,
+    capabilities: { tools: { listChanged: true } },
+  });
   const catalog = await send('/.well-known/ai-catalog.json');
   assert.match(catalog.headers['content-type'], /^application\/ai-catalog\+json/);
   assert.deepEqual(JSON.parse(catalog.text), { specVersion: '0.9', entries: [{ identifier: `${origin}/mcp`,
     type: 'application/mcp-server-card+json', url: `${origin}/mcp/server-card` }] });
+  for (const [path, get] of [['/mcp/server-card', response],
+    ['/.well-known/mcp/server-card.json', compatibility], ['/.well-known/ai-catalog.json', catalog]]) {
+    assert.equal(get.status, 200);
+    assert.equal(get.headers['cache-control'], 'no-store');
+    assert.equal(get.headers['cdn-cache-control'], 'no-store');
+    assert.equal(get.headers['x-content-type-options'], 'nosniff');
+    const head = await send(path, { method: 'HEAD' });
+    assert.equal(head.status, 200);
+    assert.equal(head.body.length, 0);
+    assert.equal(head.headers['content-length'], String(get.body.length));
+    for (const header of ['content-type', 'cache-control', 'cdn-cache-control',
+      'x-litespeed-cache-control', 'x-content-type-options']) {
+      assert.equal(head.headers[header], get.headers[header]);
+    }
+    for (const method of ['GET', 'HEAD']) {
+      const redirect = await send(`${path}?a=1`, { method, headers: { Host: 'hasnainali.co.uk' } });
+      assert.equal(redirect.status, 301);
+      assert.equal(redirect.headers.location, `${origin}${path}?a=1`);
+      assert.equal(redirect.headers['cache-control'], 'no-store');
+      assert.equal(redirect.body.length, 0);
+    }
+  }
   assert.match((await send('/')).headers.link, /rel="ai-catalog"/);
 });
 

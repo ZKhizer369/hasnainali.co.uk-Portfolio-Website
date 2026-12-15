@@ -65,5 +65,10 @@ export function discovery(origin, name) {
     specVersion: '0.9',
     entries: [{ identifier: `${origin}/mcp`, type: 'application/mcp-server-card+json', url: `${origin}/mcp/server-card` }],
   };
-  return { card, catalog };
+  const compatibilityCard = {
+    ...identity,
+    endpoint: `${origin}/mcp`,
+    capabilities: { tools: { listChanged: true } },
+  };
+  return { card, catalog, compatibilityCard };
 }

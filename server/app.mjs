@@ -18,7 +18,7 @@ export async function createPortfolioServer({
   if (data.profile?.url !== `${canonicalOrigin}/` || !data.ventures?.length
     || !data.chapters?.length || !data.contactOptions?.length) throw new Error('Build the public MCP snapshot first.');
   const mcp = createPortfolioMcp(data);
-  const { card, catalog } = discovery(canonicalOrigin, data.profile.name);
+  const { card, catalog, compatibilityCard } = discovery(canonicalOrigin, data.profile.name);
   const rates = new Map();
   let active = 0;
   const server = createServer(async (req, res) => {
@@ -92,8 +92,10 @@ export async function createPortfolioServer({
         active++;
         timer = setTimeout(() => res.destroy(), requestTimeoutMs);
         try { await mcp.handle(req, res); } finally { active--; }
-      } else if (path === '/mcp/server-card' || path === '/.well-known/mcp/server-card.json') {
+      } else if (path === '/mcp/server-card') {
         send(req, res, 200, JSON.stringify(card), 'application/mcp-server-card+json; charset=utf-8');
+      } else if (path === '/.well-known/mcp/server-card.json') {
+        send(req, res, 200, JSON.stringify(compatibilityCard), 'application/json; charset=utf-8');
       } else if (path === '/.well-known/ai-catalog.json') {
         send(req, res, 200, JSON.stringify(catalog), 'application/ai-catalog+json; charset=utf-8');
       } else {
