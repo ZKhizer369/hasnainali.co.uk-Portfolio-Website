@@ -1,7 +1,11 @@
 import { createRoot, hydrateRoot, type Root } from 'react-dom/client';
 import { App } from './App';
+import { registerPublicTools } from './webmcp';
 import { initializePublicTools } from './webmcpSupport';
 import './styles.css';
+
+// Register during module initialization, without waiting for another network request.
+void initializePublicTools(document, async () => ({ registerPublicTools }));
 
 const container = document.getElementById('root')!;
 const staticDocument = container.cloneNode(true);
@@ -43,6 +47,3 @@ try {
 } catch (error) {
   reportFatal(error);
 }
-
-// Unsupported browsers do not download or execute the optional WebMCP module.
-void initializePublicTools(document, () => import('./webmcp'));

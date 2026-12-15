@@ -56,7 +56,7 @@ export function initializePublicTools(
     .then(({ registerPublicTools }) => registerPublicTools(document))
     .catch(() => { /* Optional tool loading or registration must not affect startup. */ });
 
-  // Signal synchronously, before the dynamic import begins, when the browser supports it.
+  // Signal synchronously, before module initialization, when the browser supports it.
   try {
     const waitForToolsUntil = context.waitForToolsUntil;
     if (typeof waitForToolsUntil === 'function') {
