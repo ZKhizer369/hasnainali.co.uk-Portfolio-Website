@@ -245,6 +245,20 @@ test('unsupported entry initialization never imports the tool module or touches 
   }
 });
 
+test('an already available tool module registers before the next document lifecycle task', async () => {
+  const { document, tools } = fixture();
+  const nextLifecycleTask = new Promise((resolve) => {
+    setImmediate(() => resolve([...tools.keys()]));
+  });
+
+  const pending = initializePublicTools(document, async () => ({ registerPublicTools }));
+
+  assert.deepEqual(await nextLifecycleTask, [
+    'get_professional_profile', 'list_business_ventures', 'get_career_history', 'get_contact_options',
+  ]);
+  await pending;
+});
+
 test('entry signals synchronously and waits for the import and every pending registration', async () => {
   const module = deferred();
   const started = deferred();
