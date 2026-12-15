@@ -30,11 +30,15 @@
     RewriteEngine On
 
     # Prevent LiteSpeed page-cache reuse for these distinct representations.
-    RewriteRule ^(?:index\.html|index\.md|llms\.txt)?$ - [E=cache-control:no-cache]
+    RewriteRule ^(?:index\.html|index\.md|llms\.txt|legal/(?:index\.html|index\.md)?)?$ - [E=cache-control:no-cache]
 
     # Direct requests only: internal DirectoryIndex resolution must not redirect.
     RewriteCond %{THE_REQUEST} \s/index\.html(?:[?\s])
     RewriteRule ^index\.html$ https://www.hasnainali.co.uk/ [R=301,L]
+
+    RewriteCond %{THE_REQUEST} \s/legal/index\.html(?:[?\s])
+    RewriteRule ^legal/index\.html$ https://www.hasnainali.co.uk/legal/ [R=301,L]
+    RewriteRule ^legal$ https://www.hasnainali.co.uk/legal/ [R=301,L]
 
     # Approved equivalents only. Original query strings survive before fragments.
     RewriteRule ^about/?$ https://www.hasnainali.co.uk/#about [R=301,NE,L]

@@ -214,7 +214,7 @@ function profileFromTemplate(template) {
   const person = records.find((record) => record['@type'] === 'Person');
   const description = person?.description || findAll(tree, (node) => node.tag === 'meta' && node.attrs.name === 'description')[0]?.attrs.content;
   if (!person?.name || !description) throw new Error('Verified Person name and description are required.');
-  return { canonical, name: person.name, description, jobTitle: person.jobTitle };
+  return { canonical, name: person.name, description, jobTitle: person.jobTitle, socialUrls: person.sameAs ?? [] };
 }
 
 function sourceSummary(section) {
@@ -231,6 +231,64 @@ function sourceSummary(section) {
   return selected.map((node) => normalize(plainText(node))).filter(Boolean).join(' ');
 }
 
+function documentMarkdown(tree, canonical) {
+  const mains = findPublic(tree, (node) => node.tag === 'main');
+  const footers = findPublic(tree, (node) => node.tag === 'footer');
+  if (mains.length !== 1 || footers.length !== 1) throw new Error('Expected one public main and footer.');
+  return cleanMarkdown([...mains, ...footers]
+    .map((node) => renderNode(node, { canonical, link: null })).join('\n\n')) + '\n';
+}
+
+/** Convert a trusted rendered public document without requiring profile schema. */
+export function generateMarkdown({ markup, canonical }) {
+  if (!/^https:\/\//.test(canonical)) throw new Error('An HTTPS canonical URL is required.');
+  return documentMarkdown(parseHtml(markup), canonical);
+}
+
+/** Public-only MCP snapshot; generated beside the server, never in static dist. */
+export function generateMcpSnapshot({ markup, template, chapters, ventures }) {
+  const profile = profileFromTemplate(template);
+  const tree = parseHtml(markup);
+  const about = findPublic(tree, (node) => node.attrs?.id === 'about')[0];
+  if (!about) throw new Error('The public biography is required for MCP.');
+  const biographyContainer = findPublic(about, (node) => node.children?.some((child) => child.attrs?.id === 'about-heading'))[0];
+  const headingIndex = biographyContainer?.children.findIndex((node) => node.attrs?.id === 'about-heading');
+  const biographySource = biographyContainer?.children.slice(headingIndex + 1).find((node) => node.tag === 'div');
+  if (!biographySource) throw new Error('The public biography source is required for MCP.');
+  const biography = findPublic(biographySource, (node) => node.tag === 'p')
+    .map((node) => normalize(plainText(node))).filter(Boolean);
+  if (!biography.length || !chapters.length || !ventures.length) {
+    throw new Error('Incomplete public MCP sources.');
+  }
+  const contacts = new Map();
+  const scopes = findPublic(tree, (node) => node.tag === 'footer'
+    || node.attrs?.id === 'connect' || (node.tag === 'nav' && node.attrs?.['aria-label'] === 'Social profiles'));
+  for (const scope of scopes) {
+    for (const node of findPublic(scope, (candidate) => candidate.tag === 'a')) {
+      const url = publicUrl(node.attrs.href, profile.canonical);
+      if (!url) continue;
+      const parsed = new URL(url);
+      const type = parsed.protocol === 'mailto:' ? 'email'
+        : parsed.protocol === 'https:' && parsed.hostname === 'wa.me' ? 'whatsapp'
+          : profile.socialUrls.includes(url) ? 'social' : null;
+      if (!type) continue;
+      contacts.set(url, { type, label: type === 'whatsapp' ? 'WhatsApp'
+        : normalize(node.attrs['aria-label'] || plainText(node)), url });
+    }
+  }
+  if (!contacts.size) throw new Error('Public contact links are required for MCP.');
+  return {
+    profile: { name: profile.name, url: profile.canonical, jobTitle: profile.jobTitle,
+      description: profile.description, biography },
+    ventures: ventures.map(({ name, subtitle, url }) => ({ name, description: subtitle,
+      url: url === '#' ? null : publicUrl(url, profile.canonical) })),
+    chapters: chapters.map(({ date, title, note, fact, detail, rows }) => ({
+      date, title, note, fact, detail, rows: rows?.map(({ year, entry }) => ({ year, entry })),
+    })),
+    contactOptions: [...contacts.values()],
+  };
+}
+
 /** Generate both public resources from the exact SSR string and HTML metadata. */
 export function generateAgentResources({ markup, template }) {
   const profile = profileFromTemplate(template);
@@ -238,8 +296,7 @@ export function generateAgentResources({ markup, template }) {
   const mains = findPublic(tree, (node) => node.tag === 'main');
   const footers = findPublic(tree, (node) => node.tag === 'footer');
   if (mains.length !== 1 || footers.length !== 1) throw new Error('Expected one public main and footer.');
-  const context = { canonical: profile.canonical, link: null };
-  const indexMarkdown = cleanMarkdown([...mains, ...footers].map((node) => renderNode(node, context)).join('\n\n')) + '\n';
+  const indexMarkdown = documentMarkdown(tree, profile.canonical);
   const sections = findPublic(mains[0], (node) => node.tag === 'section' && Boolean(node.attrs.id));
   const markdownUrl = new URL('/index.md', profile.canonical).href;
   const topics = sections.map((section) => {
@@ -248,9 +305,14 @@ export function generateAgentResources({ markup, template }) {
     const summary = sourceSummary(section);
     return `- ${link(escapeText(label), new URL(`#${section.attrs.id}`, profile.canonical).href)}${summary ? `: ${escapeText(summary)}` : ''}`;
   });
-  const contacts = findPublic(footers[0], (node) => node.tag === 'a')
-    .filter((node) => !node.attrs.href?.startsWith('#') && !['/index.md', '/llms.txt'].includes(node.attrs.href))
+  const socialUrls = new Set(profile.socialUrls);
+  const footerLinks = findPublic(footers[0], (node) => node.tag === 'a');
+  const contacts = footerLinks
+    .filter((node) => /^(?:mailto:|tel:|https:\/\/wa\.me\/)/.test(node.attrs.href ?? '') || socialUrls.has(node.attrs.href))
     .map((node) => link(escapeText(normalize(plainText(node))), publicUrl(node.attrs.href, profile.canonical)));
+  const websiteInformation = footerLinks
+    .filter((node) => node.attrs.href === '/legal/')
+    .map((node) => `- ${link(escapeText(normalize(plainText(node))), publicUrl(node.attrs.href, profile.canonical))}`);
   const llmsText = [
     `# ${escapeText(profile.name)}`,
     `> ${escapeText(profile.description)}`,
@@ -260,6 +322,7 @@ export function generateAgentResources({ markup, template }) {
     `- ${link('Complete homepage in Markdown', markdownUrl)}: The public introduction, ventures, education and career journey, writing, about, takeaways, and contact sections.`,
     '## Profile topics',
     topics.join('\n'),
+    ...(websiteInformation.length ? ['## Website information', ...new Set(websiteInformation)] : []),
     '## Contact and social profiles',
     [...new Set(contacts)].map((contact) => `- ${contact}`).join('\n'),
   ].join('\n\n') + '\n';

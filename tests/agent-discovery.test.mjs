@@ -124,23 +124,24 @@ test('all six legacy redirects remain permanent and unknown paths have no fallba
   assert.deepEqual(evaluatePolicy('/missing-page', 'text/markdown').headers, {});
 });
 
-test('the sitemap date tracks the approved content change without changing URL topology', async () => {
+test('the sitemap includes the new legal page and preserves the homepage content date', async () => {
   const current = await readFile('public/sitemap.xml', 'utf8');
   const baseline = await readFile('.task/verification/seo-phase2-baseline/source/public/sitemap.xml', 'utf8');
-  assert.deepEqual([...current.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map((match) => match[1]), ['2026-11-28']);
-  assert.equal(current.replace(/^[ \t]*<lastmod>2026-11-28<\/lastmod>\r?\n/m, ''), baseline);
-  assert.deepEqual([...current.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]), [canonical]);
+  assert.deepEqual([...current.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map((match) => match[1]), ['2026-11-28', '2026-12-14']);
+  const homepage = current.replace(/  <url>\r?\n    <loc>https:\/\/www\.hasnainali\.co\.uk\/legal\/<\/loc>[\s\S]*?<\/url>\r?\n/, '');
+  assert.equal(homepage.replace(/^[ \t]*<lastmod>2026-11-28<\/lastmod>\r?\n/m, ''), baseline);
+  assert.deepEqual([...current.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]), [canonical, `${canonical}legal/`]);
 });
 
 test('the existing footer heading gains an ordinary Connect link without extra visible copy', async () => {
-  const footer = await readFile('src/components/footer/FooterIntro.tsx', 'utf8');
-  const heading = footer.match(/<h2\b[\s\S]*?<\/h2>/)?.[0];
+  const footer = await readFile('dist/index.html', 'utf8');
+  const heading = footer.match(/<h2\b[^>]*id="footer-heading"[\s\S]*?<\/h2>/)?.[0];
   assert.ok(heading);
   assert.match(heading, /id="footer-heading"/);
-  assert.match(heading, /<a href="#connect" className="block">\s*<span className="block">Let's build<\/span>\s*<em\b[^>]*>\s*what matters\.\s*<\/em>\s*<\/a>/);
+  assert.match(heading, /<a href="#connect" class="block">\s*<span class="block">Let(?:'|&#x27;)s build<\/span>\s*<em\b[^>]*>\s*what matters\.\s*<\/em>\s*<\/a>/);
   assert.equal((heading.match(/<a\b/g) ?? []).length, 1);
   assert.doesNotMatch(heading, /aria-label|sr-only|hidden/);
-  assert.match(footer, /href="mailto:contact@hasnainali\.co\.uk"/);
+  assert.match(footer, /href="mailto:007hasnainali@gmail\.com"/);
 });
 
 test('approved Content Signals declare permissions without changing crawler access rules', async () => {
