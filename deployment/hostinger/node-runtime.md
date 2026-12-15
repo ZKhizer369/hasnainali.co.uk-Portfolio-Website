@@ -49,13 +49,18 @@ compression itself. Confirm no provider fallback, cache, or header override
 replaces Node's responses. Compare the homepage/legal and asset bytes with the
 static recovery build, then perform browser checks before any production switch.
 
-Active Node discovery endpoints are `/mcp/server-card`, the compatibility alias
+Active Node discovery endpoints are `/mcp/server-card`, the compatibility document
 `/.well-known/mcp/server-card.json`, and `/.well-known/ai-catalog.json`. Only this
 running server adds the homepage/legal `Link: rel="ai-catalog"` header. The
 Server Card follows the **experimental** ext-server-card v1 schema; it is not an
 accepted SEP-1649 feature. The catalog implements AI Catalog **0.9 release
 candidate**, not final 1.0. Both may require updates as their standards evolve.
-The card advertises only integration-tested protocol revisions.
+The official card advertises only integration-tested protocol revisions. The
+well-known compatibility document uses `application/json` and declares the same
+server identity, canonical `/mcp` endpoint, and tools capability as MCP protocol
+discovery. It supports legacy discovery checkers; it is not the experimental
+schema-shaped Server Card or an accepted SEP-1649 feature. The catalog continues
+to reference the official `/mcp/server-card` document.
 The schema URI required by the current Server Card source returned HTTP 404
 during implementation; the authoritative `schema.ts` types and field constraints
 were checked instead. Recheck schema publication when staging this experimental
